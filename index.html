@@ -1,0 +1,773 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harvard Centers Directory</title>
+<meta name="description" content="An unofficial, searchable guide to 312 centers across Harvard, plus student grants, fellowships and internships with deadlines.">
+<meta property="og:title" content="Harvard Centers Directory"><meta property="og:description" content="An unofficial, searchable guide to 312 centers across Harvard, plus student grants, fellowships and internships with deadlines."><meta property="og:type" content="website"><meta property="og:url" content="https://alirahmatullah90.github.io/centers-directory/"><meta property="og:image" content="https://alirahmatullah90.github.io/centers-directory/icon-512.png">
+<meta name="theme-color" content="#7d2718"><link rel="canonical" href="https://alirahmatullah90.github.io/centers-directory/">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Centers">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110f);--ink:light-dark(#211512,#f3e9e4);--dim:light-dark(#665650,#b9a59d);--line:light-dark(#e3d8d3,#3a2c27);--brick:light-dark(#7d2718,#54190f);--link:light-dark(#8c2a19,#ffa48f);--slate:light-dark(#dfe7ea,#26343a);--on:light-dark(#7d2718,#ffb9a8);--onink:light-dark(#fff,#2a0f09)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1100px;margin:auto;padding-inline:max(4vw,16px)}
+h1,h2,h3{font-family:"Familjen Grotesk","Public Sans",sans-serif;line-height:1.1;margin:0}h2{font-size:clamp(25px,4.4vw,34px)}
+a{color:var(--link)}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #6fb3c9;outline-offset:2px}
+[hidden]{display:none!important}.dim{color:var(--dim)}.nt{font-size:14px;color:var(--dim)}
+.chip{min-height:44px;padding:6px 14px;border:1px solid var(--dim);border-radius:22px;background:var(--bg)}.chip[aria-pressed=true]{background:var(--on);color:var(--onink);border-color:var(--on)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.go{min-height:48px;padding:0 22px;border:0;border-radius:6px;background:var(--on);color:var(--onink);font-weight:600}.go:disabled{opacity:.45;cursor:default}
+.txt{min-height:44px;padding:0;border:0;background:none;color:var(--link);text-decoration:underline;text-underline-offset:3px;text-align:left}
+.view{padding-block:26px 48px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<style>
+header{background:var(--brick);color:#fff;padding-top:28px}
+h1{font-size:clamp(32px,6.4vw,54px)}header p{margin:10px 0 0;font-size:clamp(15.5px,2.4vw,20px)}header p span{display:block}header small{display:block;margin:8px 0 18px;font-size:14px;color:#f0cfc4}
+header .dis{font-size:12px;line-height:1.4}header small{max-width:96ch}
+nav{display:flex;gap:4px;margin-inline:-6px}nav a{flex:0 1 auto;color:#fff;text-decoration:none;padding:12px 10px;min-height:46px;border-radius:8px 8px 0 0;font-size:15px;white-space:nowrap}nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:600}
+@media(min-width:700px){nav a{padding-inline:18px;font-size:16px}}
+@media(max-width:400px){nav{margin-inline:-10px;gap:0}nav a{padding-inline:8px;font-size:14px}}
+</style>
+<header><div class="w"><h1>Harvard Centers Directory</h1>
+<p><span><b id="tot" style="font-weight:inherit">312</b> Harvard centers, together in one place.</span><span>Find your fit and see what's open to you.</span></p>
+<small>Built by Ali Rahmatullah, MPH Candidate ’28, Harvard T.H. Chan School of Public Health<br>Unofficial. Compiled from Harvard's web pages. Last updated <span class="upd">December 23, 2026</span>. <span class="dis">Disclaimer: This is an independent student project, made for the benefit of the Harvard community. It is not affiliated with or endorsed by Harvard University. No copyright infringement is intended. Names, trademarks and linked content belong to their owners.</span></small>
+<nav aria-label="Views"><a href="#centers">All centers</a><a href="#match">Match me</a><a href="#map">Map</a><a href="#opportunities">Opportunities</a></nav></div></header>
+
+<style>
+#match .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.prog{display:flex;gap:6px}.prog i{width:34px;height:6px;border-radius:3px;background:var(--line)}.prog i.d{background:var(--on)}
+#ask{max-width:820px}#ask p{margin:6px 0 16px}.row{display:flex;gap:18px;align-items:center;margin-top:20px}
+#ans{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+article{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:4px 32px}
+article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size:15px}.m b{font-weight:600}
+.mh{font-size:24px;margin:26px 0 6px}
+.why{background:var(--slate);border-radius:6px;padding:10px 12px;font-size:15px;align-self:start}
+.tg{display:flex;flex-wrap:wrap;gap:0 14px;margin-top:4px}
+.tg button{font-size:14px;color:var(--dim);background:none;border:0;padding:6px 0;min-height:34px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+@media(max-width:700px){article{grid-template-columns:1fr;gap:8px}}
+</style>
+<main>
+<section class="view w" id="v-match"><div id="match"></div></section>
+
+<style>
+#v-map{background:#1b272d;color:#eef3f4;color-scheme:dark}#v-map .dim{color:#b3c2c8}
+#leg{margin:14px 0 6px}#leg button{display:inline-flex;gap:7px;align-items:center;min-height:36px;padding:2px 10px;border:1px solid transparent;border-radius:18px;background:none;font-size:14px;color:#eef3f4}#leg button[aria-pressed=true]{border-color:#eef3f4;background:#2c3d45}#leg i,.lane i{width:12px;height:12px;border-radius:50%;flex:none}
+#leg{display:flex;flex-wrap:wrap;gap:2px}
+#big{display:none;width:100%;touch-action:manipulation}#big text{fill:#eef3f4;font:600 14px "Public Sans",sans-serif;text-anchor:middle}#big .c{cursor:pointer}#big .c:hover text,#big .c.on text{text-decoration:underline}
+#mt{width:100%;height:48px;font:inherit;padding:0 12px;border-radius:6px;border:1px solid #7f949c;background:#24333a;color:#eef3f4;margin-top:14px}
+#focus{margin-top:18px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px}
+.lane{display:grid;grid-template-columns:128px 1fr;gap:10px;align-items:center;border-top:1px solid #34474f;padding:4px 0;font-size:15px}
+.lane>div{display:flex;flex-wrap:wrap}.lane button{width:40px;height:40px;padding:0;border:0;background:none;display:grid;place-items:center}.lane button i{width:22px;height:22px;transition:transform .15s}.lane button:hover i{transform:scale(1.2)}.lane button[aria-pressed=true] i{box-shadow:0 0 0 3px #1b272d,0 0 0 6px #fff}
+#pick{background:#24333a;border-radius:8px;padding:16px;align-self:start;position:sticky;top:12px}#pick a{color:#ffb9a8}#pick h3{font-size:20px}#pick .chip{background:none;border-color:#7f949c;color:#eef3f4}
+.near button{display:grid;grid-template-columns:minmax(0,150px) 1fr 26px;gap:10px;align-items:center;width:100%;min-height:44px;border:0;background:none;text-align:left;font-size:15px;color:#eef3f4;padding:0}.near i{height:10px;background:#8fb8c6;border-radius:0 3px 3px 0}.near b{text-align:right}
+@media(min-width:800px){#big{display:block}#mt{display:none}}
+@media(max-width:799px){#focus{grid-template-columns:1fr}#pick{position:static;order:0}.lane{grid-template-columns:104px 1fr}.big-only{display:none}}
+</style>
+<section class="view" id="v-map"><div class="w"><h2>Who else works on this?</h2>
+<p class="dim" style="max-width:66ch;margin:8px 0 0">Every dot is a center, and its color is its school. A center with several topics gets a dot in each. <span class="big-only">Point at a dot to see its links, or choose a topic to open it below.</span></p>
+<div id="leg" aria-label="Highlight a school"></div>
+<label class="nt" for="mt" hidden>Topic</label><select id="mt" aria-label="Topic to explore"></select>
+<svg id="big" role="img" aria-label="Dot map of centers grouped by topic. The same information is in the topic view below."></svg>
+<div id="focus"></div></div></section>
+
+<style>
+.f{display:grid;gap:12px;margin:18px 0 8px}.f>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.f span{flex:0 0 100%;font-size:14px;color:var(--dim)}
+@media(min-width:760px){.f span{flex:0 0 74px}}
+.og{margin-top:30px}.og>h3{font-size:23px}.og>p{margin:4px 0 8px;color:var(--dim)}
+.op{display:grid;grid-template-columns:112px minmax(0,1fr) 190px;gap:4px 20px;border-top:1px solid var(--line);padding:14px 0}
+.op h4{margin:0;font:600 17px/1.3 "Familjen Grotesk","Public Sans",sans-serif}.op p{margin:3px 0 0;font-size:15px}
+.dt b{display:block;font:700 25px/1 "Familjen Grotesk",sans-serif}.dt{font-size:14px;color:var(--dim)}.dt b{color:var(--ink)}.dt em{font-style:normal;font-weight:600;color:var(--link)}
+.op .r{font-size:14px;color:var(--dim)}
+@media(max-width:700px){.op{grid-template-columns:84px minmax(0,1fr)}.op .r{grid-column:2}.op.n{grid-template-columns:1fr}.op.n .r{grid-column:1}}
+@media(max-width:700px){.f>div,#leg{flex-wrap:nowrap!important;overflow-x:auto;margin-right:-16px;padding:3px 16px 3px 3px}.f .chip,#leg button{flex:none}.f span{flex:0 0 auto}}
+.op.n .dt{font-size:15px}@media(min-width:701px){.op.n{grid-template-columns:200px minmax(0,1fr) 190px}}
+</style>
+<section class="view w" id="v-opportunities"><h2>What students can apply for</h2>
+<p class="dim" style="max-width:66ch;margin:8px 0 0">This covers centers, school offices and Harvard-wide funding. Dates come from Harvard's own pages. The board was last updated <span class="upd">December 23, 2026</span>. Dates can change, so confirm on the site before you apply. This isn't every opportunity at Harvard.</p>
+<input type="search" id="oq" placeholder="Search fellowships, schools, topics" aria-label="Search opportunities" style="max-width:460px;margin-top:16px"><div class="f" id="of"></div><p id="on" class="dim" role="status"></p><div id="ol"></div></section>
+
+<style>
+#bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 28px}
+#bars button{display:grid;grid-template-columns:148px 1fr 30px;gap:10px;align-items:center;min-height:42px;background:none;border:0;border-radius:4px;font-size:15px;text-align:left;padding:0 4px}
+#bars i{display:block;height:13px;background:var(--on);border-radius:0 3px 3px 0}#bars b{text-align:right;font-weight:600}
+#bars button[aria-pressed=true]{background:var(--on);color:var(--onink)}#bars button[aria-pressed=true] i{background:var(--onink)}
+#ctl{position:sticky;top:0;z-index:2;background:var(--slate);padding-block:12px;margin-top:18px}
+#ctl .w{display:grid;grid-template-columns:2fr 1.2fr auto auto;gap:10px;align-items:center}
+input[type=search],#top{width:100%;height:44px;font:inherit;padding:0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
+#ctl label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}#opp{width:20px;height:20px;accent-color:#7d2718}
+#clr{height:44px;padding:0 14px;border:1px solid var(--dim);border-radius:6px;background:none}
+@media(max-width:760px){#ctl .w{grid-template-columns:1fr 1fr}#ctl .q{grid-column:1/-1}}@media(max-height:520px){#ctl{position:static}}
+#list section h2{font-size:28px;margin:34px 0 4px}#list section>p{margin:0 0 6px;color:var(--dim)}
+footer{background:var(--slate);padding-block:28px}footer h2{font-size:24px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:72ch}
+</style>
+<section id="v-centers" style="padding-top:26px"><div class="w"><h2 style="margin-bottom:10px">Browse by school</h2><div id="bars"></div></div>
+<div id="ctl"><div class="w"><input class="q" type="search" id="q" placeholder="Search names, topics, people" aria-label="Search the directory">
+<select class="q" id="top" aria-label="Topic"></select>
+<label for="opp"><input type="checkbox" id="opp">For students</label><button id="clr">Clear</button></div></div>
+<div class="w" style="padding-block:18px 40px"><p id="n" class="dim" role="status" style="margin:0"></p><div id="list"></div></div></section>
+</main>
+<footer><div class="w"><h2>What this covers, and what it doesn't</h2><ul>
+<li>Included: centers, institutes, and labs or programs that involve several faculty or serve the public. One professor's research group is left out, as are centers inside the affiliated hospitals.</li>
+<li>Centers that Harvard classes as cross-school are under University-wide, even when one school hosts them. The Berkman Klein Center is an example.</li>
+<li>Harvard College and the Griffin Graduate School of Arts and Sciences share the centers of the Faculty of Arts and Sciences, so they have no list of their own.</li>
+<li>The Division of Continuing Education has no entries. Harvard's index of center lists has no row for it, and its site was not searched separately.</li>
+<li>A leader is named only where a Harvard page confirmed it. Most listings give no names, so a blank means not confirmed.</li>
+<li>The opportunities board covers centers, school offices and Harvard-wide funding. It is broad but not complete. A center with nothing listed may still offer something.</li>
+<li>For the Kennedy School and the School of Education, the main programs are included and the smallest projects are left out.</li>
+<li>An automated check looks at a different part of the directory each day, so most entries are rechecked about once a week. It can miss things.</li></ul><p>Harvard keeps an index that links to each school's own list: <a href="https://oira.harvard.edu/factbook/fact-book-initiatives">Fact Book, Initiatives, Centers and Programs</a>.</p></div></footer>
+<script>
+{
+// Date of the last check of Harvard's pages. The daily update changes this line after a successful run.
+const CHECKED="2026-12-23";
+const D=[
+["Harvard Global Health Institute", "UNI", "https://globalhealth.harvard.edu/", "Connects faculty and students across the schools on global health research, education, policy and partnerships.", "GH PH", "Louise C. Ivers, faculty director", "Internships, fellowships, a student research showcase and a biweekly student bulletin for undergraduates and graduate students", "", ""],
+["Global Health Education and Learning Incubator", "UNI", "https://gheli.harvard.edu/", "Develops teaching materials and learning experiences on global health for use across the university.", "GH ED", "Sue J. Goldie, faculty director", "", "", "k"],
+["Harvard Humanitarian Initiative", "UNI", "https://hhi.harvard.edu/", "Researches war, disaster and displacement, and trains people who lead humanitarian response.", "GH HR SE", "Michael VanRooyen, director", "Hosts practicum students, fellows and research assistants", "", ""],
+["FXB Center for Health and Human Rights", "UNI", "https://fxb.harvard.edu/", "Studies how racism, poverty and stigma harm health, and publishes the Health and Human Rights journal.", "GH HR RC CH", "Jehane Sedky, executive director", "Student affiliates, internships and events", "", ""],
+["Harvard Center for Population and Development Studies", "UNI", "https://popcenter.harvard.edu/", "Brings researchers from many fields together on population change, aging, work and health.", "PH GH EC", "", "", "", ""],
+["Harvard China Health Partnership", "UNI", "https://hsph.harvard.edu/research/china-health-partnership/", "Studies China's health system and helps design and test policy changes there.", "GH HC RG", "", "", "", ""],
+["Harvard University Center for AIDS Research", "UNI", "https://cfar.globalhealth.harvard.edu/", "Supports HIV and AIDS research across Harvard's schools and affiliated hospitals.", "GH BM", "", "", "", "k"],
+["Interfaculty Initiative in Health Policy", "UNI", "https://healthpolicy.fas.harvard.edu/", "Links health policy faculty across schools and runs the university's health policy PhD.", "HC ED", "", "PhD in Health Policy", "", "k"],
+["Harvard Catalyst", "UNI", "https://catalyst.harvard.edu/", "The university's clinical and translational science center, shared with the affiliated hospitals. It supports researchers turning findings into care.", "BM HC", "", "", "", ""],
+["Harvard Innovation Labs", "UNI", "https://innovationlabs.harvard.edu/", "Startup support for students and alumni from every school: the Student i-lab, the Alumni Launch Lab and the Pagliuca Harvard Life Lab for biotech.", "BZ", "", "Student membership, advising, funding, the President's Innovation Challenge and social impact fellowships", "", ""],
+["Harvard Data Science Initiative", "UNI", "https://datascience.harvard.edu/", "Joins up data science work across the schools and supports related research and teaching.", "AI", "", "", "", ""],
+["Kempner Institute for the Study of Natural and Artificial Intelligence", "UNI", "https://kempnerinstitute.harvard.edu/", "Investigates how intelligence works in brains and machines, including large-scale AI.", "AI BM SC", "", "", "", ""],
+["Harvard Brain Science Initiative", "UNI", "https://brain.harvard.edu/", "A network for neuroscience research across the schools and hospitals.", "BM SC", "", "", "", "k"],
+["Mind Brain Behavior Interfaculty Initiative", "UNI", "https://mbb.harvard.edu/", "Links neuroscience with psychology, philosophy and other fields that study the mind.", "SC BM", "", "", "", "k"],
+["Harvard Stem Cell Institute", "UNI", "https://hsci.harvard.edu/", "A network of stem cell and regenerative medicine researchers across Harvard and its hospitals.", "BM", "", "", "", "k"],
+["Broad Institute of MIT and Harvard", "UNI", "https://www.broadinstitute.org/", "A joint biomedical institute focused on genomics and the causes of disease.", "BM SC", "", "", "", "k"],
+["Wyss Institute for Biologically Inspired Engineering", "UNI", "https://wyss.harvard.edu/", "Builds materials, devices and therapies modeled on how living things work.", "BM SC BZ", "", "", "", ""],
+["Harvard Origins of Life Initiative", "UNI", "https://origins.harvard.edu/", "Investigates how life began on Earth and whether it exists elsewhere.", "SC", "", "", "", "k"],
+["Microbial Sciences Initiative", "UNI", "https://msi.harvard.edu/", "A cross-disciplinary program on microbes and their role in the world.", "SC BM", "", "", "", ""],
+["Harvard Quantum Initiative", "UNI", "https://quantum.harvard.edu/", "A community of researchers working on quantum systems and their uses.", "SC", "", "", "", ""],
+["Salata Institute for Climate and Sustainability", "UNI", "https://salatainstitute.harvard.edu/", "Harvard's main climate institute. It links expertise across the schools to practical climate solutions.", "CL", "", "", "", ""],
+["Harvard's Solar Geoengineering Research Program", "UNI", "https://salatainstitute.harvard.edu/sgrp/", "Examines the science, technology and governance of reflecting sunlight to cool the planet.", "CL SC", "", "", "Salata Institute", ""],
+["Harvard University Center for the Environment", "UNI", "https://environment.harvard.edu/", "Encourages environmental research and teaching across disciplines.", "CL", "", "", "", ""],
+["Berkman Klein Center for Internet and Society", "UNI", "https://cyber.harvard.edu/", "Studies the internet and digital technology, including the norms and laws that shape them. Based at the Law School.", "MT LW AI", "Faculty co-directors include Yochai Benkler, William W. Fisher and Ruth L. Okediji", "", "", ""],
+["Edmond and Lily Safra Center for Ethics", "UNI", "https://ethics.harvard.edu/", "Supports teaching and research on ethical questions in public life.", "ET", "", "", "", ""],
+["Institute for Quantitative Social Science", "UNI", "https://www.iq.harvard.edu/", "Provides data, computing and methods support for social science research.", "AI EC", "", "", "", "k"],
+["Center for Geographic Analysis", "UNI", "https://gis.harvard.edu/", "Supports mapping and spatial analysis in research and teaching at any school.", "AI CI", "", "", "", ""],
+["Bloomberg Center for Cities at Harvard University", "UNI", "https://cities.harvard.edu/", "Research, teaching and programs on how cities are led and run. Based at the Kennedy School.", "CI GV", "", "", "", ""],
+["Harvard Urban Health Initiative", "UNI", "https://www.cities.harvard.edu/initiatives/harvard-urban-health-initiative/", "Works on health in cities.", "CI PH", "", "", "Bloomberg Center for Cities", "k"],
+["Center on the Developing Child", "UNI", "https://developingchild.harvard.edu/", "Turns the science of early childhood into approaches for children facing adversity.", "CH ED PH", "", "", "", ""],
+["Harvard Center for International Development", "UNI", "https://www.hks.harvard.edu/centers/cid", "Works with researchers and practitioners worldwide on poverty, health, education, governance and growth. Based at the Kennedy School.", "EC GH GV RG", "", "Has a student outreach program, events and a weekly newsletter", "", ""],
+["Harvard University Asia Center", "UNI", "https://asiacenter.harvard.edu/", "Supports the study of Asia as a whole and of issues that cross its borders.", "RG", "", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Center for African Studies", "UNI", "https://africa.harvard.edu/", "The umbrella for Africa-related work at Harvard.", "RG", "", "", "", ""],
+["David Rockefeller Center for Latin American Studies", "UNI", "https://www.drclas.harvard.edu/", "Promotes research and public understanding of Latin America's cultures, history and current affairs.", "RG", "Steven Levitsky, director", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Lakshmi Mittal and Family South Asia Institute", "UNI", "https://mittalsouthasiainstitute.harvard.edu/", "Connects faculty and students working on South Asia through research, teaching and programs, including digital health.", "RG GH PH", "", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Harvard China Fund", "UNI", "https://hcf.fas.harvard.edu/", "Supports teaching and research on China and Harvard's presence there.", "RG", "", "", "", ""],
+["Prince Alwaleed Bin Talal Islamic Studies Program", "UNI", "https://islamicstudies.harvard.edu/", "Supports the study of Islam and Muslim societies across the university.", "RE RG", "", "", "", "k"],
+["Harvard University Native American Program", "UNI", "https://hunap.harvard.edu/", "Supports Native students and Indigenous scholarship at Harvard.", "RC ED", "", "", "", "k"],
+["Mahindra Humanities Center", "UNI", "https://mahindrahumanities.harvard.edu/", "A meeting point for humanities research and public events across departments.", "AR", "", "", "", "k"],
+["Advanced Leadership Initiative", "UNI", "https://www.advancedleadership.harvard.edu/", "A fellowship program for experienced leaders who want to take on social problems later in their careers.", "BZ GV", "", "", "", "k"],
+["Nieman Foundation for Journalism", "UNI", "https://nieman.harvard.edu/", "Gives working journalists time and resources to study at Harvard.", "MT", "", "Fellowships for journalists", "", ""],
+["Ariadne Labs", "PH", "https://www.ariadnelabs.org/", "A joint center with Brigham and Women's Hospital that designs and tests better ways to deliver care, such as checklists and conversation guides.", "HC GH BZ", "Founded by Atul Gawande and Bill Berry; current director not confirmed", "", "", ""],
+["Health Systems Innovation Lab", "PH", "https://hsph.harvard.edu/research/health-systems-innovation-lab/", "Researches how health systems perform, teaches, and helps start health ventures. Runs a yearly global hackathon.", "GH HC BZ AI", "Rifat Atun", "Internships, a research collaborator program, Harvard practicums and the hackathon each spring", "", ""],
+["Center for Health Decision Science", "PH", "https://chds.hsph.harvard.edu", "Uses decision science to guide choices about health technology and public health policy.", "HC PH", "Sue J. Goldie, director", "", "", ""],
+["Center for Communicable Disease Dynamics", "PH", "https://hsph.harvard.edu/research/communicable-disease-ccdd/", "Models how infectious diseases spread and works with policymakers on the response.", "PH GH AI", "", "", "", ""],
+["Center for Climate, Health, and the Global Environment (C-CHANGE)", "PH", "https://hsph.harvard.edu/research/climate-health-c-change/", "Looks for climate solutions that also improve health and fairness.", "CL PH", "", "", "", ""],
+["Center for Health Communication", "PH", "https://hsph.harvard.edu/research/health-communication/", "Trains students, clinicians and content creators to communicate health information well.", "MT PH", "", "Training for students", "", ""],
+["Center for Global Tobacco Control", "PH", "https://hsph.harvard.edu/research/global-tobacco-control/", "Research and training that inform tobacco policy worldwide.", "PH GH", "", "", "", ""],
+["Center for Work, Health, and Well-being", "PH", "https://hsph.harvard.edu/research/center-for-work-health-and-well-being/", "Studies how workplaces can protect workers' safety and health.", "PH", "", "", "", ""],
+["Center on Causes and Prevention of Cardiovascular Disease", "PH", "https://hsph.harvard.edu/research/cardiovascular-disease-prevention/", "Combines population, basic and clinical research on heart disease.", "PH BM", "", "", "", ""],
+["Center for Biostatistics in AIDS Research", "PH", "https://hsph.harvard.edu/research/biostatistics-aids-cbar/", "Designs and analyzes studies of HIV and other infections.", "GH AI", "", "", "", ""],
+["CAUSALab", "PH", "https://hsph.harvard.edu/research/causalab/", "Uses health data to answer cause-and-effect questions for clinicians, regulators and the public.", "AI PH HC", "", "", "", ""],
+["Zhu Family Center for Global Cancer Prevention", "PH", "https://hsph.harvard.edu/research/cancer-prevention/", "Develops new approaches to preventing cancer through research and education.", "PH GH", "", "", "", ""],
+["Harvard Chan Microbiome in Public Health Center", "PH", "https://hsph.harvard.edu/research/microbiome/", "Studies how the body's microbes relate to chronic disease.", "BM PH", "", "", "", ""],
+["Harvard Chan NIEHS Center for Environmental Health", "PH", "https://hsph.harvard.edu/research/environmental-health-niehs/", "Builds environmental health research with a focus on communities and environmental justice.", "CL PH", "", "", "", ""],
+["Harvard Center for Risk Analysis", "PH", "https://hsph.harvard.edu/research/risk-analysis/", "Applies risk and decision science to health and environmental threats.", "PH CL", "", "", "", ""],
+["Harvard Injury Control Research Center", "PH", "https://hsph.harvard.edu/research/injury-control/", "Works to reduce injury and violence through research, evaluation and training.", "PH", "", "", "", ""],
+["Harvard Opinion Research Program", "PH", "https://hsph.harvard.edu/research/opinion-research/", "Runs public opinion surveys on health and social policy.", "PH GV", "", "", "", ""],
+["Healthcare Quality and Outcomes Lab", "PH", "https://hsph.harvard.edu/research/health-quality/", "Produces evidence on making care better, fairer and more resilient.", "HC", "", "", "", ""],
+["Healthy Buildings Program", "PH", "https://www.hsph.harvard.edu/healthybuildings/", "Researches how indoor environments affect health, working with businesses.", "PH CI", "", "", "", ""],
+["Hoffman Program for Chemicals and Health", "PH", "https://hsph.harvard.edu/research/hoffman-program/", "Research, education and advocacy for people with multiple chemical sensitivity.", "PH", "", "", "", ""],
+["Initiative on Health and Homelessness", "PH", "https://hsph.harvard.edu/research/health-and-homelessness/", "A network of researchers and practitioners improving outcomes for people without housing.", "PH EC", "", "", "", ""],
+["India Research Center", "PH", "https://hsph.harvard.edu/research/india-center/", "The school's Mumbai base for projects, education and communication across India.", "GH RG", "", "", "", ""],
+["India Health Systems Reform Project", "PH", "https://hsph.harvard.edu/research/india-health-systems/", "Works on strengthening India's health systems.", "GH HC RG", "", "", "", ""],
+["Future of Health and Economic Resiliency in Africa", "PH", "https://hsph.harvard.edu/research/health-economic-resiliency-africa/", "A forum for research and dialogue on health and economic strength in Africa.", "GH RG EC", "", "", "", ""],
+["Africa Research, Implementation Science, and Education (ARISE) Network", "PH", "https://hsph.harvard.edu/research/arise-network/", "A research and training network with African institutions, started in 2014.", "GH RG", "", "", "", ""],
+["The Global Health Delivery Project", "PH", "https://hsph.harvard.edu/research/global-health-delivery-project/", "Improves how care is delivered worldwide through digital tools, research and training.", "GH HC MT", "", "", "", ""],
+["Defeating Malaria", "PH", "https://hsph.harvard.edu/research/defeating-malaria/", "A university project that produces and shares knowledge for malaria control and eradication.", "GH", "", "", "", ""],
+["Maternal Health Task Force", "PH", "https://hsph.harvard.edu/research/maternal-health-task-force/", "A global community working to end preventable maternal deaths and illness.", "GH CH", "", "", "", ""],
+["Maternal and Child Health Center of Excellence", "PH", "https://hsph.harvard.edu/research/maternal-child-health/", "Training and research in maternal and child health.", "CH PH", "", "Academic, research and service-learning opportunities for students", "", ""],
+["Global Health Research and Training in Non-Communicable Diseases and Perinatal Epidemiology", "PH", "https://hsph.harvard.edu/research/training-noncommunicable-disease/", "Tests and improves ways to prevent maternal, newborn and chronic conditions worldwide.", "GH CH", "", "", "", ""],
+["Nutrition and Global Health Program", "PH", "https://hsph.harvard.edu/research/nutrition-and-global-health/", "Studies the causes and effects of malnutrition to develop solutions.", "GH PH", "", "", "", ""],
+["Prevention Research Center on Nutrition and Physical Activity", "PH", "https://hsph.harvard.edu/research/nutrition-physical-activity/", "Works with communities on healthy eating and active living.", "PH CH", "", "", "", ""],
+["STRIPED: Strategic Training Initiative for the Prevention of Eating Disorders", "PH", "https://hsph.harvard.edu/research/eating-disorders-striped/", "A training and research incubator for preventing eating disorders.", "PH", "", "", "", ""],
+["Lee Kum Sheung Center for Health and Happiness", "PH", "https://hsph.harvard.edu/research/health-happiness/", "Studies how happiness and well-being relate to good health.", "PH", "", "", "", ""],
+["Thich Nhat Hanh Center for Mindfulness in Public Health", "PH", "https://www.mindfulpublichealth.org/", "Research and public engagement on mindfulness.", "PH", "", "", "", ""],
+["The Healthy Aging Initiative", "PH", "https://hsph.harvard.edu/research/healthy-aging/", "Joins laboratory science and public health to study aging.", "PH BM", "", "", "", ""],
+["Population Mental Health Lab", "PH", "https://hsph.harvard.edu/research/population-mental-health-lab/", "Training, research and public resources on improving mental health across whole populations.", "PH GH", "Karestan Koenen", "", "", ""],
+["Community Safety Evaluation Lab", "PH", "https://hsph.harvard.edu/research/community-safety/", "Studies the causes and effects of violence, especially youth violence and extremism.", "PH LW", "", "", "", ""],
+["Social Policies for Health Equity Research Center", "PH", "https://hsph.harvard.edu/research/social-policies-health-equity-sphere/", "Tracks local US pandemic-era policies to see how they affected health gaps.", "PH RC GV", "", "", "", ""],
+["SOGIE Health Equity Research Collaborative", "PH", "https://hsph.harvard.edu/research/sogie/", "Research toward health equity across sexual orientation and gender identity.", "PH RC", "", "", "", ""],
+["Public Health Disparities Geocoding Project", "PH", "https://hsph.harvard.edu/research/geocoding-project/", "Free methods for using area-level data to monitor health inequities.", "PH AI RC", "", "", "", ""],
+["Emergency Preparedness Research, Evaluation, and Practice Program", "PH", "https://hsph.harvard.edu/research/preparedness/", "Trains organizations to prepare for and respond to emergencies.", "PH SE", "", "", "", ""],
+["National Preparedness Leadership Initiative", "PH", "https://npli.sph.harvard.edu/", "A crisis leadership program run with the Kennedy School.", "SE PH", "", "", "", "k"],
+["Atrocity Prevention Lab", "PH", "https://hsph.harvard.edu/research/atrocity-prevention-lab/", "Uses spatial methods and technology to help prevent atrocities and conflict.", "HR GH MT", "", "", "", ""],
+["Program on Health Care Negotiation and Conflict Resolution", "PH", "https://hsph.harvard.edu/research/health-care-negotiation-conflict-resolution/", "Teaches health leaders to handle disputes and negotiation.", "HC", "", "", "", ""],
+["Education and Research Center for Occupational Safety and Health", "PH", "https://hsph.harvard.edu/research/education-research-occupational-health/", "Trains occupational health and safety professionals.", "PH", "", "Funding and research mentoring for enrolled students and postdocs", "", ""],
+["Cancer Implementation Science", "PH", "https://hsph.harvard.edu/research/cancer-implementation-science/", "Helps Massachusetts communities put proven cancer prevention into practice.", "PH HC", "", "", "", ""],
+["Boston Cell Death Initiative", "PH", "https://hsph.harvard.edu/research/cell-death-initiative/", "A network of Boston-area labs that study how cells die.", "BM", "", "", "", ""],
+["John B. Little Center for Radiation Sciences", "PH", "https://hsph.harvard.edu/research/radiation-sciences/", "Studies the health effects of radiation.", "PH BM", "", "", "", ""],
+["MEMCARE Superfund Research Center", "PH", "https://hsph.harvard.edu/research/memcare/", "Examines how metals affect memory in later life, and how to remove them from drinking water.", "CL PH", "", "", "", ""],
+["National Studies on Air Pollution and Health", "PH", "https://hsph.harvard.edu/research/air-pollution-health/", "Applies data science to air pollution, climate and health.", "CL AI PH", "", "", "", ""],
+["Program in Cancer Epidemiology and Prevention", "PH", "https://hsph.harvard.edu/research/cancer-epidemiology-and-prevention/", "A long-running program that trains cancer epidemiologists.", "PH", "", "", "", ""],
+["Program in Cardiovascular Epidemiology", "PH", "https://hsph.harvard.edu/research/cardiovascular-epidemiology/", "Brings together specialists in the epidemiology of heart disease.", "PH", "", "", "", ""],
+["Program in Genetic Epidemiology and Statistical Genetics", "PH", "https://hsph.harvard.edu/research/genetic-epidemiology-and-statistical-genetics/", "Uses statistical genetics to understand and predict chronic disease.", "PH AI BM", "", "", "", ""],
+["Program in Quantitative Genomics", "PH", "https://hsph.harvard.edu/research/quantitative-genomics/", "Develops methods for very large genetic and health datasets.", "AI BM", "", "", "", ""],
+["Quantitative Biomedical Research Center", "PH", "https://hsph.harvard.edu/research/quantitative-biomedical/", "Provides data and software engineering support to biomedical researchers.", "AI BM", "", "", "", ""],
+["Harvard Chan Bioinformatics Core", "PH", "https://hsph.harvard.edu/research/bioinformatics/", "Offers bioinformatics analysis and training to Harvard researchers.", "AI BM", "", "Training", "", ""],
+["Analysis Group Initiative on Precision Health (HAPI)", "PH", "https://www.hapi-rwe.org/", "A joint academic and industry platform that applies AI and large medical datasets to real-world evidence.", "AI HC BZ", "", "", "", ""],
+["Apple Women's Health Study", "PH", "https://hsph.harvard.edu/research/apple-womens-health-study/", "A large long-term study of menstrual cycles and how they relate to health.", "PH RC MT", "", "", "", ""],
+["The Nurses' Health Study", "PH", "https://nurseshealthstudy.org/", "One of the largest long-term studies of chronic disease risk in women.", "PH", "", "", "", ""],
+["Health Professionals Follow-Up Study", "PH", "https://hsph.harvard.edu/research/health-professionals/", "A long-term study of diet and serious illness in men.", "PH", "", "", "", ""],
+["Dana-Farber/Harvard Cancer Center", "HMS", "https://www.dfhcc.harvard.edu/", "Coordinates cancer research across Harvard and its hospitals.", "BM HC", "", "", "", "k"],
+["HMS Center for Bioethics", "HMS", "https://bioethics.hms.harvard.edu/", "Teaching and research on ethical questions in medicine and science.", "ET HC", "", "", "", "k"],
+["HMS Center for Primary Care", "HMS", "https://primarycare.hms.harvard.edu/", "Worked on improving and teaching primary care.", "HC ED", "", "", "", "kr"],
+["HMS Center for Palliative Care", "HMS", "https://pallcare.hms.harvard.edu/", "Education for clinicians on serious illness and end-of-life care.", "HC ED", "", "", "", "k"],
+["Osher Center for Integrative Medicine", "HMS", "https://oshercenter.org/", "Studies approaches that combine conventional and complementary care. Run with Brigham and Women's Hospital.", "HC", "", "", "", "k"],
+["HMS Center for Hereditary Deafness", "HMS", "https://hearing.harvard.edu/", "Researches genetic hearing loss.", "BM", "", "", "", "k"],
+["HMS Center for Glycoscience", "HMS", "https://www.bidmc.org/research/research-by-department/surgery/centers-and-programs/harvard-medical-school-center-for-glycosciences", "Studies the role of complex sugars in biology and disease. Based at Beth Israel Deaconess.", "BM", "", "", "", "k"],
+["Center for the Integration of Medicine and Innovative Technology (CIMIT)", "HMS", "http://www.cimit.org/", "Helps clinicians and engineers develop new medical technology.", "HC BZ", "", "", "", "k"],
+["MIT/HMS Center for Magnetic Resonance", "HMS", "http://web.mit.edu/fbml/mit_harvard_cmr/index.shtml", "A shared magnetic resonance research facility.", "BM SC", "", "", "", "k"],
+["Harvard-MIT Division of Health Sciences and Technology (HST)", "HMS", "https://hst.harvard.edu/", "A joint program that trains physicians, scientists and engineers together.", "BM ED SC", "", "MD and PhD training", "", "k"],
+["Harvard Program in Therapeutic Science (HiTS)", "HMS", "https://hits.harvard.edu/", "Works on the science behind discovering and testing medicines.", "BM", "", "", "", "k"],
+["Harvard Mahoney Neuroscience Institute", "HMS", "https://neuro.hms.harvard.edu/centers-and-initiatives/about-hmni", "Supports neuroscience research and shares it with the public.", "BM", "", "", "", "k"],
+["Harvard Division of Nutrition", "HMS", "https://nutrition.hms.harvard.edu/", "Coordinates nutrition research and training at the medical school and hospitals.", "HC PH", "", "", "", "k"],
+["HMS Division of Sleep Medicine", "HMS", "https://sleep.med.harvard.edu/", "Research and education on sleep and its effect on health.", "HC BM", "", "", "", "k"],
+["HMS Celiac Research Program", "HMS", "https://hms.harvard.edu/departments/hms-celiac-research-program", "Research and education on celiac disease.", "BM HC", "", "", "", "k"],
+["HMS Initiative for RNA Medicine", "HMS", "https://www.bidmc.org/research/research-centers/hms-initiative-for-rna-medicine", "Explores RNA in disease and treatment. Based at Beth Israel Deaconess.", "BM", "", "", "", "k"],
+["HMS Orthopedic Trauma Initiative", "HMS", "https://hms.harvard.edu/research/research-departments-centers-initiatives-more", "Links orthopedic trauma work across the hospitals.", "HC", "", "", "", "kl"],
+["Arts and Humanities Initiative at HMS", "HMS", "https://ghsm.hms.harvard.edu/education/arts-and-humanities-initiative", "Brings the arts and humanities into medical education.", "AR ED", "", "", "", "k"],
+["Initiative to Integrate Oral Health and Medicine", "DEN", "https://www.hsdm.harvard.edu/initiative-integrate-oral-health-and-medicine", "Brings academics, health leaders and policymakers together to join dental care with primary care.", "HC", "Lisa Simon, director", "", "", ""],
+["100 Million Mouths Campaign", "DEN", "https://www.hsdm.harvard.edu/100-million-mouths-campaign", "Trains champions who build oral health into primary care education.", "HC ED", "", "", "", ""],
+["SMILE-Bridge", "DEN", "https://www.hsdm.harvard.edu/news/2026/07/heidelberg-harvard-funds-international-collaboration-aimed-addressing-global-oral", "A 2026 partnership with Heidelberg University on oral health in disadvantaged communities worldwide.", "GH", "", "", "", "l"],
+["Office of Global and Community Health", "DEN", "https://gheli.harvard.edu/harvard-school-dental-medicine", "Develops oral public health projects in the US and abroad.", "GH PH", "", "Externship and research opportunities for students", "", "l"],
+["HBS AI Institute", "HBS", "https://aiinstitute.hbs.edu/", "Studies how businesses must change to make use of AI. Until 2026 it was the Digital Data Design Institute (D^3).", "AI BZ", "", "Associates program, events and newsletter", "", ""],
+["Health Care Initiative", "HBS", "https://www.hbs.edu/healthcare", "The school's hub for health care research, teaching and its health care alumni community.", "HC BZ", "", "MBA health care programs; the site also features the Blavatnik Fellowship for life science ventures", "", ""],
+["Arthur Rock Center for Entrepreneurship", "HBS", "http://www.hbs.edu/entrepreneurship/", "Supports entrepreneurship across the school.", "BZ", "", "", "", ""],
+["Laboratory for Innovation Science at Harvard (LISH)", "HBS", "https://lish.harvard.edu/", "Runs real innovation challenges and studies what makes them work.", "BZ AI", "", "", "", ""],
+["Institute for Business in Global Society (BiGS)", "HBS", "https://www.hbs.edu/bigs", "Asks how business can help with problems facing society.", "BZ EC", "", "", "", ""],
+["Institute for Strategy and Competitiveness", "HBS", "https://www.hbs.edu/faculty/research/Pages/initiatives-projects.aspx", "Studies competition, company strategy and the competitiveness of places.", "BZ EC", "", "", "", "l"],
+["Social Enterprise Initiative", "HBS", "http://www.hbs.edu/socialenterprise/", "Applies business practice to social change.", "BZ EC", "", "", "", ""],
+["Impact Investments", "HBS", "https://www.hbs.edu/impact-investing", "Studies companies that aim for social benefit alongside profit.", "BZ EC", "", "", "", ""],
+["Business and Environment Initiative", "HBS", "http://www.hbs.edu/environment/", "Helps business leaders understand and act on environmental problems.", "CL BZ", "", "", "", ""],
+["Global Initiative", "HBS", "http://www.hbs.edu/global/", "Supports international research and teaching at the school.", "BZ RG", "", "", "", ""],
+["Leadership Initiative", "HBS", "http://www.hbs.edu/leadership/", "Researches leadership and how people develop it.", "BZ", "", "", "", ""],
+["Managing the Future of Work", "HBS", "https://www.hbs.edu/managing-the-future-of-work/Pages/default.aspx", "Practical research on how work and jobs are changing.", "BZ EC", "", "", "", ""],
+["Private Capital Project", "HBS", "https://www.hbs.edu/private-capital/Pages/default.aspx", "Connects researchers with venture capital and private equity.", "BZ", "", "", "", ""],
+["Race, Gender and Equity Initiative", "HBS", "https://www.hbs.edu/race-gender-equity/Pages/default.aspx", "Turns research on inequality into workplace practice.", "RC BZ", "", "", "", ""],
+["Behavioral Finance and Financial Stability", "HBS", "https://www.hbs.edu/behavioral-finance-and-financial-stability/Pages/default.aspx", "Research on predicting and preventing financial instability.", "BZ EC", "", "", "", ""],
+["Business History Initiative", "HBS", "http://www.hbs.edu/businesshistory/", "Uses history to inform business research and teaching.", "BZ AR", "", "", "", ""],
+["Creating Emerging Markets", "HBS", "http://www.hbs.edu/creating-emerging-markets/", "Documents business leadership in Africa, Asia and Latin America.", "BZ RG", "", "", "", ""],
+["U.S. Competitiveness Project", "HBS", "http://www.hbs.edu/competitiveness/", "Studies what business leaders can do to strengthen the US economy.", "BZ EC", "", "", "", ""],
+["Israel and the Regional Economy", "HBS", "https://www.hbs.edu/about/research/israel-regional-economy", "Faculty research on economic issues in Israel and its region.", "BZ RG", "", "", "", ""],
+["Case Method Project", "HBS", "https://www.hbs.edu/case-method-project/Pages/default.aspx", "Brings case teaching to high school and college history and civics classes.", "ED", "", "", "", ""],
+["Ash Center for Democratic Governance and Innovation", "HKS", "https://ash.harvard.edu", "Researches democracy, government innovation and public policy in Asia.", "GV", "", "", "", ""],
+["Belfer Center for Science and International Affairs", "HKS", "https://www.belfercenter.org/", "The school's hub for security, diplomacy, energy, environment and technology policy.", "SE CL MT", "", "", "", ""],
+["Carr-Ryan Center for Human Rights", "HKS", "https://www.hks.harvard.edu/centers/carr-ryan", "Research, teaching and training on human rights.", "HR", "", "", "", ""],
+["Center for Public Leadership", "HKS", "https://www.hks.harvard.edu/centers/cpl", "Develops principled leaders for government, civil society and business.", "GV", "", "", "", ""],
+["Institute of Politics", "HKS", "https://iop.harvard.edu/", "Connects students with politicians and policymakers on a nonpartisan basis.", "GV", "", "Programs aimed at undergraduates interested in public service", "", ""],
+["Malcolm Wiener Center for Social Policy", "HKS", "https://www.hks.harvard.edu/centers/wiener", "Studies what blocks equality and access to opportunity.", "EC GV", "", "", "", ""],
+["Mossavar-Rahmani Center for Business and Government", "HKS", "https://www.hks.harvard.edu/centers/mrcbg", "Policy analysis on problems where the public and private sectors meet.", "EC BZ GV", "", "", "", ""],
+["Shorenstein Center on Media, Politics and Public Policy", "HKS", "https://shorensteincenter.org/", "Studies how media and technology affect politics and policy.", "MT GV", "", "", "", ""],
+["Taubman Center for State and Local Government", "HKS", "https://www.hks.harvard.edu/centers/taubman", "Works to improve how US states and cities are run.", "GV CI", "", "", "", ""],
+["Women and Public Policy Program", "HKS", "https://www.hks.harvard.edu/centers/wappp", "Research and training to close gender gaps worldwide.", "RC GV", "", "", "", ""],
+["Rajawali Foundation Institute for Asia", "HKS", "https://ash.harvard.edu/rajawali-foundation-institute-asia", "Research and training on public policy in Asia.", "RG GV", "", "", "Ash Center", "k"],
+["HKS Healthcare Policy Program", "HKS", "https://www.hks.harvard.edu/centers/mrcbg/programs/health", "Work on health care policy.", "HC GV", "", "", "Mossavar-Rahmani Center", "k"],
+["Learning and Educational Achievement in Pakistan Schools (LEAPS)", "HKS", "https://www.leaps.hks.harvard.edu/", "Long-running research on schooling in Pakistan.", "ED RG EC", "", "", "", "k"],
+["Growth Lab", "HKS", "https://growthlab.cid.harvard.edu/", "Research on what drives economic growth in countries and regions.", "EC RG", "", "", "Center for International Development", "k"],
+["Building State Capability", "HKS", "https://bsc.cid.harvard.edu", "Helps governments get better at carrying out policy.", "GV EC", "", "", "Center for International Development", "k"],
+["Social Protection Initiative", "HKS", "https://www.hks.harvard.edu/centers/cid/research-teaching/research-programs-initiatives/social-protection-initiative", "Research on social protection programs.", "EC GV", "", "", "Center for International Development", "k"],
+["Government Performance Lab", "HKS", "https://govlab.hks.harvard.edu", "Works with governments to improve how public services are delivered.", "GV", "", "", "", "k"],
+["The People Lab", "HKS", "https://www.peoplelab.hks.harvard.edu/", "Research on the public sector workforce and how residents experience government.", "GV", "", "", "", "k"],
+["Greater Boston Applied Field Lab", "HKS", "https://fieldlabs.hks.harvard.edu/", "Pairs students with local governments on practical projects.", "GV CI", "", "Project work with local governments", "", "k"],
+["Joint Center for Housing Studies", "HKS", "https://www.jchs.harvard.edu/", "Research and education on US housing, shared with the Design School.", "CI EC", "", "", "", ""],
+["Rappaport Institute for Greater Boston", "HKS", "https://www.hks.harvard.edu/centers/taubman/programs-research/rappaport", "Connects Harvard with public policy in Greater Boston.", "CI GV", "", "", "Taubman Center", "k"],
+["Stone Program in Wealth Distribution, Inequality and Social Policy", "HKS", "https://inequality.hks.harvard.edu/", "Research and training on economic inequality.", "EC", "", "", "", "k"],
+["Project on Workforce", "HKS", "https://www.pw.hks.harvard.edu/", "Studies paths between education and good jobs.", "EC ED", "", "", "", "k"],
+["Social Innovation and Change Initiative", "HKS", "https://sici.hks.harvard.edu/", "Supports people building social ventures and change efforts.", "BZ GV", "", "", "", "k"],
+["Harvard Impact Labs", "HKS", "https://impactlabs.harvard.edu/", "Supports research aimed at solving public problems.", "GV", "", "", "", "k"],
+["Program in Criminal Justice Policy and Management", "HKS", "https://www.hks.harvard.edu/centers/wiener/programs/criminaljustice", "Research on criminal justice policy.", "LW GV", "", "", "Wiener Center", "k"],
+["Program on Education Policy and Governance", "HKS", "https://www.hks.harvard.edu/centers/taubman/programs-research/pepg", "Research on education policy and school reform.", "ED GV", "", "", "Taubman Center", "k"],
+["Project on Indigenous Governance and Development", "HKS", "https://indigenousgov.hks.harvard.edu", "Research on self-governance and economic development in Native nations.", "GV RC", "", "", "", "k"],
+["William Monroe Trotter Collaborative for Social Justice", "HKS", "https://trotter.hks.harvard.edu/", "Work on organizing and advocacy for racial justice.", "RC GV", "", "", "", "k"],
+["Harvard Environmental Economics Program", "HKS", "https://heep.hks.harvard.edu/", "Research on the economics of environmental policy.", "CL EC", "", "", "", "k"],
+["Program on Science, Technology and Society", "HKS", "https://sts.hks.harvard.edu/", "Studies how science and technology interact with society and politics.", "MT GV", "", "", "", "k"],
+["Science, Technology and Public Policy Program", "HKS", "http://www.belfercenter.org/program/science-technology-and-public-policy/", "Research on science and technology policy.", "MT GV", "", "", "Belfer Center", "k"],
+["Middle East Initiative", "HKS", "http://www.belfercenter.org/project/middle-east-initiative", "Research and training on policy in the Middle East.", "RG SE", "", "", "Belfer Center", "k"],
+["International Security Program", "HKS", "https://www.belfercenter.org/program/international-security", "Research on international security threats.", "SE", "", "", "Belfer Center", "k"],
+["Global LGBTQI+ Human Rights Program", "HKS", "https://www.hks.harvard.edu/centers/carr-ryan/programs/global-lgbtqi-human-rights", "Works on LGBTQI+ rights worldwide.", "HR RC", "", "", "Carr-Ryan Center", "k"],
+["Harvard Climate Internship Program", "HKS", "https://www.hks.harvard.edu/centers/mrcbg/programs/hcip", "Places students in climate-related internships.", "CL", "", "Internships", "Mossavar-Rahmani Center", "k"],
+["Petrie-Flom Center for Health Law Policy, Biotechnology, and Bioethics", "HLS", "https://petrieflom.law.harvard.edu/", "The law school's health law center, covering health policy, biotechnology, medical AI and bioethics.", "HC LW ET", "I. Glenn Cohen, faculty director; Susannah Baruch, executive director", "Public events and a student writing competition for law students", "", ""],
+["Center for Health Law and Policy Innovation", "HLS", "https://hls.harvard.edu/areas-of-interest/health-law", "Legal and policy work on access to health care and food.", "HC LW", "Emily M. Broad Leib, director", "", "", "kl"],
+["Access to Justice Lab", "HLS", "https://a2jlab.org/", "Runs randomized trials to find what helps low-income people in the legal system.", "LW", "Jim Greiner, faculty director", "", "", ""],
+["Program on Negotiation", "HLS", "https://www.pon.harvard.edu/", "A Harvard, MIT and Tufts consortium for research and training in negotiation.", "LW BZ", "", "", "", ""],
+["Harvard Negotiation Project", "HLS", "https://www.pon.harvard.edu/category/research_projects/harvard-negotiation-project/", "Develops negotiation theory and practice.", "LW", "", "", "Program on Negotiation", ""],
+["Harvard Negotiation and Mediation Clinical Program", "HLS", "https://hnmcp.law.harvard.edu/", "Clinical work on negotiation, mediation and dispute systems.", "LW", "", "Clinic for law students", "", ""],
+["Human Rights Program", "HLS", "https://hrp.law.harvard.edu/", "Supports human rights research and practice at the law school.", "HR LW", "", "", "", ""],
+["Harvard Law School Project on Disability", "HLS", "https://hpod.law.harvard.edu/", "Scholarship and free legal advocacy for people with disabilities worldwide.", "HR LW RC", "", "", "", ""],
+["Program on International Law and Armed Conflict", "HLS", "https://pilac.law.harvard.edu/", "Research and briefings on the law of armed conflict.", "SE LW HR", "", "", "", ""],
+["National Security Law and Policy Initiative", "HLS", "https://hls.harvard.edu/faculty/kristen-eichensehr/", "Work on national security law.", "SE LW", "Kristen E. Eichensehr, faculty director", "", "", "kl"],
+["Institute for Global Law and Policy", "HLS", "https://iglp.law.harvard.edu/", "Studies how global governance works and how it could be different.", "LW EC", "", "", "", ""],
+["East Asian Legal Studies Program", "HLS", "https://eals.law.harvard.edu/", "Studies the law and legal history of East Asia.", "LW RG", "William P. Alford, director", "", "", ""],
+["Program in Islamic Law", "HLS", "https://pil.law.harvard.edu/", "Research, publications and an online portal on Islamic law.", "LW RE", "", "", "", ""],
+["Program on Law and Society in the Muslim World", "HLS", "https://plsmw.law.harvard.edu/", "Research on law and society in Muslim-majority and minority settings.", "LW RE RG", "", "Fellowships", "", ""],
+["Julis-Rabinowitz Program on Jewish and Israeli Law", "HLS", "https://pjil.law.harvard.edu/", "Scholarship on Jewish law and Israeli law.", "LW RE", "", "", "", ""],
+["Program on Biblical Law and Christian Legal Studies", "HLS", "https://pblcls.law.harvard.edu/", "Studies Biblical law and prepares students for service-oriented careers.", "LW RE", "", "", "", ""],
+["Charles Hamilton Houston Institute for Race and Justice", "HLS", "https://charleshamiltonhouston.org/", "Develops evidence-based legal approaches to racial civil rights.", "RC LW", "", "", "", ""],
+["Institute to End Mass Incarceration", "HLS", "https://endmassincarceration.org/", "Combines advocacy, new ideas and a clinic to reduce incarceration.", "LW RC", "Andrew Manuel Crespo, executive faculty director", "Clinic for law students", "", ""],
+["Systemic Justice Project", "HLS", "https://systemicjustice.org/", "Teaches students to analyze and respond to systemic injustice.", "LW", "Jon D. Hanson, director", "", "", ""],
+["Youth Advocacy and Policy Lab (Y-Lab)", "HLS", "https://ylab.law.harvard.edu/", "Pushes for trauma-sensitive schools and child-serving systems.", "CH LW ED", "", "Clinics and courses", "", ""],
+["Center for Labor and a Just Economy", "HLS", "https://clje.law.harvard.edu/", "Researches work, labor law and workers' lives.", "EC LW", "Sharon Block, executive director", "", "", ""],
+["Center on the Legal Profession", "HLS", "https://clp.law.harvard.edu/", "Studies how the legal profession works worldwide.", "LW", "John Coates, research director", "", "", ""],
+["Environmental and Energy Law Program", "HLS", "https://eelp.law.harvard.edu/", "Tracks and explains environmental and energy policy and court decisions.", "CL LW", "Jody Freeman, director", "", "", ""],
+["Brooks McCormick Jr. Animal Law and Policy Program", "HLS", "https://animal.law.harvard.edu/", "Works to improve how the law treats animals.", "LW ET", "", "", "", ""],
+["John M. Olin Center for Law, Economics, and Business", "HLS", "https://laweconcenter.law.harvard.edu/", "Supports research in law and economics.", "LW EC", "", "Student fellowships", "", ""],
+["Program on Corporate Governance", "HLS", "https://pcg.law.harvard.edu/", "Research and debate on how companies are governed.", "BZ LW", "Lucian A. Bebchuk, director", "", "", ""],
+["Program on Institutional Investors", "HLS", "http://www.pii.law.harvard.edu/", "Research on large investors such as pension funds.", "BZ LW", "", "", "", ""],
+["Shareholder Rights Project", "HLS", "http://www.srp.law.harvard.edu/", "Worked with public pension funds and charities on corporate governance.", "BZ LW", "", "", "", ""],
+["Program on Behavioral Economics and Public Policy", "HLS", "https://hls.harvard.edu/program-on-behavioral-economics-and-public-policy/", "Looks at how behavioral economics applies to law and policy.", "EC LW GV", "", "", "", ""],
+["Program on Law and Political Economy", "HLS", "https://lpe.law.harvard.edu/", "Studies how law shapes economic power and fairness.", "LW EC", "", "", "", ""],
+["Foundations of Private Law", "HLS", "http://blogs.harvard.edu/privatelaw/", "Interdisciplinary research on contracts, property and torts.", "LW", "", "", "", ""],
+["Tax Law Program", "HLS", "https://tax.law.harvard.edu/", "Courses, seminars and reading groups on US tax law.", "LW EC", "", "", "", ""],
+["Project Zero", "GSE", "https://pz.harvard.edu/", "Researches creativity, thinking and learning, and shares classroom practices.", "ED AR", "", "", "", ""],
+["Center for Education Policy Research", "GSE", "https://cepr.harvard.edu/", "Uses large datasets to answer education policy questions.", "ED AI", "", "", "", ""],
+["Center for Digital Thriving", "GSE", "https://digitalthriving.gse.harvard.edu/", "Creates resources that help people do well in a tech-filled world.", "MT ED CH", "", "", "", ""],
+["EdRedesign", "GSE", "https://edredesign.org/", "Supports local partnerships that back children from birth to career.", "ED CH", "", "", "", ""],
+["Immigration Initiative at Harvard", "GSE", "https://immigrationinitiative.harvard.edu/", "Supports scholarship on immigration policy and immigrant communities.", "HR ED RC", "", "", "", ""],
+["Making Caring Common", "GSE", "https://mcc.gse.harvard.edu/", "Guidance on helping young people become caring and ethical.", "ED CH ET", "", "", "", ""],
+["Saul Zaentz Early Education Initiative", "GSE", "https://zaentz.gse.harvard.edu/", "Resources for people who teach and care for young children.", "ED CH", "", "", "", ""],
+["Democratic Knowledge Project", "GSE", "https://www.democraticknowledgeproject.org/", "Works with schools on civic education.", "ED GV", "", "", "", ""],
+["Reach Every Reader", "GSE", "https://reacheveryreader.gse.harvard.edu/", "Builds tools that help children become readers.", "ED CH", "", "", "", ""],
+["Public Education Leadership Project", "GSE", "https://pelp.fas.harvard.edu/", "Leadership training for school district administrators.", "ED BZ", "", "", "", ""],
+["Initiative on Superintendent as Civic Leader", "GSE", "https://scl.gse.harvard.edu/", "Builds superintendents' civic and political leadership skills.", "ED GV", "", "", "", ""],
+["Refugee REACH", "GSE", "https://www.reach.gse.harvard.edu/", "Research and community around education for refugees.", "ED HR", "Sarah Dryden-Peterson, director", "", "", "k"],
+["Education Lab for Latin America (ELLA)", "GSE", "https://ella.gse.harvard.edu/", "Education research in Latin America.", "ED RG", "", "", "", "k"],
+["Collaborative on Academic Careers in Higher Education (COACHE)", "GSE", "https://coache.gse.harvard.edu/", "Surveys faculty and helps colleges improve academic workplaces.", "ED", "", "", "", "k"],
+["Data Wise Project", "GSE", "https://datawise.gse.harvard.edu/", "Helps educators use evidence to improve teaching.", "ED", "", "", "", "k"],
+["EASEL Lab", "GSE", "https://easel.gse.harvard.edu/", "Research on children's social and emotional learning.", "ED CH", "", "", "", "k"],
+["Child-Centered AI Lab", "GSE", "https://childcenteredai.org/", "Research on AI designed for children.", "AI CH ED", "", "", "", "k"],
+["Creative Computing Lab", "GSE", "https://creativecomputing.gse.harvard.edu/", "Research on creative approaches to learning with computers.", "ED MT", "", "", "", "k"],
+["Leadership Initiative for Faith and Education (L.I.F.E.)", "GSE", "https://life.gse.harvard.edu/", "Work at the meeting point of faith and education.", "ED RE", "", "", "", "k"],
+["Harvard Center for Green Buildings and Cities", "GSD", "https://harvardcgbc.org/", "Connects research to better building processes, systems and products.", "CI CL", "", "", "", ""],
+["Aga Khan Program at the GSD", "GSD", "https://www.gsd.harvard.edu/research/research-initiatives/aga-khan-program-at-the-gsd/", "Studies architecture and landscape in Muslim societies.", "CI RG", "", "", "", "k"],
+["Laboratory for Design Technologies", "GSD", "https://www.gsd.harvard.edu/research/research-initiatives/laboratory-for-design-technologies/", "A shared platform for research on technology in design.", "CI MT", "", "", "", "k"],
+["Harvard Mellon Urban Initiative", "GSD", "https://mellonurbanism.harvard.edu/", "Links urban studies with the humanities.", "CI AR", "", "", "", "k"],
+["Just City Lab", "GSD", "https://www.designforthejustcity.org/", "Asks how design can make cities fairer.", "CI RC", "", "", "", "k"],
+["Healthy Places Lab", "GSD", "https://research.gsd.harvard.edu/healthy/", "Research on how places affect health.", "CI PH", "", "", "", "k"],
+["Office for Urbanization", "GSD", "http://officeforurbanization.org/", "Design research on current urban questions.", "CI", "", "", "", "k"],
+["Responsive Environments and Artifacts Lab", "GSD", "https://research.gsd.harvard.edu/real/", "Explores interactive and responsive spaces and objects.", "CI MT", "", "", "", "k"],
+["Laboratory for Values in the Built Environment", "GSD", "https://research.gsd.harvard.edu/vibelab/", "Research on the values that shape buildings.", "CI", "", "", "", "k"],
+["Material Processes and Systems Group", "GSD", "https://research.gsd.harvard.edu/maps/", "Research on building materials and how they are made.", "CI SC", "", "", "", "k"],
+["Center for the Study of World Religions", "HDS", "https://cswr.hds.harvard.edu/", "Studies religions past and present, and the ethical and political questions they face.", "RE", "Charles M. Stang, director", "", "", ""],
+["Religion and Public Life", "HDS", "https://rpl.hds.harvard.edu", "The umbrella, founded in 2020, for programs on religion's role in society.", "RE GV", "", "", "", ""],
+["Pluralism Project", "HDS", "https://pluralism.org/", "Documents religious diversity and interfaith work in America.", "RE", "Diana L. Eck, director", "", "", ""],
+["Women's Studies in Religion Program", "HDS", "https://wsrp.hds.harvard.edu/", "Researches religion and gender. Founded in 1973.", "RE RC", "Ann D. Braude", "", "", ""],
+["Project on Shi'ism and Global Affairs", "HDS", "https://shiism.hds.harvard.edu/", "Studies Shi'a Muslim communities worldwide.", "RE RG", "Payam Mohseni, director", "", "", ""],
+["Program for the Evolution of Spirituality", "HDS", "https://pes.hds.harvard.edu/", "Studies new and marginalized spiritual movements.", "RE", "Dan McKanan, founder", "", "", ""],
+["Weatherhead Center for International Affairs", "FAS", "https://www.wcfia.harvard.edu/", "Supports social science research on global problems.", "SE EC RG", "Melani Cammett, director", "", "", ""],
+["Harvard Academy for International and Area Studies", "FAS", "https://academy.wcfia.harvard.edu/", "Supports early-career scholars who study world regions.", "RG", "Timothy J. Colton, chair", "Postdoctoral fellowships for Academy Scholars", "Weatherhead Center", "kv"],
+["Program on U.S.-Japan Relations", "FAS", "https://us-japan.wcfia.harvard.edu/", "Research on Japan and its ties with the United States.", "RG SE", "", "", "Weatherhead Center", "kv"],
+["Fairbank Center for Chinese Studies", "FAS", "https://fairbank.fas.harvard.edu/", "Research and training on China, especially the modern period, and Taiwan.", "RG", "", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Harvard-China Project on Energy, Economy and Environment", "FAS", "https://chinaproject.harvard.edu/", "Works with Chinese universities on air quality, energy, the economy and climate.", "CL RG", "", "", "", ""],
+["Edwin O. Reischauer Institute of Japanese Studies", "FAS", "https://rijs.fas.harvard.edu/", "Supports the study of Japan.", "RG", "", "", "", "kv"],
+["Korea Institute", "FAS", "https://korea.fas.harvard.edu/", "Harvard's dedicated home for Korean studies.", "RG", "Nicholas Harkness, director", "Has an opportunities page", "", "v"],
+["Harvard-Yenching Institute", "FAS", "https://www.harvard-yenching.org/", "An independent foundation that advances humanities and social science education in Asia.", "RG AR", "", "", "", ""],
+["Center for Middle Eastern Studies", "FAS", "https://cmes.fas.harvard.edu/", "Coordinates teaching, seminars and research on the Middle East.", "RG", "Salmaan Keshavjee, interim director", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Minda de Gunzburg Center for European Studies", "FAS", "https://ces.fas.harvard.edu", "Research and events on Europe.", "RG", "", "Has an opportunities page", "", "k"],
+["Davis Center for Russian and Eurasian Studies", "FAS", "https://daviscenter.fas.harvard.edu/", "Builds knowledge of Russia and Eurasia across disciplines. Founded in 1948.", "RG", "Grzegorz Ekiert, director", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Ukrainian Research Institute", "FAS", "https://www.huri.harvard.edu/", "Supports students and scholars of Ukraine's language, history and culture.", "RG", "", "Regional centers commonly offer fellowships, travel grants or internships; check the site", "", ""],
+["Center for Jewish Studies", "FAS", "https://cjs.fas.harvard.edu/", "Supports the study of Jewish history, religion and languages.", "RE RG AR", "", "Fellowships and prizes", "", "k"],
+["Hutchins Center for African and African American Research", "FAS", "https://hutchinscenter.fas.harvard.edu/", "Research on the history and culture of people of African descent, including several institutes and an art gallery.", "RC AR", "Henry Louis Gates, Jr., director", "Fellowships", "", ""],
+["Charles Warren Center for Studies in American History", "FAS", "https://warrencenter.fas.harvard.edu/", "Supports research on American history.", "AR", "Erez Manela, interim director; Lisa McGirr on leave 2026-27", "Faculty and postdoctoral fellowships", "", "k"],
+["Center for American Political Studies", "FAS", "https://caps.gov.harvard.edu/", "Supports research on American politics.", "GV", "Daniel Carpenter, director", "", "", "k"],
+["Center for Hellenic Studies", "FAS", "https://chs.harvard.edu/", "Research and teaching on ancient Greece, based in Washington, DC.", "AR", "", "", "", "k"],
+["Villa I Tatti, Center for Italian Renaissance Studies", "FAS", "https://itatti.harvard.edu/", "A research center near Florence for the study of the Italian Renaissance.", "AR", "", "", "", "k"],
+["Dumbarton Oaks Research Library and Collection", "FAS", "https://www.doaks.org/", "A Washington, DC institute for Byzantine, Pre-Columbian and garden studies.", "AR", "", "", "", "kv"],
+["Aga Khan Program for Islamic Architecture", "FAS", "https://agakhan.fas.harvard.edu/", "Studies the art and architecture of the Islamic world.", "AR RG", "", "", "", "k"],
+["Observatory of the Spanish Language and Hispanic Cultures", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Studies Spanish language and culture in the United States.", "AR", "", "", "", "kol"],
+["Carpenter Center for the Visual Arts", "FAS", "https://ccva.fas.harvard.edu/", "Exhibitions and programs in contemporary art.", "AR", "", "", "", "k"],
+["Film Study Center", "FAS", "https://filmstudycenter.fas.harvard.edu/", "Supports nonfiction film and media projects.", "AR", "", "", "", "k"],
+["Harvard CAMLab", "FAS", "https://camlab.fas.harvard.edu/", "Turns research on Asian art and culture into immersive media.", "AR MT RG", "", "", "", "k"],
+["metaLAB", "FAS", "https://mlml.io/", "A lab for experiments that join technology, design and the humanities.", "AR MT", "", "", "", "k"],
+["Society of Fellows", "FAS", "https://socfell.fas.harvard.edu/", "Gives early-career scholars several years of free research time.", "AR SC", "Noah Feldman, chair", "Junior fellowships", "", "k"],
+["Embedded EthiCS", "FAS", "https://embeddedethics.seas.harvard.edu/", "Philosophers and computer scientists teach ethics inside computing courses.", "ET AI", "", "", "", ""],
+["Center for Brain Science", "FAS", "https://cbs.fas.harvard.edu/", "Studies how brain circuits produce behavior and relate to disorders.", "BM SC", "", "", "", ""],
+["Center for Astrophysics, Harvard and Smithsonian", "FAS", "https://www.cfa.harvard.edu/", "A joint center for astronomy and astrophysics.", "SC", "", "", "", "k"],
+["Institute for Theory and Computation", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Theoretical astrophysics research.", "SC", "", "", "Center for Astrophysics", "kol"],
+["Harvard College Observatory", "FAS", "http://www.cfa.harvard.edu/hco/", "Harvard's astronomical observatory.", "SC", "", "", "Center for Astrophysics", "k"],
+["Harvard Forest", "FAS", "https://harvardforest.fas.harvard.edu/", "A research forest and ecology center in central Massachusetts.", "CL SC", "", "", "", "k"],
+["Harvard University Herbaria", "FAS", "http://www.huh.harvard.edu/", "Six collections with more than five million plant and fungus specimens.", "SC CL", "", "", "", ""],
+["Rowland Institute at Harvard", "FAS", "https://www.rowland.harvard.edu", "Experimental work in physics, chemistry and biology.", "SC", "", "", "", ""],
+["Center of Mathematical Sciences and Applications", "FAS", "https://cmsa.fas.harvard.edu", "Connects mathematics with other sciences.", "SC", "", "", "", "k"],
+["Collection of Historical Scientific Instruments", "FAS", "https://chsi.harvard.edu/", "Preserves scientific instruments for teaching and research.", "SC AR", "", "", "", "k"],
+["Center for Nanoscale Systems", "FAS", "https://cns.fas.harvard.edu/", "Shared nanoscale research facilities for Harvard and outside scientists.", "SC", "", "", "", ""],
+["Center for Integrated Quantum Materials", "FAS", "https://ciqm.harvard.edu/", "A National Science Foundation center on unusual quantum materials.", "SC", "", "", "", ""],
+["Max Planck-Harvard Research Center for Quantum Optics", "FAS", "https://mphq.physics.harvard.edu/", "Research and education in quantum optics.", "SC", "", "", "", ""],
+["Center for Advanced Imaging", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Shared advanced imaging for research.", "SC BM", "", "", "", "kol"],
+["Kavli Institute for Bionano Science and Technology", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Research where biology meets nanoscale science.", "SC BM", "", "", "", "kol"],
+["Harvard-MIT Data Center", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Data and computing support for social science.", "AI EC", "", "", "", "kol"],
+["Nanoscale Science and Engineering Center", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Research on nanoscale devices and materials.", "SC", "", "", "", "kol"],
+["BASF Advanced Research Initiative", "FAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "A research partnership with the chemical company BASF.", "SC BZ", "", "", "", "kol"],
+["Materials Research Science and Engineering Center", "SEAS", "https://www.mrsec.harvard.edu/", "A National Science Foundation center for materials research.", "SC", "", "", "", ""],
+["AI+Science", "SEAS", "https://ai4science.seas.harvard.edu/", "Applies AI to problems such as climate change and water shortage.", "AI SC CL", "", "", "", ""],
+["Center for Human-driven AI Research and Methods (CHARM)", "SEAS", "https://charm.seas.harvard.edu/", "Designs AI that strengthens what people can do.", "AI", "", "", "", ""],
+["Power and AI Initiative", "SEAS", "https://pai.seas.harvard.edu/", "Works where power systems and AI meet.", "AI CL SC", "", "", "", ""],
+["Hire Aspirations Institute", "SEAS", "https://hireaspirations.seas.harvard.edu/", "Studies fairness in hiring platforms and algorithms.", "AI RC LW", "", "", "", ""],
+["Harvard Privacy Tools Project", "SEAS", "https://privacytools.seas.harvard.edu", "Builds technical, legal and policy tools for data privacy.", "AI LW MT", "", "", "", ""],
+["OpenDP", "SEAS", "https://opendp.org", "Open-source software for analyzing sensitive data privately.", "AI", "", "", "", "k"],
+["Harvard Move Lab", "SEAS", "https://www.movelab.seas.harvard.edu/", "Teams that turn research on human movement into working technology.", "SC BZ BM", "", "", "", ""],
+["Harvard Grid", "SEAS", "https://www.grid.harvard.edu/", "Helps move Harvard research toward real use, with the Office of Technology Development.", "BZ SC", "", "", "", ""],
+["Technology and Entrepreneurship Center at Harvard", "SEAS", "https://tech.seas.harvard.edu/", "Supports technology entrepreneurship.", "BZ SC", "", "", "", "k"],
+["The Learning Incubator", "SEAS", "https://linc.seas.harvard.edu/", "Develops and tests new ways to teach science and engineering.", "ED SC", "", "", "", ""],
+["Theory of Computation at Harvard", "SEAS", "https://toc.seas.harvard.edu/", "The theoretical computer science group.", "AI SC", "", "", "", "k"],
+["Robotics at Harvard", "SEAS", "https://seas.harvard.edu/robotics", "Robotics research across the engineering school.", "SC AI", "", "", "", "k"],
+["Institute for Applied Computational Science", "SEAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Education and research in computational science and data science.", "AI SC", "", "", "", "kol"],
+["Center for Research on Computation and Society", "SEAS", "https://www.fas.harvard.edu/department-directory/centers-institutes", "Computing research aimed at social problems.", "AI", "", "", "", "kol"],
+["Radcliffe Fellowship Program", "RAD", "https://www.radcliffe.harvard.edu/radcliffe-fellowship", "Supports scholars and artists on research and creative projects.", "AR SC", "", "Fellowships, plus Radcliffe's own page of student opportunities", "", ""],
+["Schlesinger Library", "RAD", "https://www.radcliffe.harvard.edu/schlesinger-library", "Collections on the history of women in America.", "AR RC", "", "", "", ""],
+["Harvard and the Legacy of Slavery Initiative", "RAD", "https://www.radcliffe.harvard.edu/harvard-and-the-legacy-of-slavery-initiative", "Work on Harvard's ties to slavery and their lasting effects.", "RC AR", "", "", "", ""],
+["Climate Change Initiative", "RAD", "https://www.radcliffe.harvard.edu/about-the-institute/our-work/climate-change-initiative", "Looks at the climate crisis across disciplines, with a focus on climate justice.", "CL", "", "", "", ""],
+["Women, Gender, and Society", "RAD", "https://www.radcliffe.harvard.edu/about-the-institute/our-work/women-gender-and-society", "Continues Radcliffe's founding focus on women and gender.", "RC", "", "", "", ""],
+["Academic Freedom and Connecting Across Difference", "RAD", "https://www.radcliffe.harvard.edu/about-the-institute/our-work/academic-freedom", "Examines threats to academic freedom and models constructive disagreement.", "ED ET", "", "", "", ""]
+];
+// center, title, type, audience, date (ISO, ~ = last round, empty = no date), date text, note, link
+const O=[
+["Harvard Innovation Labs", "Spring student membership, priority deadline", "S", "UG", "2027-01-21", "", "Join the Student i-lab for advising, space and programs.", "https://innovationlabs.harvard.edu/events/spring-student-membership-priority-deadline"],
+["Harvard Innovation Labs", "How to Leverage the i-lab", "E", "UG", "2027-01-22", "", "Online session on using what the i-lab offers.", "https://innovationlabs.harvard.edu/events/how-to-leverage-the-i-lab"],
+["Fairbank Center for Chinese Studies", "Summer Language Grant", "G", "U", "2027-01-28", "", "Supports summer language study.", "https://fairbank.fas.harvard.edu/undergraduate-student-grants"],
+["Radcliffe Fellowship Program", "Graduate Student Fellowships", "F", "P", "2027-02-12", "", "For PhD candidates who expect to finish their dissertation in the next academic year.", "https://www.radcliffe.harvard.edu/opportunities-for-students/graduate-student-fellowships"],
+["Fairbank Center for Chinese Studies", "Summer Research Grant", "G", "U", "2027-02-08", "", "For research in or about Greater China. Senior thesis projects come first.", "https://fairbank.fas.harvard.edu/undergraduate-student-grants"],
+["Harvard Innovation Labs", "Harvard Startup Career Fair", "E", "UG", "2027-02-12", "", "In person on the Business School campus.", "https://innovationlabs.harvard.edu/events/2027-harvard-startup-career-fair"],
+["Petrie-Flom Center for Health Law Policy, Biotechnology, and Bioethics", "Addictive Design in Technology and Harm Reduction", "E", "A", "2027-02-12", "", "Discussion of law and policy on addictive technology.", "https://petrieflom.law.harvard.edu/events/details/addictive-design-in-technology-and-harm-reduction/"],
+["Weatherhead Center for International Affairs", "Summer Travel Grants and Undergraduate Associates", "G", "U", "2027-02-14", "", "$1,000 to $6,000 for senior thesis fieldwork in international affairs.", "https://wcfia.harvard.edu/funding/student/summer_travel"],
+["Weatherhead Center for International Affairs", "Canada Program Thesis Research Grants", "G", "U", "2027-02-14", "", "Supports undergraduate thesis research.", "https://wcfia.harvard.edu/funding/student/undergraduate"],
+["Weatherhead Center for International Affairs", "Foreign Language Study Grants", "G", "P", "2027-02-16", "", "Summer language study abroad after the first, second or third PhD year.", "https://www.wcfia.harvard.edu/funding/student/foreign_language"],
+["Belfer Center for Science and International Affairs", "Young Leaders Student Fellowship", "F", "G", "2027-03-31", "Opens March 2027", "For current Kennedy School MPP and MPA students.", "https://www.belfercenter.org/fellowship/belfer-young-leader-student-fellowship"],
+["Fairbank Center for Chinese Studies", "Taiwan Travel Grant, summer", "G", "U", "2027-03-12", "", "Travel to Taiwan during summer 2027.", "https://fairbank.fas.harvard.edu/undergraduate-student-grants"],
+["Fairbank Center for Chinese Studies", "Taiwan Studies and Travel Grants, fall", "G", "U", "2027-04-16", "", "Study or travel in Taiwan during fall 2027. The travel grant also covers a 2027-28 gap year.", "https://fairbank.fas.harvard.edu/undergraduate-student-grants"],
+["Center for Public Leadership", "Zuckerman Fellowship", "F", "G", "~", "Last round for Public Health closed Jan 8, 2026; other schools in February", "For students entering Public Health, the Kennedy School or Education.", "https://www.hks.harvard.edu/centers/cpl/fellowships/zuckerman-fellowship"],
+["Program on Education Policy and Governance", "Master's Fellowship", "F", "G", "~", "Last round closed Jan 23, 2026", "Two years of partial tuition for master's students focused on education policy.", "https://www.hks.harvard.edu/centers/taubman/programs-research/pepg/fellowships"],
+["Harvard Innovation Labs", "President's Innovation Challenge", "S", "UG", "~", "The 2027 student round closed Dec 8, 2026", "Ventures compete for a share of more than $500,000.", "https://innovationlabs.harvard.edu/presidents-innovation-challenge"],
+["Edmond and Lily Safra Center for Ethics", "Graduate Fellowships", "F", "P", "~", "An earlier round closed in early November", "A residential year for dissertations or major research in practical ethics.", "https://www.ethics.harvard.edu/pages/graduate-fellowships"],
+["Edmond and Lily Safra Center for Ethics", "Ethics and Civics Postdoctoral Fellowship", "F", "D", "~", "The 2027-28 round closed Nov 15, 2026", "Residential postdoctoral fellowship.", "https://www.ethics.harvard.edu/research-design-studio-fellowship"],
+["Harvard Academy for International and Area Studies", "Academy Scholars Program", "F", "D", "~", "The 2027-28 round closed Sep 18, 2026", "Postdoctoral fellowship for scholars of world regions.", "https://academy.wcfia.harvard.edu/programs/academy_scholar"],
+["Health Systems Innovation Lab", "Research Collaborator Program", "R", "GPD", "", "Apply through the form; no deadline listed", "Mostly remote work on lab projects. Harvard graduate students and clinical residents can use it for a practicum or independent study.", "https://hsph.harvard.edu/research/health-systems-innovation-lab/get-involved/"],
+["Health Systems Innovation Lab", "Internship Program", "I", "U", "", "Apply through the form; no deadline listed", "Mostly remote research assistant role, open to undergraduates worldwide.", "https://hsph.harvard.edu/research/health-systems-innovation-lab/get-involved/"],
+["Health Systems Innovation Lab", "Global hackathon", "S", "A", "", "Every spring; check the site for 2027 dates", "Held in Boston and at hubs abroad. Open to anyone, whatever their experience.", "https://hsph.harvard.edu/research/health-systems-innovation-lab/get-involved/"],
+["Harvard Innovation Labs", "Navab Social Impact Fellowship Fund", "S", "UG", "", "No deadline listed", "Grants of about $4,000 to $15,000 for student-led social impact ventures.", "https://innovationlabs.harvard.edu/funding-opportunities/social-impact"],
+["Harvard Center for International Development", "Student Research Scholars Program", "R", "UGP", "", "Openings appear in the weekly newsletter", "Paid research jobs, usually 5 to 20 hours a week.", "https://www.hks.harvard.edu/centers/cid/about-cid/jobs-opportunities"],
+["Harvard Center for International Development", "Student Ambassador Program", "R", "UGP", "", "No deadline listed", "Represent the center on campus.", "https://www.hks.harvard.edu/cid-student-ambassador-program"],
+["Growth Lab", "Summer internships", "I", "UGP", "", "No deadline listed", "Project work on research and policy. Eligibility isn't stated.", "https://growthlab.hks.harvard.edu/summer-internship-program"],
+["Radcliffe Fellowship Program", "Radcliffe Engaged Student Grants", "G", "UGP", "", "No deadline listed", "$1,500 per project for research, creative or service work.", "https://www.radcliffe.harvard.edu/opportunities-for-students/radcliffe-engaged-student-grant-program"],
+["Radcliffe Fellowship Program", "Student Research Supporters", "R", "UGP", "", "No deadline listed", "Short research roles supporting seminars and workshops.", "https://www.radcliffe.harvard.edu/opportunities-for-students/student-research-supporters"],
+["Radcliffe Fellowship Program", "Radcliffe Research Partnerships", "R", "U", "", "No deadline listed", "Work as a research partner to a Radcliffe fellow.", "https://www.radcliffe.harvard.edu/opportunities-for-students/radcliffe-research-partnerships"],
+["Schlesinger Library", "Carol K. Pforzheimer Student Fellowships", "G", "U", "", "No deadline listed", "Funding to research the library's collections.", "https://www.radcliffe.harvard.edu/opportunities-for-students/pforzheimer-student-fellowships"],
+["Salata Institute for Climate and Sustainability", "Undergraduate Research Assistant Positions", "R", "U", "2027-02-01", "", "$3,000, housing and meals for a nine-week summer climate project. Applications open January 5. Contact the project's faculty supervisor first.", "https://salatainstitute.harvard.edu/summer-research-funding-program/"],
+["Salata Institute for Climate and Sustainability", "Climate Collaboration Grants", "G", "O", "", "No deadline listed", "Up to $7,000 for student groups working across schools.", "https://salatainstitute.harvard.edu/sccg/"],
+["Center for Jewish Studies", "January and summer research fellowships", "G", "UP", "~", "January 2027 round closed Nov 6, 2026; last summer round closed Mar 6, 2026", "For Harvard College and Griffin GSAS students in Jewish studies.", "https://cjs.fas.harvard.edu/fellowships-prizes/harvard-students/"],
+["Weatherhead Center for International Affairs", "Grants for undergraduate group projects", "G", "O", "", "Rounds close January 15 and March 1, or when funds run out", "Usually $250 to $1,000 for student group events and projects on international affairs.", "https://www.wcfia.harvard.edu/funding/student/ugrad_independent"],
+["Weatherhead Center for International Affairs", "Undergraduate research assistants", "R", "U", "", "Rolling", "Work with faculty associates on their research.", "https://wcfia.harvard.edu/funding/student/undergraduate"],
+["Center for African Studies", "Student Group Grants", "G", "O", "", "Apply at least two weeks before the event", "Up to $500 a year for Africa-related events.", "https://africa.harvard.edu/student-group-grants"],
+["Fairbank Center for Chinese Studies", "Student Organization Grants", "G", "O", "", "Rolling; apply at least two months ahead", "Supports student groups' projects on China.", "https://fairbank.fas.harvard.edu/undergraduate-student-grants"],
+["Petrie-Flom Center for Health Law Policy, Biotechnology, and Bioethics", "Student internships", "I", "UGP", "", "No deadline listed", "For students interested in health law and bioethics. The separate student fellowship is paused for 2026-27.", "https://petrieflom.law.harvard.edu/fellowship-programs"],
+["Harvard Global Health Institute", "Burke Global Health and Climate Fellowships", "F", "D", "2027-01-03", "", "Two awards: one for Harvard junior faculty in global health, one for postdocs in climate and health.", "https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/"],
+["Harvard Global Health Institute", "LEAD Fellowship for Women in Global Health", "F", "D", "~", "The 2027-28 round closed Nov 15, 2026", "For mid-career leaders from low- and middle-income countries.", "https://globalhealth.harvard.edu/fellowships/harvard-lead-fellowship/"],
+["Nieman Foundation for Journalism", "Nieman Fellowships", "F", "D", "2027-01-31", "", "A year at Harvard for journalists with at least five years of experience. This date is for US citizens; the international round closed December 1.", "https://nieman.harvard.edu/fellowships/how-to-apply/"],
+["Harvard T.H. Chan School of Public Health", "Rose Service Learning Fellowship", "F", "GPD", "~", "Fall and spring rounds each year; spring 2027 date not posted", "Up to $10,000 in past rounds for community-engaged field projects in the US or abroad. For Harvard Chan students and postdocs after at least one semester of coursework.", "https://hsph.harvard.edu/office/field-education-and-practice/community-engaged-learning/community-engaged-learning-fellowships/"],
+["Harvard T.H. Chan School of Public Health", "Winokur Fellowship for the Mississippi Delta", "F", "GPD", "~", "For summer work; 2027 date not posted", "Supports Harvard Chan fellows on community health projects in Mississippi.", "https://hsph.harvard.edu/office/field-education-and-practice/community-engaged-learning/community-engaged-learning-fellowships/"],
+["Harvard University", "Presidential Public Service Fellowship", "F", "UG", "2027-02-01", "", "Up to $6,500 for undergraduates and $8,000 for graduate students doing summer public service in the US. Not for online students or anyone graduating in 2027.", "https://service.harvard.edu/how-apply"],
+["Harvard University", "Kennedy, Knox and Sheldon Traveling Fellowships", "F", "GP", "2027-01-25", "", "A full academic year of research or study, mostly abroad. For students graduating by May 2027. PhD students have earlier department deadlines.", "https://scholarships.harvard.edu/traveling-fellowships/kennedy-knox-and-sheldon-traveling-fellowships-for-dissertation-or-post-graduate-research/"],
+["Harvard University", "Lemann and Coatsworth Traveling Fellowships", "F", "GP", "2027-03-01", "", "A year of research in Brazil (Lemann) or on Latin American history (Coatsworth).", "https://scholarships.harvard.edu/traveling-fellowships/"],
+["Harvard University", "Study and research awards in France and Germany", "F", "UGP", "", "No deadline listed", "For graduating seniors and graduate students. Includes Sciences Po and DAAD awards.", "https://scholarships.harvard.edu/traveling-fellowships/"],
+["Harvard University", "Culture Lab Innovation Fund", "G", "UGPD", "~", "Last round closed Mar 27, 2026", "$5,000 to $15,000 for team projects that build community across Harvard.", "https://ccl.harvard.edu/initiatives/funding-opportunities/harvard-culture-lab-innovation-fund"],
+["Harvard T.H. Chan School of Public Health", "Rose Traveling Fellowship", "F", "GPD", "~", "No current round found; the last was spring 2024", "Travel abroad for research or internships. For the Epidemiology and Biostatistics departments. Ask whether it is still running.", "https://www.hsph.harvard.edu/epidemiology/?p=2805"],
+["Harvard T.H. Chan School of Public Health", "Uwe Brinkmann Memorial Travel Fellowship", "F", "P", "", "No deadline listed", "For doctoral students doing field research in international health epidemiology. Awarded in 2026.", "https://hsph.harvard.edu/graduation/convocation-commencement/awards/"],
+["Harvard T.H. Chan School of Public Health", "Aaka Pande Memorial Awards", "G", "G", "", "No deadline listed", "Supports summer research internships for two-year master of science students in Global Health and Population.", "https://hsph.harvard.edu/department/global-health-population/donate/"],
+["Harvard T.H. Chan School of Public Health", "Dolores Zohrab Liebmann Fellowship", "F", "GP", "", "No deadline listed", "For US citizens in graduate programs with strong records and financial need.", "https://hsph.harvard.edu/office/financial-aid/scholarship-opportunities/"],
+["Harvard T.H. Chan School of Public Health", "Summer Internship in Biological Sciences in Public Health", "I", "U", "", "No deadline listed", "Eight weeks of lab research with a stipend and housing, for college juniors and seniors.", "https://hsph.harvard.edu/fellowship-special-program/biological-sciences-undergraduate-summer-internship/"],
+["Maternal and Child Health Center of Excellence", "Maternal and child health student fellowship", "F", "G", "", "No deadline listed", "For Chan students in the maternal and child health concentration.", "https://hsph.harvard.edu/research/maternal-child-health/"],
+["Lee Kum Sheung Center for Health and Happiness", "Summer Internship Program", "I", "UGP", "2027-02-07", "", "Paid research work, 20 hours a week for ten weeks from June 7. Check who can apply.", "https://hsph.harvard.edu/health-happiness/news/summer-internship-applications-now-open/"],
+["Harvard Medical School", "MD summer research funding", "G", "G", "", "No deadline listed", "$1,250 a month for full-time projects of at least eight weeks (Pathways). HST students are funded separately.", "https://hms.harvard.edu/education-admissions/md-program/research-opportunities/funding-md-student-projects/summer-funding"],
+["Harvard Medical School", "MD fifth-year research funding", "G", "G", "", "No deadline listed", "$1,250 a month for up to 12 months of research.", "https://hms.harvard.edu/education-admissions/md-program/research-opportunities/funding-md-student-projects/fifth-year-funding-research-projects"],
+["Harvard Medical School", "MD community engagement funding", "G", "G", "", "No deadline listed", "$1,250 a month for full-time community work, or up to $500 for materials.", "https://hms.harvard.edu/education-admissions/md-program/global-community-engagement/community-engagement/community-engagement-funding"],
+["Harvard Medical School", "MD travel supplements", "G", "G", "", "No deadline listed", "Helps with travel for research abroad, research outside New England and some exchange electives.", "https://hms.harvard.edu/education-admissions/md-program/global-community-engagement/global-experiences/international-travel-supplements"],
+["Harvard Medical School", "MD conference and publication funding", "G", "G", "", "No deadline listed", "Up to $300 to present at a conference and up to $750 for first-author publication costs.", "https://hms.harvard.edu/education-admissions/md-program/research-opportunities/funding-md-student-projects"],
+["Harvard Medical School", "Global Primary Health Care Scholars", "R", "G", "~", "The 2027 round closed Nov 6, 2026", "Research and summer placements in Southeast Asia for students at Harvard graduate schools. You mostly bring your own funding.", "https://globalprograms.hms.harvard.edu/apply-be-global-primary-health-care-scholar"],
+["HMS Center for Bioethics", "Annual Bioethics Essay Award", "G", "G", "", "No deadline listed", "$1,500 for the best essay written this academic year by a Harvard medical or dental student.", "https://bioethics.hms.harvard.edu/education/annual-bioethics-essay-award"],
+["Harvard Medical School", "HealthTech Fellowship", "F", "D", "~", "The 2027-28 round closed Sep 8, 2026", "Ten paid months of team-based health care innovation. Open to clinicians, engineers, designers, business graduates and others.", "https://therapeutics.hms.harvard.edu/hms-healthtech-fellowship-faqs"],
+["Harvard Medical School", "BCMP Scholars summer research", "I", "U", "", "Open for summer 2027; no deadline listed", "Ten weeks in a biochemistry lab with a $6,000 stipend. Open to undergraduates from any college.", "https://scholars.hms.harvard.edu/"],
+["Harvard Business School", "HBS Summer Fellows Program", "F", "G", "", "No deadline listed", "Tops up pay for MBA students in lower-paid summer roles or starting a venture, including social enterprise.", "https://www.hbs.edu/environment/mba-experience/career-support"],
+["Arthur Rock Center for Entrepreneurship", "Rock Venture Catalyst", "S", "G", "", "No deadline listed", "Summer funding and mentoring for MBA founders. It used to be called Rock Summer Fellows.", "https://entrepreneurship.hbs.edu/programs/mba/Pages/rock-summer-fellows.aspx"],
+["Harvard Business School", "Program for Research in Markets and Organizations (PRIMO)", "R", "U", "2027-02-01", "", "Summer research with Business School faculty.", "https://www.hbs.edu/doctoral/primo/Pages/default.aspx"],
+["Harvard Kennedy School", "Summer Funding Common Application", "G", "G", "~", "Opens early March 2027", "One application for the Kennedy School centers that fund student summer internships.", "https://hub.hks.harvard.edu/article/Summer-Funding-Common-Application"],
+["Women and Public Policy Program", "Summer internship funding", "G", "GP", "~", "Opens March 2027", "Up to $7,000 for gender equity projects. Open to graduate students across Harvard who return in the fall.", "https://www.hks.harvard.edu/centers/wappp/students/student-funding/summer-funding"],
+["Center for Public Leadership", "David Gergen Summer Fellowship", "F", "G", "~", "Closed Nov 30, 2026 for summer 2027", "$10,000 for a ten-week public service internship. For returning Kennedy School students.", "https://www.hks.harvard.edu/centers/cpl/fellowships/david-gergen-summer-fellowship-program"],
+["Center for Public Leadership", "Other student fellowships", "F", "G", "", "Dates vary by fellowship", "Tuition support plus leadership programs: Rubenstein, George, Gleitsman, Equity, Emirates, Wolk and American Service. Each has its own rules.", "https://www.hks.harvard.edu/centers/cpl/fellowships"],
+["Rappaport Institute for Greater Boston", "Public Policy Summer Fellowship", "F", "GP", "2027-01-15", "", "A paid ten-week internship in state or local government. Open to graduate students from across Greater Boston.", "https://www.hks.harvard.edu/centers/taubman/programs-research/rappaport/student-opportunities/public-policy-summer-fellowship"],
+["Harvard Climate Internship Program", "Summer climate internships", "I", "GP", "~", "Expected mid-March 2027", "Up to $7,000 for a climate internship you arrange. Open to any returning Harvard graduate student.", "https://www.hks.harvard.edu/centers/mrcbg/programs/hcip"],
+["Mossavar-Rahmani Center for Business and Government", "Student research and internship funding", "G", "G", "~", "Usually late March; 2027 date not found", "Mostly for Kennedy School students working on business and government.", "https://www.hks.harvard.edu/centers/mrcbg/students"],
+["Carr-Ryan Center for Human Rights", "Human Rights Internship Fund", "G", "G", "~", "Usually opens in spring; 2027 date not found", "For first-year Kennedy School students with a human rights internship of at least eight weeks.", "https://www.hks.harvard.edu/centers/carr-ryan/opportunities/student-opportunities/human-rights-internship-fund"],
+["Bloomberg Center for Cities at Harvard University", "Student funding and Summer Associates", "I", "UGP", "", "No deadline listed", "Funding requests and ten-week paid placements on city government.", "https://cities.harvard.edu/get-involved/for-students"],
+["Joint Center for Housing Studies", "Gramlich Fellowship in Community and Economic Development", "F", "GP", "~", "Usually mid-February; 2027 date not posted", "$8,000 for summer research with community groups, then paid hours in the fall. For any returning Harvard graduate student, public health included.", "https://www.jchs.harvard.edu/students/edward-m-gramlich-fellowship-community-and-economic-development-harvard-graduate-students"],
+["Joint Center for Housing Studies", "Meyer Dissertation Fellowship", "F", "P", "", "No deadline listed", "For Harvard doctoral students writing on housing.", "https://www.jchs.harvard.edu/students/john-r-meyer-dissertation-fellowship-harvard-doctoral-students"],
+["Joint Center for Housing Studies", "Summer Fellowships in Housing and Community Development", "F", "G", "", "No deadline listed", "For returning Kennedy School students with a ten-week housing placement.", "https://www.jchs.harvard.edu/students/summer-fellowships-housing-community-development-hks-students"],
+["Joint Center for Housing Studies", "Student research, thesis and event grants, and paper prize", "G", "GPO", "", "No deadline listed", "Several small awards for housing-related research, papers and student events.", "https://www.jchs.harvard.edu/students"],
+["Harvard Law School", "Grossman and Seaman-Plancher legal aid fellowships", "F", "GD", "2027-01-06", "", "For Harvard Law students and clerks going into community lawyering or legal aid.", "https://hls.harvard.edu/opia-student-blog/opia-administered-fellowship-deadlines-for-3ls-and-alumni/"],
+["Harvard Law School", "Public Service Venture Fund Seed Grant", "S", "GD", "2027-01-08", "", "For Harvard Law students and graduates starting a nonprofit.", "https://hls.harvard.edu/public-service-venture-fund/psvf-seed-grants/"],
+["Harvard Law School", "Public Service Venture Fund Organization-Based Fellowship", "F", "GD", "2027-02-08", "", "For Harvard Law students and graduates taking public interest jobs.", "https://hls.harvard.edu/public-service-venture-fund/psvf-organization-based-fellowships/"],
+["Harvard Law School", "International Legal Studies Postgraduate Fellowships", "F", "GD", "2027-01-11", "", "For Harvard Law students and graduates.", "https://hls.harvard.edu/ils/international-fellowships-and-grants/international-legal-studies-post-graduate-fellowships/"],
+["Harvard Law School", "Chayes International Public Service Fellowship", "F", "G", "2027-01-31", "", "Eight summer weeks abroad with a government or nonprofit. You also need to apply for Summer Public Interest Funding.", "https://hls.harvard.edu/ils/opportunities-abroad/summer-work-abroad/chayes-fellowships/"],
+["Harvard Law School", "Summer Public Interest Funding", "G", "G", "", "See the site for dates", "Pays Harvard Law students in unpaid or low-paid summer public interest jobs.", "https://hls.harvard.edu/sfs/spif/"],
+["Harvard Law School", "Juster International Fellowship", "F", "G", "~", "Last round closed Mar 15, 2026", "Summer international projects for first and second-year law students.", "https://hls.harvard.edu/ils/"],
+["Harvard Law School", "Winter Term travel grants and Cravath International Fellowships", "G", "G", "~", "January 2027 round is over", "For winter term clinical or writing projects outside the US.", "https://hls.harvard.edu/ils/opportunities-abroad/winter-term-abroad/winter-term-international-travel-grants/eligibility-funding-and-applications/"],
+["Harvard Law School", "Harvard Law Review Fellowship", "F", "D", "~", "Last round closed Nov 20, 2026", "$65,000 for recent Harvard Law graduates to spend a year in public interest work.", "https://harvardlawreview.org/fellowship/apply/"],
+["Harvard Graduate School of Education", "Education Entrepreneurship Summer Fellowship", "S", "GPD", "~", "Last round closed Feb 23, 2026", "Summer funding for education ventures. Teams can include other Harvard students if an Ed School student leads.", "https://www.gse.harvard.edu/community/beyond-classroom/fellowships-grants/education-entrepreneurship-summer"],
+["Harvard Divinity School", "Experiential Learning Fund", "G", "G", "", "Reviewed case by case", "Up to $300 toward travel or registration for short learning experiences.", "https://www.hds.harvard.edu/community-life/career-services/for-students/experiential-learning-fund"],
+["Center for the Study of World Religions", "Greeley International Internship", "I", "G", "", "No deadline listed", "A summer internship outside the US on interreligious understanding, for Divinity School students.", "https://www.hds.harvard.edu/outside-funding-opportunities/masters-research"],
+["Harvard Graduate School of Design", "Community Service Fellowship Program", "F", "G", "~", "Opens January 2027", "$8,000 for a summer with a US nonprofit or public agency.", "https://www.gsd.harvard.edu/offices-and-facilities/career-services/career-services-students/community-service-fellowship-program/"],
+["Harvard Graduate School of Design", "Penny White Project Fund", "G", "GP", "", "No deadline listed", "Up to $50,000 a year shared among student research projects.", "https://pennywhite.gsd.harvard.edu/call-for-proposals"],
+["Harvard Graduate School of Design", "Druker Traveling Fellowship", "F", "G", "", "No deadline listed", "Research travel for a student who excels in urban design.", "https://www.gsd.harvard.edu/urban-planning-design/fellowships-prizes-and-travel-programs/druker-traveling-fellowship/"],
+["Harvard Graduate School of Design", "KPF Traveling Fellowship", "F", "G", "", "No deadline listed", "$10,000 for summer travel before the last year of architecture school.", "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/kpf-fellowship/"],
+["Harvard Graduate School of Design", "Paul Katz/KPF Fellowship", "F", "G", "", "No deadline listed", "$25,000 to study global urbanism. For final-year MArch and MAUD students, by nomination.", "https://resources.now.gsd.harvard.edu/resources/paul-katz-kpf-fellowship/"],
+["Harvard Graduate School of Design", "Eliot and Peter Walker fellowships in landscape architecture", "F", "G", "", "No deadline listed", "Travel awards for graduating landscape architecture students.", "https://www.gsd.harvard.edu/funding-opportunities/public-prizes-fellowships/"],
+["Harvard Graduate School of Design", "Loeb Fellowship", "F", "D", "", "No deadline listed", "A year of study at the Design School for people working on the built environment.", "https://loebfellowship.gsd.harvard.edu/"],
+["Harvard Griffin GSAS", "Dissertation Completion Fellowship", "F", "P", "2027-02-12", "", "A year of support to finish a dissertation.", "https://gsas.harvard.edu/policy/dissertation-completion-fellowships"],
+["Harvard Griffin GSAS", "Merit and Beeuwkes research fellowships", "F", "P", "~", "Department deadlines usually fall in autumn", "A term of support for research or writing. Apply through your department.", "https://gsas.harvard.edu/academics/fellowships/internal-fellowships/internal-research-fellowships"],
+["Harvard Griffin GSAS", "Summer Predissertation Fellowships", "F", "P", "~", "Deadlines are set by each department", "Summer language study or early dissertation research in the humanities and social sciences.", "https://gsas.harvard.edu/academics/fellowships/internal-fellowships/summer-fellowships/predissertation-fellowships"],
+["Harvard Griffin GSAS", "Summer School Tuition Fellowship", "F", "P", "~", "Last round closed Mar 5, 2026", "Covers language study at Harvard Summer School for doctoral students.", "https://gsas.harvard.edu/academics/fellowships/internal-fellowships/summer-fellowships/language-study-fellowships"],
+["Harvard Griffin GSAS", "Polish studies research and language grants", "G", "UGP", "2027-03-12", "", "Dissertation research in Poland, or summer Polish courses. Run by the Slavic Department.", "https://slavic.fas.harvard.edu"],
+["Harvard Griffin GSAS", "Ernst Mayr Travel Grant", "G", "GPD", "2027-04-01", "", "Travel for research on neglected animal groups, from the Museum of Comparative Zoology. Open to researchers anywhere.", "https://mcz.harvard.edu/ernst-mayr-travel-grants"],
+["Harvard Griffin GSAS", "Putnam Expedition Grant", "G", "PD", "~", "Last spring round closed Mar 12, 2026", "Specimen collecting trips for people in the Museum of Comparative Zoology.", "https://mcz.harvard.edu/putnam-expedition-grants"],
+["Institute for Quantitative Social Science", "Dissertation research grants", "G", "P", "~", "Usually mid-March; 2027 date not found", "For PhD students affiliated with the institute.", "https://www.iq.harvard.edu/research-grants"],
+["Kempner Institute for the Study of Natural and Artificial Intelligence", "Graduate Fellowship", "F", "P", "2027-02-15", "", "Multi-year support for PhD research on natural and artificial intelligence.", "https://kempnerinstitute.harvard.edu/education/graduate-fellowship/"],
+["Radcliffe Fellowship Program", "Dissertation Completion Fellowship", "F", "P", "2027-02-12", "", "For PhD students in the humanities and social sciences finishing in 2027-28.", "https://www.radcliffe.harvard.edu/opportunities-for-students/graduate-student-fellowships"],
+["Harvard University Asia Center", "Graduate summer research grants", "G", "GP", "2027-02-12", "", "Research must involve two or more Asian countries, or Southeast Asia. For returning students.", "https://asiacenter.harvard.edu/summer-research-and-language-grants"],
+["Harvard University Asia Center", "Graduate summer language grants", "G", "GP", "2027-02-12", "", "Asian language study for master's and doctoral students at any Harvard school.", "https://asiacenter.harvard.edu/graduate-summer-language-grants"],
+["Lakshmi Mittal and Family South Asia Institute", "Summer Student Grants", "G", "UGP", "2027-02-01", "", "About eight weeks of research, internships or language study on South Asia. Open to every Harvard school. You must return in the fall.", "https://mittalsouthasiainstitute.harvard.edu/student-grants/"],
+["Lakshmi Mittal and Family South Asia Institute", "Seed for Change", "S", "UGP", "2027-02-12", "", "A competition for student ventures focused on South Asia.", "https://mittalsouthasiainstitute.harvard.edu/seed-for-change-apply/"],
+["David Rockefeller Center for Latin American Studies", "Summer Internship Program", "I", "U", "2027-02-01", "", "Full-time summer internships in Latin America.", "https://drclas.harvard.edu/summer-internship-programs-sip"],
+["David Rockefeller Center for Latin American Studies", "Independent Internships", "G", "UGP", "2027-02-01", "", "Funding for an internship in Latin America that you arrange yourself.", "https://www.drclas.harvard.edu/independent-internships"],
+["David Rockefeller Center for Latin American Studies", "Summer Research Travel Grant", "G", "UGP", "2027-02-10", "", "Summer research in Latin America and the Caribbean.", "https://prod-drclas2.drupalsites.harvard.edu/summer-research-travel-grant"],
+["Fairbank Center for Chinese Studies", "Graduate summer language and research grants", "G", "GP", "2027-02-12", "", "Two separate grants for study or research on China.", "https://fairbank.fas.harvard.edu/grants/#graduate-students"],
+["Fairbank Center for Chinese Studies", "Shum Fellowship", "F", "P", "2027-03-31", "", "For doctoral students doing social science research in China.", "https://fairbank.fas.harvard.edu/grants/#graduate-students"],
+["Korea Institute", "Graduate summer and dissertation grants", "G", "GP", "2027-02-12", "", "Separate grants for summer research, summer language study and dissertation research.", "https://korea.fas.harvard.edu/for-students"],
+["Korea Institute", "Korea Summer Internship Program", "I", "U", "2027-02-08", "", "Summer internships in Korea.", "https://korea.fas.harvard.edu/harvard-college-korea-summer-internship-program"],
+["Korea Institute", "Undergraduate summer research and language grants", "G", "U", "2027-02-08", "", "Research travel, or tuition waivers at Seoul National and Ewha universities.", "https://korea.fas.harvard.edu/korea-institute-summer-research-travel-grants"],
+["Korea Institute", "Harvard Summer School in Korea scholarships", "G", "U", "2027-01-28", "", "For students in the summer school program in Korea.", "https://korea.fas.harvard.edu/korea-institute-scholarships-harvard-summer-school-korea-program"],
+["Edwin O. Reischauer Institute of Japanese Studies", "Graduate summer and dissertation grants", "G", "GP", "2027-02-12", "", "Separate grants for summer language study, summer research and dissertation research on Japan.", "https://rijs.fas.harvard.edu/graduate"],
+["Edwin O. Reischauer Institute of Japanese Studies", "Japan summer internships and science research", "I", "U", "2027-01-09", "", "Two programs: internships in Japan, and lab research in Japan.", "https://rijs.fas.harvard.edu/undergraduate/internship"],
+["Edwin O. Reischauer Institute of Japanese Studies", "Undergraduate research and language grants", "G", "U", "2027-02-08", "", "Summer research on Japan, or Japanese language study.", "https://rijs.fas.harvard.edu/undergraduate/research"],
+["Minda de Gunzburg Center for European Studies", "Dissertation research and completion fellowships", "F", "P", "2027-02-12", "", "For dissertations on Europe since 1750.", "https://ces.fas.harvard.edu/opportunities/graduate-students/fellowships/graduate-research-fellowships"],
+["Minda de Gunzburg Center for European Studies", "Konrad Adenauer Fellowship", "F", "UGP", "2027-03-01", "", "Study or research at a German university, for graduating seniors and graduate students.", "https://ces.fas.harvard.edu/opportunities/graduate-students/fellowships/konrad-adenauer-fellowships"],
+["Minda de Gunzburg Center for European Studies", "Undergraduate thesis and internship grants", "G", "U", "2027-02-01", "", "Summer thesis research or internships in Europe.", "https://ces.fas.harvard.edu/opportunities/undergraduates/grants/senior-thesis-grant"],
+["Weatherhead Center for International Affairs", "Canada dissertation fellowships", "F", "P", "2027-02-15", "", "Research and writing on Canada.", "https://wcfia.harvard.edu/funding/student/canada_dissertation"],
+["Weatherhead Center for International Affairs", "Pre-dissertation and mid-dissertation grants", "G", "P", "2027-02-16", "", "Two research grants for different stages of the PhD.", "https://wcfia.harvard.edu/funding/student/pre_mid_dissertation"],
+["Weatherhead Center for International Affairs", "Dissertation Writing Grants", "G", "P", "2027-02-22", "", "Support while writing up.", "https://wcfia.harvard.edu/funding/student/dissertation-writing-grants"],
+["Charles Warren Center for Studies in American History", "Graduate research and completion grants", "G", "P", "2027-02-12", "", "Summer fellowships, term-time research grants and completion grants in American history.", "https://warrencenter.fas.harvard.edu/graduate-grants"],
+["Center for American Political Studies", "Dissertation Research Fellowship", "F", "P", "2027-02-12", "", "Research on American politics.", "https://caps.gov.harvard.edu"],
+["Center for American Political Studies", "Summer Grant for Senior Thesis Research", "G", "U", "2027-03-12", "", "For juniors writing on contemporary American politics.", "https://caps.gov.harvard.edu/what-we-do/grants-and-fellowships/undergraduate-fellowships/undergraduate-summer-grant/"],
+["Center for Jewish Studies", "Graduate conference funding", "G", "GP", "2027-04-23", "", "For conferences from January to April. A later round closes August 27, 2027.", "https://cjs.fas.harvard.edu/fellowships-prizes/harvard-students/"],
+["Davis Center for Russian and Eurasian Studies", "Internships at the Central Bank of Armenia", "I", "UGP", "2027-01-20", "", "Economic policy research. A Harvard College page lists February 1, so apply by the earlier date.", "https://daviscenter.fas.harvard.edu/academic-programs/undergraduate-studies/internships"],
+["Davis Center for Russian and Eurasian Studies", "Goldman internship and research grants", "G", "U", "2027-02-01", "", "Summer internships or research on Russia and Eurasia.", "https://daviscenter.fas.harvard.edu/academic-programs/undergraduate-studies/internships"],
+["Ukrainian Research Institute", "Harvard Ukrainian Summer Institute scholarships", "G", "UGP", "2027-02-18", "", "Aid for students taking the summer institute's courses.", "https://huri.harvard.edu/harvard-ukrainian-summer-institute"],
+["Center for Hellenic Studies", "Genomic Medicine course in Nafplio, Greece", "E", "G", "2027-01-04", "Apply by Jan 4, 2027", "For Harvard medical students in year three or later.", "https://greece.chs.harvard.edu/seminar-programs/genomic-medicine"],
+["Center for Hellenic Studies", "Summer internships in Greece", "I", "U", "2027-02-01", "", "Archaeology, museum, teaching, and sport and education programs.", "https://greece.chs.harvard.edu/internships/teaching"],
+["Center for African Studies", "Undergraduate Summer Travel Grant", "G", "U", "2027-02-01", "", "Summer research, internships or study in Africa.", "https://africa.harvard.edu/undergraduate-student-summer-grants"],
+["Center for African Studies", "Maru-a-Pula, Shamiri and Art School Africa internships", "I", "U", "2027-02-01", "", "Three summer internship programs run through the center.", "https://africa.harvard.edu/undergraduate-student-maru-pula-summer-program"],
+["Harvard University Asia Center", "Undergraduate summer research and language grants", "G", "U", "2027-02-01", "", "Research travel in Asia, or Southeast Asian language study.", "https://asiacenter.harvard.edu/funding-affiliation-opportunities/student/asia-center-undergraduate-summer-research-travel-grant"],
+["Harvard China Fund", "Greater China Student Internship Program", "I", "U", "2027-01-29", "", "Summer internships in greater China.", "https://hcf.fas.harvard.edu/programs/harvard-china-student-internship/"],
+["Harvard Global Health Institute", "Summer research and internships, including SURGH", "I", "U", "2027-02-01", "", "Funded 8 to 10-week placements in the US and abroad for returning undergraduates.", "https://globalhealth.harvard.edu/2027-global-health-summer-opportunities-for-harvard-undergraduates/"],
+["Harvard Center for International Development", "Global Internship Program", "I", "UGP", "2027-02-01", "", "Practical experience in international development. The date is from the Harvard College listing; graduate students should check.", "https://www.hks.harvard.edu/centers/cid/cids-global-internship-program"],
+["Edmond and Lily Safra Center for Ethics", "Kissel Summer Grants in Practical Ethics", "G", "U", "2027-03-12", "", "Summer research on ethics.", "https://www.ethics.harvard.edu/lester-kissel-summer-grants"],
+["Villa I Tatti, Center for Italian Renaissance Studies", "Summer Internships", "I", "U", "2027-01-24", "", "Internships at the center in Florence.", "https://itatti.harvard.edu/internships"],
+["Salata Institute for Climate and Sustainability", "Climate Policy Summer Internship Program", "I", "U", "2027-02-01", "", "Summer work on climate policy.", "https://salatainstitute.harvard.edu/cpsip/"],
+["Salata Institute for Climate and Sustainability", "Summer Research Funding Program, undergraduates", "G", "U", "2027-02-01", "", "Climate research with a faculty member or on your own project.", "https://salatainstitute.harvard.edu/summer-research-funding-program/"],
+["Salata Institute for Climate and Sustainability", "Summer independent research fund, graduate students", "G", "GP", "~", "Last round closed Mar 2, 2026", "For self-directed summer research on climate.", "https://salatainstitute.harvard.edu/summer-research-funding-program"],
+["Harvard Quantum Initiative", "Summer Undergraduate Research Fellowship", "F", "U", "2027-03-12", "", "Summer research in quantum science.", "https://quantum.harvard.edu/harvard-quantum-initiative-undergraduate-research-fellowship"],
+["Harvard Data Science Initiative", "Summer Program for Undergraduates in Data Science (SPUDS)", "R", "U", "2027-02-01", "", "Summer data science research with a mentor.", "https://uraf.harvard.edu/spuds"],
+["Harvard Forest", "Summer Research Program in Ecology", "R", "U", "2027-02-04", "", "Summer ecology research at the forest in Petersham.", "https://harvardforest.fas.harvard.edu/education-opportunities/undergraduate-students/summer-research-program/"],
+["Microbial Sciences Initiative", "Summer Undergraduate Fellowship", "F", "U", "2027-02-01", "", "Summer research in microbial science.", "https://msi.harvard.edu/msi_summer_fellowship"],
+["Kempner Institute for the Study of Natural and Artificial Intelligence", "KRANIUM undergraduate research", "R", "U", "2027-02-01", "", "Mentored summer research on natural and artificial intelligence.", "https://kempnerinstitute.harvard.edu/kempner-research-in-artificial-natural-intelligence-for-undergraduates-with-mentorship-kranium/"],
+["OpenDP", "Summer Internship Program", "I", "U", "2027-02-01", "", "Work on privacy software. The date is from the Harvard College listing.", "https://opendp.org/home/join-the-team/summer-internships/"],
+["Institute of Politics", "Director's Internship Program", "I", "U", "2027-02-01", "", "Summer internships in politics and public service.", "https://iop.harvard.edu/internships/directors-internship-program"],
+["Institute of Politics", "Summer Stipends and Schaeffer Fellows in Government Service", "G", "U", "2027-03-12", "", "Support for summer work in government and politics. Two separate programs.", "https://iop.harvard.edu/internships/summer-stipend-program"],
+["Harvard College", "All Harvard summer funding for undergraduates", "G", "U", "", "Rounds close in late January, February and March", "The College's full list of about 100 programs. Most deadlines are January 28, February 1 or March 12, 2027.", "https://sfsao.college.harvard.edu/opportunities"],
+["Harvard College", "Funding for internships or research outside the US", "G", "U", "2027-02-01", "", "For projects you arrange yourself.", "https://sfsao.college.harvard.edu/sfo-funding-international-internship-or-research"],
+["Harvard College", "Summer study abroad funding", "G", "U", "2027-01-28", "", "For Harvard Summer School and approved programs abroad. Mostly for students on financial aid.", "https://oie.fas.harvard.edu/apply-summer-study-abroad"],
+["Harvard College", "Mindich, Stad, Cradle-to-Career and other service fellowships", "F", "U", "2027-02-01", "", "Several summer programs from the Center for Public Service and Engaged Scholarship.", "https://publicservice.fas.harvard.edu/mindich-service-fellowship-program"],
+["Harvard College", "Priscilla Chan Summer Service Stipend", "G", "U", "2027-03-12", "", "Support for summer public service.", "https://publicservice.fas.harvard.edu/priscilla-chan-summer-service-stipend"],
+["Harvard College", "Harvard Clubs Summer Community Service Fellowship", "F", "U", "2027-03-12", "", "Summer community service supported by Harvard clubs.", "https://publicservice.fas.harvard.edu/harvard-clubs-scsf"],
+["Harvard College", "Liman Public Interest Law Fellowship", "F", "U", "2027-01-28", "", "Summer work in public interest law.", "https://publicservice.fas.harvard.edu/liman-public-interest-law-fellowship"],
+["Harvard College", "Harvard College Research Program, spring", "G", "U", "2027-01-12", "", "Term-time research with Harvard faculty. The summer round closes March 12.", "https://uraf.harvard.edu/hcrp"],
+["Harvard College", "Harvard College Research Program, summer", "G", "U", "2027-03-12", "", "Summer research with Harvard faculty.", "https://uraf.harvard.edu/hcrp"],
+["Harvard College", "PRISE and SHARP summer research programs", "R", "U", "2027-02-01", "", "Residential summers of research: PRISE for science and engineering, SHARP for humanities and arts.", "https://uraf.harvard.edu/prise"],
+["Harvard College", "Herchel Smith Undergraduate Science Research Program", "F", "U", "2027-02-01", "", "Summer research in science, math or engineering. Clinical research doesn't qualify.", "https://uraf.harvard.edu/herchel-smith-summer-program"],
+["Harvard College", "Amgen, Laidlaw and Patterson fellowships", "F", "U", "2027-02-01", "", "Three separate programs: Amgen for science research, Laidlaw for research and leadership, Patterson for travel.", "https://uraf.harvard.edu/opportunity-directory/summer"],
+["Harvard College", "Harvard-Cambridge Summer Fellowship", "F", "U", "2027-01-28", "", "A summer connected with the University of Cambridge.", "https://uraf.harvard.edu/harvard-cambridge-summer-fellowship"],
+["Harvard College", "Projects for Peace", "G", "U", "2027-01-15", "", "Funding for a student-designed summer peace project.", "https://uraf.harvard.edu/opportunity-directory/summer"],
+["Harvard College", "Summer neuroscience and chemistry lab programs (SCION, FUEL)", "R", "U", "2027-02-01", "", "Entry-level lab research. One Harvard page gives January 15 for SCION, so check early.", "https://uraf.harvard.edu/resource/mcb-scion"],
+["Harvard College", "Hanzich and Cordeiro global health fellowships", "F", "U", "2027-02-01", "", "Hanzich gives up to $5,000 for health policy or global health projects. Cordeiro is for students in the global health secondary field.", "https://ghhp.fas.harvard.edu/hanzich"],
+["Harvard College", "Summer Fellowship in Pediatrics and Family Medicine", "F", "U", "2027-02-01", "", "Run by the Mignone Center for Career Success.", "https://careerservices.fas.harvard.edu/resources/harvard-cfv-summer-fellowship-in-pediatrics-family-medicine/"],
+["Harvard College", "Funding for internships or research in New York City", "G", "U", "2027-03-12", "", "Run by the Mignone Center for Career Success.", "https://careerservices.fas.harvard.edu/resources/mignone-center-for-career-success-funded-independent-internships-in-new-york-city/"],
+["Harvard College", "Artist Development Fellowship", "F", "U", "2027-02-01", "", "Support for student artists, from the Office for the Arts.", "https://ofa.fas.harvard.edu/artist-development-fellowship"],
+["Harvard College", "Refugee Fieldwork Program", "R", "U", "2027-01-15", "", "Run by the Sociology Department.", "https://sociology.fas.harvard.edu/refugee-fieldwork-program"],
+["Harvard College", "Ethnicity, Migration, Rights thesis research grants", "G", "U", "2027-03-12", "", "Summer thesis research, with a separate grant for Latinx studies.", "https://emr.fas.harvard.edu/opportunities/grants/"]
+];
+const S={UNI:["University-wide","Shared across schools, or run jointly with other institutions."],PH:["Public Health","Harvard T.H. Chan School of Public Health"],HMS:["Medicine","Harvard Medical School"],DEN:["Dental Medicine","Harvard School of Dental Medicine"],HBS:["Business","Harvard Business School"],HKS:["Government","Harvard Kennedy School"],HLS:["Law","Harvard Law School"],GSE:["Education","Harvard Graduate School of Education"],GSD:["Design","Harvard Graduate School of Design"],HDS:["Divinity","Harvard Divinity School"],FAS:["Arts and Sciences","Faculty of Arts and Sciences, home of Harvard College and the Griffin Graduate School"],SEAS:["Engineering","Harvard John A. Paulson School of Engineering and Applied Sciences"],RAD:["Radcliffe","Harvard Radcliffe Institute"]};
+const T={GH:"Global health",HC:"Health care and policy",PH:"Public health",BM:"Biomedical science",AI:"AI and data",CL:"Climate and environment",BZ:"Business and innovation",LW:"Law and justice",GV:"Government",SE:"Security and conflict",HR:"Human rights",ED:"Education",AR:"Arts and humanities",RE:"Religion",RG:"Regional studies",CI:"Cities and design",SC:"Science and engineering",EC:"Economy and inequality",CH:"Children and families",RC:"Race, gender and equity",MT:"Media and technology",ET:"Ethics"};
+const C={UNI:"#ffffff",PH:"#ff8f7a",HMS:"#f2c14e",DEN:"#b7e07a",HBS:"#5fd0c5",HKS:"#6fb1ff",HLS:"#c79bff",GSE:"#ff9fd0",GSD:"#d9a679",HDS:"#9fe6ff",FAS:"#ff5f6d",SEAS:"#4fd07f",RAD:"#e3e08a"};
+const OT={G:"Grants",F:"Fellowships",I:"Internships",R:"Research and campus roles",S:"Startup support",E:"Events"};
+const OA={U:"Undergraduates",G:"Master's and professional",P:"PhD students",D:"Postdocs and professionals",O:"Student groups",A:"Anyone"};
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const all=(q,r=document)=>[...r.querySelectorAll(q)];
+const SK=Object.keys(S),TK=Object.keys(T).sort((a,b)=>T[a].localeCompare(T[b]));
+D.forEach((r,i)=>{r.i=i;r.t=r[4].split(" ");r.o=O.filter(o=>o[0]==r[0]);if(r.o.length&&/check the site$/.test(r[6]))r[6]="";
+ r.x=norm([r[0],r[3],r[5],r[6],r[7],...S[r[1]],...r.t.map(t=>T[t]),...r.o.map(o=>o[1])].join(" "))});
+
+/* ---------- shared pieces ---------- */
+function note(f){const a=[];
+ if(f.includes("r"))a.push("Check first: in December 2026 this address redirected to the medical school's primary care teaching page, so the center may no longer run separately.");
+ if(f.includes("o"))a.push("Check first: it appears on an older Arts and Sciences list but not the current one.");
+ if(f.includes("l"))a.push("The link goes to a Harvard page that mentions it, not its own site.");
+ if(f.includes("k"))a.push("Harvard's listing gave no description, so this one is general background.");
+ return a.length?`<p class="nt">${a.join(" ")}</p>`:""}
+const link=r=>`<a href="${e(r[2])}" target="_blank" rel="noopener">${e(r[0])}</a>`;
+const oppBtn=r=>r.o.length?`<button class="txt" data-oc="${r.i}">See ${r.o.length} ${r.o.length>1?"opportunities":"opportunity"}</button>`:"";
+const chips=(o,on,a)=>Object.entries(o).map(([k,v])=>`<button class="chip" ${a}="${k}" aria-pressed="${on(k)}">${v}</button>`).join("");
+
+/* ---------- matcher ---------- */
+let M={s:0,t:[],w:"",h:""};
+const W={money:["Funding","GF"],intern:["An internship or practicum","IR"],research:["Research experience","RI"],start:["Help starting something","S"],look:["Just exploring",""]};
+const H={...Object.fromEntries(SK.filter(k=>k!="UNI").map(k=>[k,S[k][0]])),X:"None of these"};
+// Which listings a person can use, worked out from each listing's host, audience and note.
+const DEF={PH:"PH",HMS:"HC BM",DEN:"HC BM",HBS:"BZ",HKS:"GV",HLS:"LW",GSE:"ED",GSD:"CI",HDS:"RE"},LMIC=/South Asia|African|Latin American|Asia Center/;
+const NM={PH:/Public Health|\bChan\b/,HMS:/medical students|\bMD\b/i,HBS:/\bMBA\b|Business School students/,HKS:/Kennedy School/,HLS:/Law (students|School)|law students/,GSE:/Education\b|Ed School/,GSD:/Design School students/,HDS:/Divinity School/};
+const own=o=>SK.find(k=>k!="UNI"&&S[k][1]==o[0])||(/^Harvard (College|Griffin)/.test(o[0])?"FAS":"");
+function fits(o){const h=M.h,a=o[3],col=h=="FAS"||h=="SEAS"||h=="X";
+ if(a=="A")return true;if(!/[UGP]/.test(a)||(!/[GP]/.test(a)&&!col))return false;
+ if(!h||h=="X"||!/[GP]/.test(a)||/across Harvard|any returning|every Harvard|Harvard graduate schools|researchers anywhere|other Harvard/i.test(o[6]))return true;
+ const w=own(o);if(w)return w==h||(w=="FAS"&&col);
+ const n=Object.keys(NM).filter(k=>NM[k].test(o[6]+" "+o[1]));return !n.length||n.includes(h)}
+const KW={money:/^$/,intern:/intern|practicum|placement|field project|field research/i,research:/research/i,start:/^$/,look:/^$/};
+function pick(o){const w=W[M.w][1],tx=o[1]+" "+o[6];if(!w||o[2]=="E"||!(w.includes(o[2])||KW[M.w].test(tx))||!fits(o))return null;
+ const c=D.find(r=>r[0]==o[0]),k=own(o),t=(c?c[4]:DEF[k]||"").split(" "),y=[];let p=0;
+ if(/global health/i.test(tx))t.push("GH");if(/public health|health policy|community health/i.test(tx))t.push("PH");if(/climate/i.test(tx))t.push("CL");
+ const hit=[...new Set(t)].filter(x=>M.t.includes(x)),reg=c&&c[4].split(" ")[0]=="RG",wide=/^(Harvard University|Harvard T\.H\.)/.test(o[0])&&/Traveling Fellowships$|Presidential|Rose Service/.test(o[1]);
+ if(hit.length){p+=hit.length*4;y.push("Fits "+hit.map(x=>T[x].toLowerCase().replace("ai ","AI ")).join(" and "))}
+ if(wide){p+=3;y.push("Not limited to one topic")}
+ if(reg&&!hit.includes("RG")){if(M.t.some(x=>/^(GH|PH|HC)$/.test(x))&&LMIC.test(o[0])){p+=3;y.push("Can fund health work in its region")}else if(!hit.length)return null}
+ if(!p)return null;
+ if(k&&k==M.h){p+=3;y.push("Run by your school")}
+ if(!/[UGA]/.test(o[3])&&M.h!="FAS"&&M.h!="X"){p-=2;y.push("PhD students only")}
+ const up=/^\d/.test(o[4]),d=up?day(o[4]):0,t0=new Date();t0.setHours(0,0,0,0);
+ if(up&&d>=t0){p+=2;y.push("Due "+d.toLocaleDateString("en-US",{month:"long",day:"numeric"}))}else if(up){p-=3;y.push("This round has closed")}else if(o[5])y.push(e(o[5]));
+ return{o,p,y}}
+function score(r){let p=0;const y=[],hit=r.t.filter(t=>M.t.includes(t));
+ if(!hit.length)return null;
+ p+=hit.length*4+(M.t.includes(r.t[0])?1:0);y.push("Works on "+hit.map(t=>T[t].toLowerCase().replace("ai ","AI ")).join(" and "));
+ const w=W[M.w]?W[M.w][1]:"",os=r.o.filter(o=>w.includes(o[2])&&fits(o));
+ if(w&&os.length){p+=4;y.push("Lists "+e(os[0][1])+(os.length>1?` and ${os.length-1} more`:""))}
+ else if(w&&r[6]&&(M.w!="start")){p+=1;y.push("Mentions something for students")}
+ if(M.w=="start"&&r.t.includes("BZ")){p+=2;y.push("Has a business or venture focus")}
+ if(r[1]==M.h){p+=2;y.push("Based at your school")}else if(r[1]=="UNI"){p+=1.5;y.push("University-wide, not tied to one school")}
+ if(/[or]/.test(r[8]))p-=5;if(r[8].includes("k"))p-=.5;return{r,p,y}}
+function match(){
+ const el=$("match"),pr=`<div class="top"><div class="prog" aria-label="Step ${Math.min(M.s+1,3)} of 3">${[0,1,2].map(i=>`<i class="${i<=M.s?"d":""}"></i>`).join("")}</div>${M.s?`<button class="txt" data-m="back">Back</button>`:""}</div>`;
+ if(M.s==0)el.innerHTML=pr+`<div id="ask"><h2>What do you care about?</h2><p class="dim">Pick up to three.</p><div class="chips">${chips(Object.fromEntries(TK.map(k=>[k,T[k]])),k=>M.t.includes(k),"data-mt")}</div><div class="row"><button class="go" data-m="next" ${M.t.length?"":"disabled"}>Next</button><span class="dim">${M.t.length?M.t.length+" picked":""}</span></div></div>`;
+ else if(M.s==1)el.innerHTML=pr+`<div id="ask"><h2>What are you looking for?</h2><p class="dim">Pick one.</p><div class="chips">${chips(Object.fromEntries(Object.entries(W).map(([k,v])=>[k,v[0]])),k=>M.w==k,"data-mw")}</div></div>`;
+ else if(M.s==2)el.innerHTML=pr+`<div id="ask"><h2>Which school are you at?</h2><p class="dim">We'll favor your school and centers open across the university.</p><div class="chips">${chips(H,k=>M.h==k,"data-mh")}</div></div>`;
+ else{const R=D.map(score).filter(Boolean).sort((a,b)=>b.p-a.p||a.r[0].localeCompare(b.r[0])).slice(0,8),A=O.map(pick).filter(Boolean).sort((a,b)=>b.p-a.p||(a.o[4]||"~").localeCompare(b.o[4]||"~")).slice(0,8);
+  el.innerHTML=`<h2>Your matches</h2><div id="ans"><button class="chip" data-m="0">${M.t.map(t=>T[t]).join(", ")}</button><button class="chip" data-m="1">${W[M.w][0]}</button><button class="chip" data-m="2">${H[M.h]}</button></div><p class="nt" style="margin:0 0 14px">Tap an answer to change it. Check who can apply on each site.</p>`+
+  (A.length?`<h3 class="mh">What you can apply for</h3>`+A.map(({o,y})=>`<article><div><h3><a href="${e(o[7])}" target="_blank" rel="noopener">${e(o[1])}</a></h3><p class="nt">${e(o[0])}</p><p>${e(o[6])}</p></div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}</div></article>`).join(""):"")+`<h3 class="mh">Centers to know</h3>`+
+  R.map(({r,y})=>`<article><div><h3>${link(r)}</h3><p class="nt">${S[r[1]][0]}</p><p>${e(r[3])}</p>${oppBtn(r)}</div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}${/[or]/.test(r[8])?note(r[8].replace(/[kl]/g,"")):""}</div></article>`).join("")+
+  `<div class="row"><button class="go" data-m="restart">Start over</button><button class="txt" data-m="map">See ${T[M.t[0]].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())} on the map</button></div>`}}
+$("match").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.mt){M.t=M.t.includes(d.mt)?M.t.filter(t=>t!=d.mt):M.t.length<3?[...M.t,d.mt]:M.t;match();const f=document.querySelector(`[data-mt=${d.mt}]`);f&&f.focus({preventScroll:true});return}
+ if(d.mw){M.w=d.mw;M.s=M.h?3:2}else if(d.mh){M.h=d.mh;M.s=3}
+ else if(d.m=="next")M.s=M.w?(M.h?3:2):1;else if(d.m=="back")M.s--;else if(d.m=="restart")M={s:0,t:[],w:"",h:""};
+ else if(d.m=="map"){foc=M.t[0];pk=null;location.hash="map";map();return}
+ else if(d.m)M.s=+d.m;else return;
+ match();$("v-match").scrollIntoView({block:"start"})};
+
+/* ---------- map ---------- */
+let foc="GH",pk=null,hs="",P=[];
+const inT=k=>D.filter(r=>r.t.includes(k)).sort((a,b)=>SK.indexOf(a[1])-SK.indexOf(b[1]));
+$("leg").innerHTML=SK.map(k=>`<button data-h="${k}" aria-pressed="false"><i style="background:${C[k]}"></i>${S[k][0]}</button>`).join("");
+$("mt").innerHTML=TK.map(k=>`<option value="${k}">${T[k]}</option>`).join("");
+const ORD=["GH","PH","HC","BM","SC","AI","CL","CH","ED","ET","MT","AR","RE","RG","HR","RC","LW","SE","GV","CI","EC","BZ"];
+function big(){const g=$("big"),w=g.clientWidth;if(!w)return;P=[];
+ const cs=ORD.map(k=>{const a=inT(k),R=7.4*Math.sqrt(a.length)+8;return{k,a,R,w:Math.max(R*2,T[k].length*7.6)+20}});
+ const rows=[[]];let x=0;cs.forEach(c=>{if(x+c.w>w){rows.push([]);x=0}rows[rows.length-1].push(c);x+=c.w});
+ let y=8,h="";rows.forEach(r=>{const H=Math.max(...r.map(c=>c.R)),gap=(w-r.reduce((s,c)=>s+c.w,0))/r.length;let X=gap/2;
+  r.forEach(c=>{const cx=X+c.w/2,cy=y+H;X+=c.w+gap;h+=`<g class="c${foc==c.k?" on":""}" data-k="${c.k}"><circle cx="${cx}" cy="${cy}" r="${c.R+4}" fill="${foc==c.k?"#2f434c":"#223138"}"/><text x="${cx}" y="${cy+H+24}">${T[c.k]}</text>`;
+   c.a.forEach((r,i)=>{const q=7.4*Math.sqrt(i+.5),t=i*2.39996,px=cx+q*Math.cos(t),py=cy+q*Math.sin(t);P.push({i:r.i,x:px,y:py});h+=`<circle class="d" data-i="${r.i}" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="5.2" fill="${C[r[1]]}" opacity="${hs&&hs!=r[1]?.14:1}"><title>${e(r[0])}</title></circle>`});h+="</g>"});
+  y+=H*2+48});
+ g.setAttribute("viewBox",`0 0 ${w} ${y}`);g.style.height=y+"px";g.innerHTML=h+'<g id="ln" pointer-events="none"></g>';lines(pk)}
+function lines(i){const l=$("ln");if(!l)return;if(i==null){l.innerHTML="";return}const p=P.filter(q=>q.i==i);let h="";
+ p.forEach((a,n)=>{p.slice(n+1).forEach(b=>h+=`<path d="M${a.x} ${a.y}Q${(a.x+b.x)/2} ${(a.y+b.y)/2-40} ${b.x} ${b.y}" fill="none" stroke="#fff" stroke-width="1.6"/>`);h+=`<circle cx="${a.x}" cy="${a.y}" r="9" fill="none" stroke="#fff" stroke-width="2"/>`});l.innerHTML=h}
+function focus(){const a=inT(foc),near=TK.filter(k=>k!=foc).map(k=>[k,a.filter(r=>r.t.includes(k)).length]).filter(x=>x[1]).sort((p,q)=>q[1]-p[1]).slice(0,6),mx=near[0]?near[0][1]:1;
+ const r=pk!=null?D[pk]:null,sc=SK.filter(k=>a.some(r=>r[1]==k));
+ $("focus").innerHTML=`<div><h3 style="font-size:26px">${T[foc]}</h3><p class="dim" style="margin:4px 0 10px">${a.length} centers across ${sc.length} ${sc.length>1?"groups":"group"}. Tap a dot to see what it is.</p>${sc.map(k=>`<div class="lane" style="opacity:${hs&&hs!=k?.35:1}"><span>${S[k][0]}</span><div>${a.filter(r=>r[1]==k).map(r=>`<button data-i="${r.i}" aria-label="${e(r[0])}" title="${e(r[0])}" aria-pressed="${r.i==pk}"><i style="background:${C[k]};border-radius:50%"></i></button>`).join("")}</div></div>`).join("")}</div>
+ <div><div id="pick" aria-live="polite">${r?`<h3>${link(r)}</h3><p class="dim" style="margin:4px 0 8px;font-size:14px">${S[r[1]][0]}</p><p style="margin:0 0 10px">${e(r[3])}</p>${r[5]?`<p style="margin:0 0 10px;font-size:15px"><b>Lead:</b> ${e(r[5])}</p>`:""}${r.t.length>1?`<p class="dim" style="margin:0 0 6px;font-size:14px">Also in</p><div class="chips">${r.t.filter(t=>t!=foc).map(t=>`<button class="chip" data-k="${t}">${T[t]}</button>`).join("")}</div>`:""}${r.o.length?`<button class="chip" style="margin-top:10px" data-oc="${r.i}">See ${r.o.length} ${r.o.length>1?"opportunities":"opportunity"}</button>`:""}`:`<h3>Topics that overlap most</h3><p class="dim" style="margin:4px 0 8px;font-size:15px">Centers shared with ${T[foc].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())}</p><div class="near">${near.map(([k,n])=>`<button data-k="${k}"><span>${T[k]}</span><i style="width:${n/mx*100}%"></i><b>${n}</b></button>`).join("")}</div>`}</div></div>`}
+function map(){$("mt").value=foc;all("#leg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.h==hs));big();focus()}
+$("leg").onclick=v=>{const b=v.target.closest("button");if(b){hs=hs==b.dataset.h?"":b.dataset.h;map()}};
+$("mt").onchange=()=>{foc=$("mt").value;pk=null;map()};
+$("big").onmouseover=v=>lines(v.target.dataset.i!=null?+v.target.dataset.i:pk);$("big").onmouseleave=()=>lines(pk);
+$("big").onclick=v=>{const c=v.target.closest(".c");if(!c)return;foc=c.dataset.k;pk=v.target.dataset.i!=null?+v.target.dataset.i:null;map();const b=$("focus").getBoundingClientRect();if(b.top>innerHeight-160)$("focus").scrollIntoView({behavior:"smooth",block:"center"})};
+$("focus").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.i){pk=pk==+d.i?null:+d.i;map();const n=document.querySelector(`.lane [data-i="${d.i}"]`);n&&n.focus({preventScroll:true});if(innerWidth<800&&pk!=null)$("pick").scrollIntoView({behavior:"smooth",block:"nearest"})}
+ else if(d.k){foc=d.k;if(!b.closest(".chips"))pk=null;map()}};
+let lw=0;const ro=new ResizeObserver(()=>{const w=$("big").clientWidth;if(w&&w!=lw){lw=w;big()}});ro.observe($("big"));
+
+$("tot").textContent=D.length;
+all(".upd").forEach(x=>{const[y,m,d]=CHECKED.split("-").map(Number);x.textContent=new Date(y,m-1,d).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})});
+
+/* ---------- opportunities ---------- */
+let F={y:"",a:"",c:null};const oq=()=>norm($("oq").value).split(/\s+/).filter(Boolean);
+const day=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+function opps(){const W=oq(),t0=new Date();t0.setHours(0,0,0,0);
+ $("of").innerHTML=(F.c!=null?`<div><button class="chip" aria-pressed="true" data-oc0>${e(D[F.c][0])} &times;</button></div>`:"")+`<div><span>Type</span>${chips(OT,k=>F.y==k,"data-y")}</div><div><span>Open to</span>${chips(Object.fromEntries(Object.entries(OA).filter(x=>x[0]!="A")),k=>F.a==k,"data-a")}</div>`;
+ const R=O.filter(o=>(!F.y||o[2]==F.y)&&(!F.a||o[3].includes(F.a)||o[3]=="A")&&(F.c==null||o[0]==D[F.c][0])&&W.every(x=>norm(o[1]+" "+o[0]+" "+o[6]).includes(x)));
+ $("on").textContent=R.length?`${R.length} of ${O.length} listings`:"Nothing matches. Try fewer words, or tap a filter again to turn it off.";
+ const up=R.filter(o=>/^\d/.test(o[4])&&day(o[4])>=t0).sort((a,b)=>a[4].localeCompare(b[4])),past=R.filter(o=>/^\d/.test(o[4])&&day(o[4])<t0),last=[...past,...R.filter(o=>o[4]=="~")],any=R.filter(o=>!o[4]);
+ const card=(o,k)=>{const r=D.find(r=>r[0]==o[0]);let dt;
+  if(k&&!o[5]){const d=day(o[4]),n=Math.round((d-t0)/864e5);dt=`<b>${d.toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b>${o[2]=="E"?"Event, ":""}${n==0?"<em>today</em>":n==1?"<em>tomorrow</em>":n<=14?`<em>in ${n} days</em>`:`in ${Math.round(n/7)} weeks`}`}
+  else dt=e(o[5]||"Closed "+day(o[4]).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}));
+  return `<div class="op${k?"":" n"}"><div class="dt">${dt}</div><div><h4><a href="${e(o[7])}" target="_blank" rel="noopener">${e(o[1])}</a></h4><p>${e(o[6])}</p><p class="nt">${e(o[0])}</p></div><div class="r">${OT[o[2]]}<br>${[...o[3]].map(a=>OA[a]).join(", ")}</div></div>`};
+ const grp=(t,s,a,k)=>a.length?`<div class="og"><h3>${t}</h3><p>${s}</p>${a.map(o=>card(o,k)).join("")}</div>`:"";
+ $("ol").innerHTML=grp("Coming up","Soonest first.",up,1)+grp("Between rounds","The last round has closed, or the next hasn't opened. Many run at about the same time each year.",last,0)+grp("No date posted","Rolling, or the page didn't give a deadline.",any,0)}
+$("oq").oninput=opps;
+$("of").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;if(d.y)F.y=F.y==d.y?"":d.y;else if(d.a)F.a=F.a==d.a?"":d.a;else F.c=null;opps()};
+document.addEventListener("click",v=>{const b=v.target.closest("[data-oc]");if(b){F={y:"",a:"",c:+b.dataset.oc};$("oq").value="";opps();location.hash="opportunities"}});
+
+/* ---------- all centers ---------- */
+let sch="";
+$("top").innerHTML='<option value="">All topics</option>'+TK.map(k=>`<option value="${k}">${T[k]}</option>`).join("");
+const cnt=k=>D.filter(r=>r[1]==k).length,mx=Math.max(...SK.map(cnt));
+$("bars").innerHTML=SK.map(k=>`<button data-s="${k}" aria-pressed="false"><span>${S[k][0]}</span><i style="width:${cnt(k)/mx*100}%"></i><b>${cnt(k)}</b></button>`).join("");
+function draw(){const w=norm($("q").value).split(/\s+/).filter(Boolean),t=$("top").value,o=$("opp").checked;
+ const R=D.filter(r=>(!sch||r[1]==sch)&&(!t||r.t.includes(t))&&(!o||r[6]||r.o.length)&&w.every(x=>r.x.includes(x)));
+ all("#bars button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==sch));
+ $("n").textContent=R.length?`Showing ${R.length} of ${D.length}`:"Nothing matches. Try fewer words or press Clear.";
+ $("list").innerHTML=SK.map(k=>{const g=R.filter(r=>r[1]==k);return g.length?`<section><h2>${S[k][0]}</h2><p>${S[k][1]}</p>`+g.map(r=>`<article><div><h3>${link(r)}</h3>${r[7]?`<p class="nt">Part of: ${e(r[7])}</p>`:""}<p>${e(r[3])}</p></div><div class="m">${r[5]?`<p><b>Lead:</b> ${e(r[5])}</p>`:""}${r[6]?`<p><b>For students:</b> ${e(r[6])}</p>`:""}${oppBtn(r)}<div class="tg">${r.t.map(c=>`<button data-t="${c}">${T[c]}</button>`).join("")}</div>${note(r[8])}</div></article>`).join("")+"</section>":""}).join("")}
+const go=()=>$("ctl").scrollIntoView();
+$("bars").onclick=v=>{const b=v.target.closest("button");if(b){sch=sch==b.dataset.s?"":b.dataset.s;draw();go()}};
+$("list").onclick=v=>{const c=v.target.dataset.t;if(c){$("top").value=c;draw();go()}};
+$("q").oninput=$("top").onchange=$("opp").onchange=draw;
+$("clr").onclick=()=>{sch=$("q").value=$("top").value="";$("opp").checked=false;draw()};
+
+/* ---------- views ---------- */
+const V=["match","map","opportunities","centers"];
+function show(jump){const h=location.hash.slice(1),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="map")map();if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
+addEventListener("hashchange",()=>show(1));
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,pk,hs,s:sch,q:$("q").value,t:$("top").value,o:$("opp").checked,oq:$("oq").value}));
+const start=d=>{d=d||{};if(d.M)M=d.M;if(d.F)F=d.F;if(T[d.foc])foc=d.foc;if(D[d.pk])pk=d.pk;hs=d.hs||"";sch=S[d.s]?d.s:"";$("q").value=d.q||"";$("top").value=d.t||"";$("opp").checked=!!d.o;$("oq").value=d.oq||"";match();opps();draw();show()};
+start();if(hot&&hot.ready)hot.ready(start);
+}
+</script></body></html>
