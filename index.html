@@ -32,7 +32,7 @@ nav{display:flex;gap:4px;margin-inline:-6px}nav a{flex:0 1 auto;color:#fff;text-
 <header><div class="w"><h1>Harvard Centers Directory</h1>
 <p><span><b id="tot" style="font-weight:inherit">312</b> Harvard centers, together in one place.</span><span>Find your fit and see what's open to you.</span></p>
 <small>Built by Ali Rahmatullah, MPH Candidate ’28, Harvard T.H. Chan School of Public Health<br>Unofficial. Compiled from Harvard's web pages. Last updated <span class="upd">December 23, 2026</span>. <span class="dis">Disclaimer: This is an independent student project, made for the benefit of the Harvard community. It is not affiliated with or endorsed by Harvard University. No copyright infringement is intended. Names, trademarks and linked content belong to their owners.</span></small>
-<nav aria-label="Views"><a href="#centers">All centers</a><a href="#match">Match me</a><a href="#map">Map</a><a href="#opportunities">Opportunities</a></nav></div></header>
+<nav aria-label="Views"><a href="#centers">All centers</a><a href="#match">Match me</a><a href="#topics">Topics</a><a href="#opportunities">Opportunities</a></nav></div></header>
 
 <style>
 #match .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
@@ -51,25 +51,16 @@ article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size
 <section class="view w" id="v-match"><div id="match"></div></section>
 
 <style>
-#v-map{background:#1b272d;color:#eef3f4;color-scheme:dark}#v-map .dim{color:#b3c2c8}
-#leg{margin:14px 0 6px}#leg button{display:inline-flex;gap:7px;align-items:center;min-height:36px;padding:2px 10px;border:1px solid transparent;border-radius:18px;background:none;font-size:14px;color:#eef3f4}#leg button[aria-pressed=true]{border-color:#eef3f4;background:#2c3d45}#leg i,.lane i{width:12px;height:12px;border-radius:50%;flex:none}
-#leg{display:flex;flex-wrap:wrap;gap:2px}
-#big{display:none;width:100%;touch-action:manipulation}#big text{fill:#eef3f4;font:600 14px "Public Sans",sans-serif;text-anchor:middle}#big .c{cursor:pointer}#big .c:hover text,#big .c.on text{text-decoration:underline}
-#mt{width:100%;height:48px;font:inherit;padding:0 12px;border-radius:6px;border:1px solid #7f949c;background:#24333a;color:#eef3f4;margin-top:14px}
-#focus{margin-top:18px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px}
-.lane{display:grid;grid-template-columns:128px 1fr;gap:10px;align-items:center;border-top:1px solid #34474f;padding:4px 0;font-size:15px}
-.lane>div{display:flex;flex-wrap:wrap}.lane button{width:40px;height:40px;padding:0;border:0;background:none;display:grid;place-items:center}.lane button i{width:22px;height:22px;transition:transform .15s}.lane button:hover i{transform:scale(1.2)}.lane button[aria-pressed=true] i{box-shadow:0 0 0 3px #1b272d,0 0 0 6px #fff}
-#pick{background:#24333a;border-radius:8px;padding:16px;align-self:start;position:sticky;top:12px}#pick a{color:#ffb9a8}#pick h3{font-size:20px}#pick .chip{background:none;border-color:#7f949c;color:#eef3f4}
-.near button{display:grid;grid-template-columns:minmax(0,150px) 1fr 26px;gap:10px;align-items:center;width:100%;min-height:44px;border:0;background:none;text-align:left;font-size:15px;color:#eef3f4;padding:0}.near i{height:10px;background:#8fb8c6;border-radius:0 3px 3px 0}.near b{text-align:right}
-@media(min-width:800px){#big{display:block}#mt{display:none}}
-@media(max-width:799px){#focus{grid-template-columns:1fr}#pick{position:static;order:0}.lane{grid-template-columns:104px 1fr}.big-only{display:none}}
+#tps{margin-top:16px}#tps button{grid-template-columns:172px 1fr 30px}
+#tpl{margin:16px 0 6px}#tpl .chip b{font-weight:600;margin-left:5px}
+.tg2{margin-top:26px}.tg2 h3{font-size:21px;padding-bottom:8px}.tg2 h3 span{color:var(--dim);font-weight:600}
+.tg2 details{border-top:1px solid var(--line)}.tg2 summary{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 0;cursor:pointer;list-style:none;font-weight:600;line-height:1.3}
+.tg2 summary::-webkit-details-marker{display:none}.tg2 summary:before{content:"+";flex:none;width:18px;text-align:center;font-size:21px;line-height:1;color:var(--link)}.tg2 details[open] summary:before{content:"\2212"}
+.tg2 summary:hover{color:var(--link)}.tg2 .in{padding:0 0 16px 30px;max-width:70ch}.tg2 .in p{margin:0 0 6px}.tg2 .in .txt{margin-left:18px}
+#rel{background:var(--slate);border-radius:8px;padding:18px;margin-top:34px}#rel h3{font-size:21px}#rel p{margin:4px 0 12px}
+@media(max-width:700px){#tpl{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding:3px 16px 3px 3px}#tpl .chip{flex:none}#tps button{grid-template-columns:166px 1fr 30px}}
 </style>
-<section class="view" id="v-map"><div class="w"><h2>Who else works on this?</h2>
-<p class="dim" style="max-width:66ch;margin:8px 0 0">Every dot is a center, and its color is its school. A center with several topics gets a dot in each. <span class="big-only">Point at a dot to see its links, or choose a topic to open it below.</span></p>
-<div id="leg" aria-label="Highlight a school"></div>
-<label class="nt" for="mt" hidden>Topic</label><select id="mt" aria-label="Topic to explore"></select>
-<svg id="big" role="img" aria-label="Dot map of centers grouped by topic. The same information is in the topic view below."></svg>
-<div id="focus"></div></div></section>
+<section class="view w" id="v-topics"></section>
 
 <style>
 .f{display:grid;gap:12px;margin:18px 0 8px}.f>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.f span{flex:0 0 100%;font-size:14px;color:var(--dim)}
@@ -80,7 +71,7 @@ article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size
 .dt b{display:block;font:700 25px/1 "Familjen Grotesk",sans-serif}.dt{font-size:14px;color:var(--dim)}.dt b{color:var(--ink)}.dt em{font-style:normal;font-weight:600;color:var(--link)}
 .op .r{font-size:14px;color:var(--dim)}
 @media(max-width:700px){.op{grid-template-columns:84px minmax(0,1fr)}.op .r{grid-column:2}.op.n{grid-template-columns:1fr}.op.n .r{grid-column:1}}
-@media(max-width:700px){.f>div,#leg{flex-wrap:nowrap!important;overflow-x:auto;margin-right:-16px;padding:3px 16px 3px 3px}.f .chip,#leg button{flex:none}.f span{flex:0 0 auto}}
+@media(max-width:700px){.f>div{flex-wrap:nowrap!important;overflow-x:auto;margin-right:-16px;padding:3px 16px 3px 3px}.f .chip{flex:none}.f span{flex:0 0 auto}}
 .op.n .dt{font-size:15px}@media(min-width:701px){.op.n{grid-template-columns:200px minmax(0,1fr) 190px}}
 </style>
 <section class="view w" id="v-opportunities"><h2>What students can apply for</h2>
@@ -88,10 +79,10 @@ article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size
 <input type="search" id="oq" placeholder="Search fellowships, schools, topics" aria-label="Search opportunities" style="max-width:460px;margin-top:16px"><div class="f" id="of"></div><p id="on" class="dim" role="status"></p><div id="ol"></div></section>
 
 <style>
-#bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 28px}
-#bars button{display:grid;grid-template-columns:148px 1fr 30px;gap:10px;align-items:center;min-height:42px;background:none;border:0;border-radius:4px;font-size:15px;text-align:left;padding:0 4px}
-#bars i{display:block;height:13px;background:var(--on);border-radius:0 3px 3px 0}#bars b{text-align:right;font-weight:600}
-#bars button[aria-pressed=true]{background:var(--on);color:var(--onink)}#bars button[aria-pressed=true] i{background:var(--onink)}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 28px}
+.bars button{display:grid;grid-template-columns:148px 1fr 30px;gap:10px;align-items:center;min-height:42px;background:none;border:0;border-radius:4px;font-size:15px;text-align:left;padding:0 4px}
+.bars i{display:block;height:13px;background:var(--on);border-radius:0 3px 3px 0}.bars b{text-align:right;font-weight:600}
+.bars button[aria-pressed=true]{background:var(--on);color:var(--onink)}.bars button[aria-pressed=true] i{background:var(--onink)}
 #ctl{position:sticky;top:0;z-index:2;background:var(--slate);padding-block:12px;margin-top:18px}
 #ctl .w{display:grid;grid-template-columns:2fr 1.2fr auto auto;gap:10px;align-items:center}
 input[type=search],#top{width:100%;height:44px;font:inherit;padding:0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
@@ -101,7 +92,7 @@ input[type=search],#top{width:100%;height:44px;font:inherit;padding:0 12px;borde
 #list section h2{font-size:28px;margin:34px 0 4px}#list section>p{margin:0 0 6px;color:var(--dim)}
 footer{background:var(--slate);padding-block:28px}footer h2{font-size:24px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:72ch}
 </style>
-<section id="v-centers" style="padding-top:26px"><div class="w"><h2 style="margin-bottom:10px">Browse by school</h2><div id="bars"></div></div>
+<section id="v-centers" style="padding-top:26px"><div class="w"><h2 style="margin-bottom:10px">Browse by school</h2><div id="bars" class="bars"></div></div>
 <div id="ctl"><div class="w"><input class="q" type="search" id="q" placeholder="Search names, topics, people" aria-label="Search the directory">
 <select class="q" id="top" aria-label="Topic"></select>
 <label for="opp"><input type="checkbox" id="opp">For students</label><button id="clr">Clear</button></div></div>
@@ -619,7 +610,6 @@ const O=[
 ];
 const S={UNI:["University-wide","Shared across schools, or run jointly with other institutions."],PH:["Public Health","Harvard T.H. Chan School of Public Health"],HMS:["Medicine","Harvard Medical School"],DEN:["Dental Medicine","Harvard School of Dental Medicine"],HBS:["Business","Harvard Business School"],HKS:["Government","Harvard Kennedy School"],HLS:["Law","Harvard Law School"],GSE:["Education","Harvard Graduate School of Education"],GSD:["Design","Harvard Graduate School of Design"],HDS:["Divinity","Harvard Divinity School"],FAS:["Arts and Sciences","Faculty of Arts and Sciences, home of Harvard College and the Griffin Graduate School"],SEAS:["Engineering","Harvard John A. Paulson School of Engineering and Applied Sciences"],RAD:["Radcliffe","Harvard Radcliffe Institute"]};
 const T={GH:"Global health",HC:"Health care and policy",PH:"Public health",BM:"Biomedical science",AI:"AI and data",CL:"Climate and environment",BZ:"Business and innovation",LW:"Law and justice",GV:"Government",SE:"Security and conflict",HR:"Human rights",ED:"Education",AR:"Arts and humanities",RE:"Religion",RG:"Regional studies",CI:"Cities and design",SC:"Science and engineering",EC:"Economy and inequality",CH:"Children and families",RC:"Race, gender and equity",MT:"Media and technology",ET:"Ethics"};
-const C={UNI:"#ffffff",PH:"#ff8f7a",HMS:"#f2c14e",DEN:"#b7e07a",HBS:"#5fd0c5",HKS:"#6fb1ff",HLS:"#c79bff",GSE:"#ff9fd0",GSD:"#d9a679",HDS:"#9fe6ff",FAS:"#ff5f6d",SEAS:"#4fd07f",RAD:"#e3e08a"};
 const OT={G:"Grants",F:"Fellowships",I:"Internships",R:"Research and campus roles",S:"Startup support",E:"Events"};
 const OA={U:"Undergraduates",G:"Master's and professional",P:"PhD students",D:"Postdocs and professionals",O:"Student groups",A:"Anyone"};
 const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
@@ -685,44 +675,30 @@ function match(){
   el.innerHTML=`<h2>Your matches</h2><div id="ans"><button class="chip" data-m="0">${M.t.map(t=>T[t]).join(", ")}</button><button class="chip" data-m="1">${W[M.w][0]}</button><button class="chip" data-m="2">${H[M.h]}</button></div><p class="nt" style="margin:0 0 14px">Tap an answer to change it. Check who can apply on each site.</p>`+
   (A.length?`<h3 class="mh">What you can apply for</h3>`+A.map(({o,y})=>`<article><div><h3><a href="${e(o[7])}" target="_blank" rel="noopener">${e(o[1])}</a></h3><p class="nt">${e(o[0])}</p><p>${e(o[6])}</p></div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}</div></article>`).join(""):"")+`<h3 class="mh">Centers to know</h3>`+
   R.map(({r,y})=>`<article><div><h3>${link(r)}</h3><p class="nt">${S[r[1]][0]}</p><p>${e(r[3])}</p>${oppBtn(r)}</div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}${/[or]/.test(r[8])?note(r[8].replace(/[kl]/g,"")):""}</div></article>`).join("")+
-  `<div class="row"><button class="go" data-m="restart">Start over</button><button class="txt" data-m="map">See ${T[M.t[0]].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())} on the map</button></div>`}}
+  `<div class="row"><button class="go" data-m="restart">Start over</button><button class="txt" data-m="topic">See every center in ${low(M.t[0])}</button></div>`}}
 $("match").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;
  if(d.mt){M.t=M.t.includes(d.mt)?M.t.filter(t=>t!=d.mt):M.t.length<3?[...M.t,d.mt]:M.t;match();const f=document.querySelector(`[data-mt=${d.mt}]`);f&&f.focus({preventScroll:true});return}
  if(d.mw){M.w=d.mw;M.s=M.h?3:2}else if(d.mh){M.h=d.mh;M.s=3}
  else if(d.m=="next")M.s=M.w?(M.h?3:2):1;else if(d.m=="back")M.s--;else if(d.m=="restart")M={s:0,t:[],w:"",h:""};
- else if(d.m=="map"){foc=M.t[0];pk=null;location.hash="map";map();return}
+ else if(d.m=="topic"){foc=M.t[0];hs="";location.hash="topics";return}
  else if(d.m)M.s=+d.m;else return;
  match();$("v-match").scrollIntoView({block:"start"})};
 
-/* ---------- map ---------- */
-let foc="GH",pk=null,hs="",P=[];
-const inT=k=>D.filter(r=>r.t.includes(k)).sort((a,b)=>SK.indexOf(a[1])-SK.indexOf(b[1]));
-$("leg").innerHTML=SK.map(k=>`<button data-h="${k}" aria-pressed="false"><i style="background:${C[k]}"></i>${S[k][0]}</button>`).join("");
-$("mt").innerHTML=TK.map(k=>`<option value="${k}">${T[k]}</option>`).join("");
-const ORD=["GH","PH","HC","BM","SC","AI","CL","CH","ED","ET","MT","AR","RE","RG","HR","RC","LW","SE","GV","CI","EC","BZ"];
-function big(){const g=$("big"),w=g.clientWidth;if(!w)return;P=[];
- const cs=ORD.map(k=>{const a=inT(k),R=7.4*Math.sqrt(a.length)+8;return{k,a,R,w:Math.max(R*2,T[k].length*7.6)+20}});
- const rows=[[]];let x=0;cs.forEach(c=>{if(x+c.w>w){rows.push([]);x=0}rows[rows.length-1].push(c);x+=c.w});
- let y=8,h="";rows.forEach(r=>{const H=Math.max(...r.map(c=>c.R)),gap=(w-r.reduce((s,c)=>s+c.w,0))/r.length;let X=gap/2;
-  r.forEach(c=>{const cx=X+c.w/2,cy=y+H;X+=c.w+gap;h+=`<g class="c${foc==c.k?" on":""}" data-k="${c.k}"><circle cx="${cx}" cy="${cy}" r="${c.R+4}" fill="${foc==c.k?"#2f434c":"#223138"}"/><text x="${cx}" y="${cy+H+24}">${T[c.k]}</text>`;
-   c.a.forEach((r,i)=>{const q=7.4*Math.sqrt(i+.5),t=i*2.39996,px=cx+q*Math.cos(t),py=cy+q*Math.sin(t);P.push({i:r.i,x:px,y:py});h+=`<circle class="d" data-i="${r.i}" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="5.2" fill="${C[r[1]]}" opacity="${hs&&hs!=r[1]?.14:1}"><title>${e(r[0])}</title></circle>`});h+="</g>"});
-  y+=H*2+48});
- g.setAttribute("viewBox",`0 0 ${w} ${y}`);g.style.height=y+"px";g.innerHTML=h+'<g id="ln" pointer-events="none"></g>';lines(pk)}
-function lines(i){const l=$("ln");if(!l)return;if(i==null){l.innerHTML="";return}const p=P.filter(q=>q.i==i);let h="";
- p.forEach((a,n)=>{p.slice(n+1).forEach(b=>h+=`<path d="M${a.x} ${a.y}Q${(a.x+b.x)/2} ${(a.y+b.y)/2-40} ${b.x} ${b.y}" fill="none" stroke="#fff" stroke-width="1.6"/>`);h+=`<circle cx="${a.x}" cy="${a.y}" r="9" fill="none" stroke="#fff" stroke-width="2"/>`});l.innerHTML=h}
-function focus(){const a=inT(foc),near=TK.filter(k=>k!=foc).map(k=>[k,a.filter(r=>r.t.includes(k)).length]).filter(x=>x[1]).sort((p,q)=>q[1]-p[1]).slice(0,6),mx=near[0]?near[0][1]:1;
- const r=pk!=null?D[pk]:null,sc=SK.filter(k=>a.some(r=>r[1]==k));
- $("focus").innerHTML=`<div><h3 style="font-size:26px">${T[foc]}</h3><p class="dim" style="margin:4px 0 10px">${a.length} centers across ${sc.length} ${sc.length>1?"groups":"group"}. Tap a dot to see what it is.</p>${sc.map(k=>`<div class="lane" style="opacity:${hs&&hs!=k?.35:1}"><span>${S[k][0]}</span><div>${a.filter(r=>r[1]==k).map(r=>`<button data-i="${r.i}" aria-label="${e(r[0])}" title="${e(r[0])}" aria-pressed="${r.i==pk}"><i style="background:${C[k]};border-radius:50%"></i></button>`).join("")}</div></div>`).join("")}</div>
- <div><div id="pick" aria-live="polite">${r?`<h3>${link(r)}</h3><p class="dim" style="margin:4px 0 8px;font-size:14px">${S[r[1]][0]}</p><p style="margin:0 0 10px">${e(r[3])}</p>${r[5]?`<p style="margin:0 0 10px;font-size:15px"><b>Lead:</b> ${e(r[5])}</p>`:""}${r.t.length>1?`<p class="dim" style="margin:0 0 6px;font-size:14px">Also in</p><div class="chips">${r.t.filter(t=>t!=foc).map(t=>`<button class="chip" data-k="${t}">${T[t]}</button>`).join("")}</div>`:""}${r.o.length?`<button class="chip" style="margin-top:10px" data-oc="${r.i}">See ${r.o.length} ${r.o.length>1?"opportunities":"opportunity"}</button>`:""}`:`<h3>Topics that overlap most</h3><p class="dim" style="margin:4px 0 8px;font-size:15px">Centers shared with ${T[foc].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase())}</p><div class="near">${near.map(([k,n])=>`<button data-k="${k}"><span>${T[k]}</span><i style="width:${n/mx*100}%"></i><b>${n}</b></button>`).join("")}</div>`}</div></div>`}
-function map(){$("mt").value=foc;all("#leg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.h==hs));big();focus()}
-$("leg").onclick=v=>{const b=v.target.closest("button");if(b){hs=hs==b.dataset.h?"":b.dataset.h;map()}};
-$("mt").onchange=()=>{foc=$("mt").value;pk=null;map()};
-$("big").onmouseover=v=>lines(v.target.dataset.i!=null?+v.target.dataset.i:pk);$("big").onmouseleave=()=>lines(pk);
-$("big").onclick=v=>{const c=v.target.closest(".c");if(!c)return;foc=c.dataset.k;pk=v.target.dataset.i!=null?+v.target.dataset.i:null;map();const b=$("focus").getBoundingClientRect();if(b.top>innerHeight-160)$("focus").scrollIntoView({behavior:"smooth",block:"center"})};
-$("focus").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;
- if(d.i){pk=pk==+d.i?null:+d.i;map();const n=document.querySelector(`.lane [data-i="${d.i}"]`);n&&n.focus({preventScroll:true});if(innerWidth<800&&pk!=null)$("pick").scrollIntoView({behavior:"smooth",block:"nearest"})}
- else if(d.k){foc=d.k;if(!b.closest(".chips"))pk=null;map()}};
-let lw=0;const ro=new ResizeObserver(()=>{const w=$("big").clientWidth;if(w&&w!=lw){lw=w;big()}});ro.observe($("big"));
+/* ---------- topics ---------- */
+let foc="",hs="";
+const inT=k=>D.filter(r=>r.t.includes(k)),low=k=>T[k].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase());
+function topics(){const el=$("v-topics");
+ if(!foc){const R=TK.map(k=>[k,inT(k).length]).sort((a,b)=>b[1]-a[1]);
+  el.innerHTML=`<h2>Browse by topic</h2><p class="dim" style="margin:8px 0 0">Pick a topic to see every center that works on it. The number is how many there are.</p><div id="tps" class="bars">${R.map(([k,n])=>`<button data-k="${k}"><span>${T[k]}</span><i style="width:${n/R[0][1]*100}%"></i><b>${n}</b></button>`).join("")}</div>`;return}
+ const a=inT(foc),G=SK.map(k=>[k,a.filter(r=>r[1]==k)]).filter(g=>g[1].length),near=TK.filter(k=>k!=foc).map(k=>[k,a.filter(r=>r.t.includes(k)).length]).filter(x=>x[1]).sort((p,q)=>q[1]-p[1]).slice(0,5);
+ if(!G.some(g=>g[0]==hs))hs="";
+ el.innerHTML=`<button class="txt" data-back>&larr; All topics</button><h2 tabindex="-1" style="margin-top:6px;outline:0">${T[foc]}</h2><p class="dim" style="margin:8px 0 0">${a.length} centers work on this. Tap a name to read what it does.</p>
+ <div id="tpl" class="chips" role="group" aria-label="Show one school"><button class="chip" data-h="" aria-pressed="${!hs}">All<b>${a.length}</b></button>${G.map(([k,g])=>`<button class="chip" data-h="${k}" aria-pressed="${hs==k}">${S[k][0]}<b>${g.length}</b></button>`).join("")}</div>
+ ${G.filter(g=>!hs||g[0]==hs).map(([k,g])=>`<div class="tg2"><h3>${S[k][0]} <span>${g.length}</span></h3>${g.map(r=>`<details><summary>${e(r[0])}</summary><div class="in"><p>${e(r[3])}</p>${r[5]?`<p><b>Lead:</b> ${e(r[5])}</p>`:""}${/[or]/.test(r[8])?note(r[8].replace(/[kl]/g,"")):""}<a href="${e(r[2])}" target="_blank" rel="noopener">Visit website</a>${oppBtn(r)}</div></details>`).join("")}</div>`).join("")}
+ <div id="rel"><h3>Related topics</h3><p class="dim">Many of these centers also work on:</p><div class="chips">${near.map(([k,n])=>`<button class="chip" data-k="${k}">${T[k]}</button>`).join("")}</div></div>`}
+$("v-topics").onclick=v=>{const b=v.target.closest("button");if(!b||b.dataset.oc)return;const d=b.dataset;
+ if("h" in d){const x=$("tpl").scrollLeft;hs=d.h;topics();$("tpl").scrollLeft=x;$("tpl").querySelector(`[data-h="${hs}"]`).focus({preventScroll:true});return}
+ foc=d.k||"";hs="";topics();$("v-topics").scrollIntoView();const f=$("v-topics").querySelector("h2[tabindex]");f&&f.focus({preventScroll:true})};
 
 $("tot").textContent=D.length;
 all(".upd").forEach(x=>{const[y,m,d]=CHECKED.split("-").map(Number);x.textContent=new Date(y,m-1,d).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})});
@@ -762,12 +738,12 @@ $("q").oninput=$("top").onchange=$("opp").onchange=draw;
 $("clr").onclick=()=>{sch=$("q").value=$("top").value="";$("opp").checked=false;draw()};
 
 /* ---------- views ---------- */
-const V=["match","map","opportunities","centers"];
-function show(jump){const h=location.hash.slice(1),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="map")map();if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
+const V=["match","topics","opportunities","centers"];
+function show(jump){const h=location.hash.slice(1).replace("map","topics"),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="topics")topics();if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
 addEventListener("hashchange",()=>show(1));
 const hot=window.claude&&window.claude.hot;
-if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,pk,hs,s:sch,q:$("q").value,t:$("top").value,o:$("opp").checked,oq:$("oq").value}));
-const start=d=>{d=d||{};if(d.M)M=d.M;if(d.F)F=d.F;if(T[d.foc])foc=d.foc;if(D[d.pk])pk=d.pk;hs=d.hs||"";sch=S[d.s]?d.s:"";$("q").value=d.q||"";$("top").value=d.t||"";$("opp").checked=!!d.o;$("oq").value=d.oq||"";match();opps();draw();show()};
+if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,hs,s:sch,q:$("q").value,t:$("top").value,o:$("opp").checked,oq:$("oq").value}));
+const start=d=>{d=d||{};if(d.M)M=d.M;if(d.F)F=d.F;if(T[d.foc])foc=d.foc;hs=d.hs||"";sch=S[d.s]?d.s:"";$("q").value=d.q||"";$("top").value=d.t||"";$("opp").checked=!!d.o;$("oq").value=d.oq||"";match();opps();draw();show()};
 start();if(hot&&hot.ready)hot.ready(start);
 }
 </script></body></html>
