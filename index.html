@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Harvard Centers Directory</title>
-<meta name="description" content="An unofficial, searchable guide to 312 centers across Harvard, plus grants, fellowships and internships for students, postdocs and faculty.">
-<meta property="og:title" content="Harvard Centers Directory"><meta property="og:description" content="An unofficial, searchable guide to 312 centers across Harvard, plus grants, fellowships and internships for students, postdocs and faculty."><meta property="og:type" content="website"><meta property="og:url" content="https://alirahmatullah90.github.io/centers-directory/"><meta property="og:image" content="https://alirahmatullah90.github.io/centers-directory/icon-512.png">
+<meta name="description" content="An unofficial, searchable guide to 312 centers and institutes across Harvard, plus grants, fellowships and internships for students, postdocs and faculty.">
+<meta property="og:title" content="Harvard Centers Directory"><meta property="og:description" content="An unofficial, searchable guide to 312 centers and institutes across Harvard, plus grants, fellowships and internships for students, postdocs and faculty."><meta property="og:type" content="website"><meta property="og:url" content="https://alirahmatullah90.github.io/centers-directory/"><meta property="og:image" content="https://alirahmatullah90.github.io/centers-directory/icon-512.png">
 <meta name="theme-color" content="#7d2718"><link rel="canonical" href="https://alirahmatullah90.github.io/centers-directory/">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Centers">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -28,9 +28,16 @@ header .dis{font-size:12px;line-height:1.4}header small{max-width:96ch}
 nav{display:flex;gap:4px;margin-inline:-6px}nav a{flex:0 1 auto;color:#fff;text-decoration:none;padding:12px 10px;min-height:46px;border-radius:8px 8px 0 0;font-size:15px;white-space:nowrap}nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:600}
 @media(min-width:700px){nav a{padding-inline:18px;font-size:16px}}
 @media(max-width:400px){nav{margin-inline:-10px;gap:0}nav a{padding-inline:8px;font-size:14px}}
+header .w{position:relative}
+#def{position:relative;display:inline;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:4px}
+#def i{display:inline-block;width:17px;height:17px;margin-left:6px;border:1.5px solid;border-radius:50%;font:700 11.5px/14px "Public Sans",sans-serif;text-align:center;vertical-align:2px;text-decoration:none}
+#def{-webkit-tap-highlight-color:transparent}#def:after{content:"";position:absolute;inset:-9px -6px}
+#defbox{position:absolute;z-index:20;left:16px;right:16px;max-width:440px;margin-top:8px;padding:14px 16px;border-radius:8px;background:var(--bg);color:var(--ink);box-shadow:0 6px 28px #0007;font-size:15px;line-height:1.45}
+#defbox p{margin:0 0 8px;font-size:inherit}#defbox p:last-child{margin:0;color:var(--dim);font-size:13.5px}
 </style>
 <header><div class="w"><h1>Harvard Centers Directory</h1>
-<p><span><b id="tot" style="font-weight:inherit">312</b> Harvard centers, together in one place.</span><span>Find your fit and see what's open to you.</span></p>
+<p><span><b id="tot" style="font-weight:inherit">312</b> Harvard <button id="def" aria-expanded="false" aria-controls="defbox" aria-label="centers and institutes: what counts as one">centers and institutes<i aria-hidden="true">?</i></button>, together in one place.</span><span>Plus grants, fellowships and internships for students and faculty.</span></p>
+<div id="defbox" role="note" hidden><p><b>What counts here.</b> A named Harvard group that brings several faculty together around a subject, or that serves the public. Some are called a lab, program, project or initiative, and they count too.</p><p><b>What doesn't.</b> One professor's own research group, centers inside the affiliated hospitals, and offices that only give out funding.</p><p>This is the directory's own rule, not an official Harvard definition.</p></div>
 <small>Built by Ali Rahmatullah, MPH Candidate ’28, Harvard T.H. Chan School of Public Health<br>Unofficial. Compiled from Harvard's web pages. Last updated <span class="upd">December 23, 2026</span>. <span class="dis">Disclaimer: This is an independent student project, made for the benefit of the Harvard community. It is not affiliated with or endorsed by Harvard University. No copyright infringement is intended. Names, trademarks and linked content belong to their owners.</span></small>
 <nav aria-label="Views"><a href="#centers">All centers</a><a href="#match">Match me</a><a href="#topics">Topics</a><a href="#opportunities">Opportunities</a></nav></div></header>
 
@@ -110,7 +117,7 @@ footer{background:var(--slate);padding-block:28px}footer h2{font-size:24px}foote
 <script>
 {
 // Date of the last check of Harvard's pages. The daily update changes this line after a successful run.
-const CHECKED="2026-12-23";
+const CHECKED="2026-12-24";
 const D=[
 ["Harvard Global Health Institute", "UNI", "https://globalhealth.harvard.edu/", "Connects faculty and students across the schools on global health research, education, policy and partnerships.", "GH PH", "Louise C. Ivers, faculty director", "Internships, fellowships, a student research showcase and a biweekly student bulletin for undergraduates and graduate students", "", ""],
 ["Global Health Education and Learning Incubator", "UNI", "https://gheli.harvard.edu/", "Develops teaching materials and learning experiences on global health for use across the university.", "GH ED", "Sue J. Goldie, faculty director", "", "", "k"],
@@ -474,7 +481,7 @@ const O=[
 ["Harvard University", "Kennedy, Knox and Sheldon Traveling Fellowships", "F", "GP", "2027-01-25", "", "A full academic year of research or study, mostly abroad. For students graduating by May 2027. PhD students have earlier department deadlines.", "https://scholarships.harvard.edu/traveling-fellowships/kennedy-knox-and-sheldon-traveling-fellowships-for-dissertation-or-post-graduate-research/"],
 ["Harvard University", "Lemann and Coatsworth Traveling Fellowships", "F", "GP", "2027-03-01", "", "A year of research in Brazil (Lemann) or on Latin American history (Coatsworth).", "https://scholarships.harvard.edu/traveling-fellowships/"],
 ["Harvard University", "Study and research awards in France and Germany", "F", "UGP", "", "No deadline listed", "For graduating seniors and graduate students. Includes Sciences Po and DAAD awards.", "https://scholarships.harvard.edu/traveling-fellowships/"],
-["Harvard University", "Culture Lab Innovation Fund", "G", "UGPDF", "~", "Last round closed Mar 27, 2026", "$5,000 to $15,000 for team projects that build community across Harvard.", "https://ccl.harvard.edu/initiatives/funding-opportunities/harvard-culture-lab-innovation-fund"],
+["Harvard University", "Culture Lab Innovation Fund", "G", "UGPDF", "~", "Last round closed Mar 31, 2026", "$5,000 to $15,000 for team projects that build community across Harvard.", "https://ccl.harvard.edu/initiatives/funding-opportunities/harvard-culture-lab-innovation-fund"],
 ["Harvard T.H. Chan School of Public Health", "Rose Traveling Fellowship", "F", "GPD", "~", "No current round found; the last was spring 2024", "Travel abroad for research or internships. For the Epidemiology and Biostatistics departments. Ask whether it is still running.", "https://www.hsph.harvard.edu/epidemiology/?p=2805"],
 ["Harvard T.H. Chan School of Public Health", "Uwe Brinkmann Memorial Travel Fellowship", "F", "P", "", "No deadline listed", "For doctoral students doing field research in international health epidemiology. Awarded in 2026.", "https://hsph.harvard.edu/graduation/convocation-commencement/awards/"],
 ["Harvard T.H. Chan School of Public Health", "Aaka Pande Memorial Awards", "G", "G", "", "No deadline listed", "Supports summer research internships for two-year master of science students in Global Health and Population.", "https://hsph.harvard.edu/department/global-health-population/donate/"],
@@ -662,7 +669,16 @@ const O=[
 ["Harvard University Center for the Environment", "Faculty Grants for Exploratory Research", "G", "F", "", "Rolling", "Early-stage environmental research.", "https://www.environment.harvard.edu/faculty-grants-exploratory-research"],
 ["Harvard's Solar Geoengineering Research Program", "Faculty research funding", "G", "F", "", "Rolling", "Research on solar geoengineering by Harvard faculty.", "https://salatainstitute.harvard.edu/sgrp/"],
 ["Salata Institute for Climate and Sustainability", "Seed Grant Program in Climate and Sustainability", "G", "F", "", "See the call for dates", "New climate research and workshops, including by faculty from other fields.", "https://salatainstitute.harvard.edu/updated-call-for-proposals-salata-institute-seed-grant-program-in-climate-and-sustainability/"],
-["Salata Institute for Climate and Sustainability", "Energy and Climate Research Clusters", "G", "F", "~", "First round has closed; invited proposals due Jan 8, 2027", "Larger, multi-year grants for teams from several Harvard schools.", "https://salatainstitute.harvard.edu/?p=23664"]
+["Salata Institute for Climate and Sustainability", "Energy and Climate Research Clusters", "G", "F", "~", "First round has closed; invited proposals due Jan 8, 2027", "Larger, multi-year grants for teams from several Harvard schools.", "https://salatainstitute.harvard.edu/?p=23664"],
+["Salata Institute for Climate and Sustainability", "Sea Level Investigation and Management grants", "G", "GPDF", "2027-01-11", "", "Research on storing water on land to slow sea level rise. Up to $50,000 for exploratory grants, more for larger projects. Students and postdocs need a faculty advisor to co-sign and can seek exploratory grants only.", "https://salatainstitute.harvard.edu/sea-level-investigation-and-management-program-call-for-proposals/"],
+["Office of the Vice Provost for Research", "Strategic Research Funding in Inflammation, Infection, and Immunology", "G", "F", "2027-02-01", "", "A university-wide call for research across the schools. The link goes to a Harvard list of open grants.", "https://research.fas.harvard.edu/current-opportunities"],
+["Film Study Center", "FSC-Harvard Fellowships", "F", "GPDF", "2027-02-12", "", "Equipment, technical help and a filmmaking community for a year of nonfiction film or media work. Some fellows also get $1,000 to $5,000.", "https://filmstudycenter.fas.harvard.edu/fellowships/fsc-harvard-fellowship/"],
+["Mind Brain Behavior Interfaculty Initiative", "Postdoctoral Fellowships", "F", "D", "2027-02-15", "", "Two years of research that joins at least two fields, starting July 2027. You need two Harvard faculty sponsors from different departments or schools.", "https://mbb.harvard.edu/postdoctoral-fellowship"],
+["Mind Brain Behavior Interfaculty Initiative", "Interdisciplinary Mind Grants", "G", "GPD", "~", "Fall round closed Nov 8, 2026; spring date not posted", "About $2,500 to $10,000 for research, conference travel or lab exchanges that cross fields. For graduate students and postdocs.", "https://mbb.harvard.edu/interdisciplinary-mind-grants"],
+["Harvard Brain Science Initiative", "Postdoc Pioneers Grants", "G", "D", "~", "Last round closed Nov 9, 2026", "$50,000 for one year of basic neuroscience outside the lab's usual focus. For postdocs with at least two years in an eligible Harvard lab.", "https://brain.harvard.edu/wp-content/uploads/HBI-Postdoc-Pioneers-RFA-2027.pdf"],
+["Business History Initiative", "Chandler Travel Fellowships", "F", "UGP", "~", "Last round closed Dec 1, 2026", "$1,000 to $5,000 to visit archives. For Harvard graduate students in history, economics or business, and College seniors writing theses in those fields.", "https://www.hbs.edu/businesshistory/fellowships"],
+["Business History Initiative", "History at HBS Postdoctoral Fellowship", "F", "D", "~", "Last round closed Dec 1, 2026", "A one-year paid post in business and economic history. For people who finished a doctorate in the past five years.", "https://www.hbs.edu/businesshistory/fellowships"],
+["Business History Initiative", "McCraw and Chandler visiting fellowships", "F", "D", "~", "Last round closed Dec 15, 2026", "$7,000 toward a research stay at the Business School. For established historians of business, from the US or abroad.", "https://www.hbs.edu/businesshistory/fellowships"]
 ];
 const S={UNI:["University-wide","Shared across schools, or run jointly with other institutions."],PH:["Public Health","Harvard T.H. Chan School of Public Health"],HMS:["Medicine","Harvard Medical School"],DEN:["Dental Medicine","Harvard School of Dental Medicine"],HBS:["Business","Harvard Business School"],HKS:["Government","Harvard Kennedy School"],HLS:["Law","Harvard Law School"],GSE:["Education","Harvard Graduate School of Education"],GSD:["Design","Harvard Graduate School of Design"],HDS:["Divinity","Harvard Divinity School"],FAS:["Arts and Sciences","Faculty of Arts and Sciences, home of Harvard College and the Griffin Graduate School"],SEAS:["Engineering","Harvard John A. Paulson School of Engineering and Applied Sciences"],RAD:["Radcliffe","Harvard Radcliffe Institute"]};
 const T={GH:"Global health",HC:"Health care and policy",PH:"Public health",BM:"Biomedical science",AI:"AI and data",CL:"Climate and environment",BZ:"Business and innovation",LW:"Law and justice",GV:"Government",SE:"Security and conflict",HR:"Human rights",ED:"Education",AR:"Arts and humanities",RE:"Religion",RG:"Regional studies",CI:"Cities and design",SC:"Science and engineering",EC:"Economy and inequality",CH:"Children and families",RC:"Race, gender and equity",MT:"Media and technology",ET:"Ethics"};
@@ -797,6 +813,14 @@ $("bars").onclick=v=>{const b=v.target.closest("button");if(b){sch=sch==b.datase
 $("list").onclick=v=>{const c=v.target.dataset.t;if(c){$("top").value=c;draw();go()}};
 $("q").oninput=$("top").onchange=$("opp").onchange=draw;
 $("clr").onclick=()=>{sch=$("q").value=$("top").value="";$("opp").checked=false;draw()};
+
+/* ---------- definition: hover with a mouse, tap or press Enter otherwise ---------- */
+{const b=$("def"),x=$("defbox");let pin=false,t;
+ const set=v=>{clearTimeout(t);if(v){x.hidden=false;x.style.top=b.offsetTop+b.offsetHeight+"px";x.style.left=document.querySelector("h1").offsetLeft+"px"}else{x.hidden=true;pin=false}b.setAttribute("aria-expanded",v)};
+ b.onclick=()=>{if(pin)set(false);else{set(true);pin=true}};
+ [b,x].forEach(n=>{n.onpointerenter=v=>{if(v.pointerType=="mouse")set(true)};n.onpointerleave=v=>{if(v.pointerType=="mouse"&&!pin)t=setTimeout(()=>set(false),180)}});
+ document.addEventListener("click",v=>{if(!v.target.closest("#def,#defbox"))set(false)});
+ document.addEventListener("keydown",v=>{if(v.key=="Escape")set(false)})}
 
 /* ---------- views ---------- */
 const V=["match","topics","opportunities","centers"];
