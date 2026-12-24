@@ -850,12 +850,14 @@ $("clr").onclick=()=>{sch=$("q").value=$("top").value="";draw()};
  document.addEventListener("click",v=>{if(!v.target.closest("#def,#defbox"))set(false)});
  document.addEventListener("keydown",v=>{if(v.key=="Escape")set(false)})}
 
-/* ---------- rating: shown once, after matches have been on screen for 20 seconds or three listings opened ---------- */
+/* ---------- rating: shown once, after 45 seconds of use on any tab, 20 seconds of matches, or three listings opened ---------- */
 let fbSeen=0,fbN=0,fbT=0;try{fbSeen=localStorage.getItem("hcd-rated")}catch(x){}
 const fbShow=()=>{if(!fbSeen)$("fb").hidden=false},fbDone=()=>{fbSeen=1;$("fb").hidden=true;try{localStorage.setItem("hcd-rated","1")}catch(x){}};
 $("fbx").onclick=fbDone;$("fb").querySelector(".st").onclick=v=>{if(v.target.closest("a"))setTimeout(fbDone,0)};
 document.querySelector("main").addEventListener("click",v=>{if(v.target.closest('a[target="_blank"]')&&++fbN==3)fbShow()});
-const fbWait=()=>{if(!fbT&&!fbSeen)fbT=setTimeout(()=>{fbT=0;if(M.s==4&&!$("v-match").hidden)fbShow()},20000)};
+// fbT counts seconds in view after the first click or search. It pauses during the Match me questions; new matches always get 20 seconds.
+let fbOn=0;["click","input"].forEach(k=>addEventListener(k,()=>fbOn=1));const fbWait=()=>{fbT=25;fbOn=1};
+const fbI=setInterval(()=>{if(fbSeen)return clearInterval(fbI);if(fbOn&&!document.hidden&&(M.s==4||$("v-match").hidden)&&++fbT>=45)fbShow()},1000);
 /* ---------- views ---------- */
 const V=["match","topics","opportunities","centers"];
 function show(jump){const [h,sub]=location.hash.slice(1).replace(/^map/,"topics").split("/"),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="topics"){const k=TK.find(k=>slug(k)==sub)||"",nw=k!=foc;if(nw){foc=k;hs=""}topics();if(jump&&nw){$("v-topics").scrollIntoView();const f=$("v-topics").querySelector("h2[tabindex]");f&&f.focus({preventScroll:true});return}}if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
