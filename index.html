@@ -23,7 +23,7 @@ a{color:var(--link)}button{font:inherit;color:inherit;cursor:pointer}:focus-visi
 </style></head><body>
 <style>
 header{background:var(--brick);color:#fff;padding-top:28px}
-h1{font-size:clamp(32px,6.4vw,54px)}header p{margin:10px 0 0;font-size:clamp(15.5px,2.4vw,20px)}header p span{display:block}
+h1{font-size:clamp(32px,6.4vw,54px)}h1 a{color:inherit;text-decoration:none}h1 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}header p{margin:10px 0 0;font-size:clamp(15.5px,2.4vw,20px)}header p span{display:block}
 #by{margin:20px 0 22px;color:#efd3c9;line-height:1.5}#by p{margin:0;font-size:13.5px}#by p span{display:inline-block}#by p.who{font-size:15px;color:#fff;margin-bottom:4px}#by p.dis{font-size:12.5px;line-height:1.55;margin-top:12px;padding-top:12px;border-top:1px solid #ffffff38;text-wrap:pretty}
 @media(min-width:900px){#by{display:grid;grid-template-columns:350px minmax(0,1fr);gap:0 28px;align-items:center}#by p.dis{margin:0;padding:2px 0 2px 28px;border:0;border-left:1px solid #ffffff38;max-width:76ch}}
 nav{display:flex;gap:4px;margin-inline:-6px}nav a{flex:0 1 auto;color:#fff;text-decoration:none;padding:12px 10px;min-height:46px;border-radius:8px 8px 0 0;font-size:15px;white-space:nowrap}nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:600}
@@ -36,7 +36,7 @@ header .w{position:relative}
 #defbox{position:absolute;z-index:20;left:16px;right:16px;max-width:440px;margin-top:8px;padding:14px 16px;border-radius:8px;background:var(--bg);color:var(--ink);box-shadow:0 6px 28px #0007;font-size:15px;line-height:1.45}
 #defbox p{margin:0 0 8px;font-size:inherit}#defbox p:last-child{margin:0;color:var(--dim);font-size:13.5px}
 </style>
-<header><div class="w"><h1>Harvard Centers Directory</h1>
+<header><div class="w"><h1><a href="#centers" id="home">Harvard Centers Directory</a></h1>
 <p><span><b id="tot" style="font-weight:inherit">312</b> Harvard <button id="def" aria-expanded="false" aria-controls="defbox" aria-label="centers and institutes: what counts as one">centers and institutes<i aria-hidden="true">?</i></button>, together in one place.</span><span>Plus grants, fellowships and internships for students and faculty.</span></p>
 <div id="defbox" role="note" hidden><p><b>What counts here.</b> A named Harvard group that brings several faculty together around a subject, or that serves the public. Some are called a lab, program, project or initiative, and they count too.</p><p><b>What doesn't.</b> One professor's own research group, centers inside the affiliated hospitals, and offices that only give out funding.</p><p>This is the directory's own rule, not an official Harvard definition.</p></div>
 <div id="by"><div><p class="who"><span>Built by <b>Ali Rahmatullah</b>, MPH Candidate ’28,</span> <span>Harvard T.H. Chan School of Public Health</span></p><p><span>Unofficial. Compiled from Harvard's web pages.</span> <span>Last updated <span class="upd" style="display:inline">December 23, 2026</span>.</span></p></div><p class="dis">Disclaimer: This is an independent student project, made for the benefit of the Harvard community. It is not affiliated with or endorsed by Harvard University. No copyright infringement is intended. Names, trademarks and linked content belong to their owners.</p></div>
@@ -840,7 +840,7 @@ const go=()=>$("ctl").scrollIntoView();
 $("bars").onclick=v=>{const b=v.target.closest("button");if(b){sch=sch==b.dataset.s?"":b.dataset.s;draw();go()}};
 $("list").onclick=v=>{const c=v.target.dataset.t;if(c){$("top").value=c;draw();go()}};
 $("q").oninput=$("top").onchange=draw;
-$("clr").onclick=()=>{sch=$("q").value=$("top").value="";draw()};
+$("clr").onclick=()=>{sch=$("q").value=$("top").value="";draw()};$("home").onclick=()=>{$("clr").onclick();scrollTo(0,0)};
 
 /* ---------- definition: hover with a mouse, tap or press Enter otherwise ---------- */
 {const b=$("def"),x=$("defbox");let pin=false,t;
