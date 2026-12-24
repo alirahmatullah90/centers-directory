@@ -91,18 +91,17 @@ article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size
 .bars i{display:block;height:13px;background:var(--on);border-radius:0 3px 3px 0}.bars b{text-align:right;font-weight:600}
 .bars button[aria-pressed=true]{background:var(--on);color:var(--onink)}.bars button[aria-pressed=true] i{background:var(--onink)}
 #ctl{position:sticky;top:0;z-index:2;background:var(--slate);padding-block:12px;margin-top:18px}
-#ctl .w{display:grid;grid-template-columns:2fr 1.2fr auto auto;gap:10px;align-items:center}
+#ctl .w{display:grid;grid-template-columns:2fr 1.2fr auto;gap:10px;align-items:center}
 input[type=search],#top{width:100%;height:44px;font:inherit;padding:0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink)}
-#ctl label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}#opp{width:20px;height:20px;accent-color:#7d2718}
 #clr{height:44px;padding:0 14px;border:1px solid var(--dim);border-radius:6px;background:none}
-@media(max-width:760px){#ctl .w{grid-template-columns:1fr 1fr}#ctl .q{grid-column:1/-1}}@media(max-height:520px){#ctl{position:static}}
+@media(max-width:760px){#ctl .w{grid-template-columns:1fr auto}#ctl #q{grid-column:1/-1}}@media(max-height:520px){#ctl{position:static}}
 #list section h2{font-size:28px;margin:34px 0 4px}#list section>p{margin:0 0 6px;color:var(--dim)}
 footer{background:var(--slate);padding-block:28px}footer h2{font-size:24px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:72ch}
 </style>
 <section id="v-centers" style="padding-top:26px"><div class="w"><h2>Browse by school</h2><p class="nt" style="margin:6px 0 10px">Harvard College and the Griffin Graduate School are under Arts and Sciences.</p><div id="bars" class="bars"></div></div>
 <div id="ctl"><div class="w"><input class="q" type="search" id="q" placeholder="Search names, topics, people" aria-label="Search the directory">
 <select class="q" id="top" aria-label="Topic"></select>
-<label for="opp"><input type="checkbox" id="opp">For students</label><button id="clr">Clear</button></div></div>
+<button id="clr">Clear</button></div></div>
 <div class="w" style="padding-block:18px 40px"><p id="n" class="dim" role="status" style="margin:0"></p><div id="list"></div></div></section>
 </main>
 <footer><div class="w"><h2>What this covers, and what it doesn't</h2><ul>
@@ -803,16 +802,16 @@ let sch="";
 $("top").innerHTML='<option value="">All topics</option>'+TK.map(k=>`<option value="${k}">${T[k]}</option>`).join("");
 const cnt=k=>D.filter(r=>r[1]==k).length,mx=Math.max(...SK.map(cnt));
 $("bars").innerHTML=SK.map(k=>`<button data-s="${k}" aria-pressed="false"><span>${S[k][0]}</span><i style="width:${cnt(k)/mx*100}%"></i><b>${cnt(k)}</b></button>`).join("");
-function draw(){const w=norm($("q").value).split(/\s+/).filter(Boolean),t=$("top").value,o=$("opp").checked;
- const R=D.filter(r=>(!sch||r[1]==sch)&&(!t||r.t.includes(t))&&(!o||r[6]||r.o.some(x=>/[UGPOA]/.test(x[3])))&&w.every(x=>r.x.includes(x)));
+function draw(){const w=norm($("q").value).split(/\s+/).filter(Boolean),t=$("top").value;
+ const R=D.filter(r=>(!sch||r[1]==sch)&&(!t||r.t.includes(t))&&w.every(x=>r.x.includes(x)));
  all("#bars button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==sch));
  $("n").textContent=R.length?`Showing ${R.length} of ${D.length}`:"Nothing matches. Try fewer words or press Clear.";
  $("list").innerHTML=SK.map(k=>{const g=R.filter(r=>r[1]==k);return g.length?`<section><h2>${S[k][0]}</h2><p>${S[k][1]}</p>`+g.map(r=>`<article><div><h3>${link(r)}</h3>${r[7]?`<p class="nt">Part of: ${e(r[7])}</p>`:""}<p>${e(r[3])}</p></div><div class="m">${r[5]?`<p><b>Lead:</b> ${e(r[5])}</p>`:""}${r[6]?`<p><b>For students:</b> ${e(r[6])}</p>`:""}${oppBtn(r)}<div class="tg">${r.t.map(c=>`<button data-t="${c}">${T[c]}</button>`).join("")}</div>${note(r[8])}</div></article>`).join("")+"</section>":""}).join("")}
 const go=()=>$("ctl").scrollIntoView();
 $("bars").onclick=v=>{const b=v.target.closest("button");if(b){sch=sch==b.dataset.s?"":b.dataset.s;draw();go()}};
 $("list").onclick=v=>{const c=v.target.dataset.t;if(c){$("top").value=c;draw();go()}};
-$("q").oninput=$("top").onchange=$("opp").onchange=draw;
-$("clr").onclick=()=>{sch=$("q").value=$("top").value="";$("opp").checked=false;draw()};
+$("q").oninput=$("top").onchange=draw;
+$("clr").onclick=()=>{sch=$("q").value=$("top").value="";draw()};
 
 /* ---------- definition: hover with a mouse, tap or press Enter otherwise ---------- */
 {const b=$("def"),x=$("defbox");let pin=false,t;
@@ -827,8 +826,8 @@ const V=["match","topics","opportunities","centers"];
 function show(jump){const h=location.hash.slice(1).replace("map","topics"),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="topics")topics();if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
 addEventListener("hashchange",()=>show(1));
 const hot=window.claude&&window.claude.hot;
-if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,hs,s:sch,q:$("q").value,t:$("top").value,o:$("opp").checked,oq:$("oq").value}));
-const start=d=>{d=d||{};if(d.M&&"r" in d.M)M=d.M;if(d.F&&"b" in d.F)F=d.F;if(T[d.foc])foc=d.foc;hs=d.hs||"";sch=S[d.s]?d.s:"";$("q").value=d.q||"";$("top").value=d.t||"";$("opp").checked=!!d.o;$("oq").value=d.oq||"";match();opps();draw();show()};
+if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,hs,s:sch,q:$("q").value,t:$("top").value,oq:$("oq").value}));
+const start=d=>{d=d||{};if(d.M&&"r" in d.M)M=d.M;if(d.F&&"b" in d.F)F=d.F;if(T[d.foc])foc=d.foc;hs=d.hs||"";sch=S[d.s]?d.s:"";$("q").value=d.q||"";$("top").value=d.t||"";$("oq").value=d.oq||"";match();opps();draw();show()};
 start();if(hot&&hot.ready)hot.ready(start);
 }
 </script></body></html>
