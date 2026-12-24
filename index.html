@@ -762,7 +762,7 @@ $("tot").textContent=D.length;
 all(".upd").forEach(x=>{const[y,m,d]=CHECKED.split("-").map(Number);x.textContent=new Date(y,m-1,d).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})});
 
 /* ---------- opportunities ---------- */
-const RB={C:"Centers",S:"Schools and programs",O:"Provost, president and deans"},rb=o=>/Provost|^Office of the President|^Dean's Office/.test(o[0])?"O":D.some(r=>r[0]==o[0])?"C":"S";
+const RB={O:"Provost and deans",C:"Centers",S:"Schools and programs"},rb=o=>/Provost|^Office of the President|^Dean's Office/.test(o[0])?"O":D.some(r=>r[0]==o[0])?"C":"S";
 let F={y:"",a:"",b:"",c:null};const oq=()=>norm($("oq").value).split(/\s+/).filter(Boolean);
 const day=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 function opps(){const W=oq(),t0=new Date();t0.setHours(0,0,0,0);
