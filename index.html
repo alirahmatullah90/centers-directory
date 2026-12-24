@@ -84,7 +84,7 @@ article h3{font-size:19px;line-height:1.25}article p{margin:4px 0 0}.m{font-size
 .op.n .dt{font-size:15px}@media(min-width:701px){.op.n{grid-template-columns:200px minmax(0,1fr) 190px}}
 </style>
 <section class="view w" id="v-opportunities"><h2>What you can apply for</h2>
-<p class="dim" style="max-width:66ch;margin:8px 0 0">Funding for students, postdocs and faculty from centers, schools, and the offices of the president, provost and deans. Dates come from Harvard's own pages. The board was last updated <span class="upd">December 23, 2026</span>. Dates can change, so confirm on the site before you apply. This isn't every opportunity at Harvard.</p>
+<p class="dim" style="max-width:66ch;margin:8px 0 0">Funding for students, postdocs and faculty from centers, schools, and the offices of the president, provost and deans. Dates come from Harvard's own pages. The board was last updated <span class="upd">December 23, 2026</span>. Dates can change, so confirm on the site before you apply. This isn't every opportunity at Harvard. <a href="mailto:syed_rahmatullah@hsph.harvard.edu?subject=Harvard%20Centers%20Directory%3A%20something%20to%20fix">Report a mistake</a></p>
 <input type="search" id="oq" placeholder="Search fellowships, schools, topics" aria-label="Search opportunities" style="max-width:460px;margin-top:16px"><div class="f" id="of"></div><div class="onr"><p id="on" class="dim" role="status"></p><button class="txt cl" id="oclr">Clear all</button></div><div id="ol"></div></section>
 
 <style>
@@ -98,15 +98,15 @@ input[type=search],#top{width:100%;height:44px;font:inherit;padding:0 12px;borde
 #clr{height:44px;padding:0 14px;border:1px solid var(--dim);border-radius:6px;background:none}
 @media(max-width:760px){#ctl .w{grid-template-columns:1fr auto}#ctl #q{grid-column:1/-1}}@media(max-height:520px){#ctl{position:static}}
 #list section h2{font-size:28px;margin:34px 0 4px}#list section>p{margin:0 0 6px;color:var(--dim)}
-footer{background:var(--slate);padding-block:28px}footer h2{font-size:24px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:72ch}
+footer{background:var(--slate);padding-block:28px}#rep{margin:0 0 26px;padding:14px 16px;border-radius:8px;background:var(--bg);max-width:72ch;overflow-wrap:anywhere}footer h2{font-size:24px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:72ch}
 </style>
 <section id="v-centers" style="padding-top:26px"><div class="w"><h2>Browse by school</h2><p class="nt" style="margin:6px 0 10px">Harvard College and the Griffin Graduate School are under Arts and Sciences.</p><div id="bars" class="bars"></div></div>
 <div id="ctl"><div class="w"><input class="q" type="search" id="q" placeholder="Search names, topics, people" aria-label="Search the directory">
 <select class="q" id="top" aria-label="Topic"></select>
 <button id="clr">Clear all</button></div></div>
-<div class="w" style="padding-block:18px 40px"><p id="n" class="dim" role="status" style="margin:0"></p><div id="list"></div></div></section>
+<div class="w" style="padding-block:18px 40px"><div class="onr" style="margin:0"><p id="n" class="dim" role="status"></p><a href="mailto:syed_rahmatullah@hsph.harvard.edu?subject=Harvard%20Centers%20Directory%3A%20something%20to%20fix">Report a mistake</a></div><div id="list"></div></div></section>
 </main>
-<footer><div class="w"><h2>What this covers, and what it doesn't</h2><ul>
+<footer><div class="w"><p id="rep"><b>Found a mistake, a broken link or something missing?</b> Email <a href="mailto:syed_rahmatullah@hsph.harvard.edu?subject=Harvard%20Centers%20Directory%3A%20something%20to%20fix">syed_rahmatullah@hsph.harvard.edu</a> with the name of the listing.</p><h2>What this covers, and what it doesn't</h2><ul>
 <li>Included: centers, institutes, and labs or programs that involve several faculty or serve the public. One professor's research group is left out, as are centers inside the affiliated hospitals.</li>
 <li>Centers that Harvard classes as cross-school are under University-wide, even when one school hosts them. The Berkman Klein Center is an example.</li>
 <li>Harvard College and the Griffin Graduate School of Arts and Sciences share the centers of the Faculty of Arts and Sciences, so they have no list of their own.</li>
@@ -558,7 +558,7 @@ const O=[
 ["Korea Institute", "Undergraduate summer research and language grants", "G", "U", "2027-02-08", "", "Research travel, or tuition waivers at Seoul National and Ewha universities.", "https://korea.fas.harvard.edu/korea-institute-summer-research-travel-grants"],
 ["Korea Institute", "Harvard Summer School in Korea scholarships", "G", "U", "2027-01-28", "", "For students in the summer school program in Korea.", "https://korea.fas.harvard.edu/korea-institute-scholarships-harvard-summer-school-korea-program"],
 ["Edwin O. Reischauer Institute of Japanese Studies", "Graduate summer and dissertation grants", "G", "GP", "2027-02-12", "", "Separate grants for summer language study, summer research and dissertation research on Japan.", "https://rijs.fas.harvard.edu/graduate"],
-["Edwin O. Reischauer Institute of Japanese Studies", "Japan summer internships and science research", "I", "U", "2027-01-09", "", "Two programs: internships in Japan, and lab research in Japan.", "https://rijs.fas.harvard.edu/undergraduate/internship"],
+["Edwin O. Reischauer Institute of Japanese Studies", "Japan summer internships and science research", "I", "U", "2027-01-09", "", "Two programs. January 9 is the internship deadline. The lab research program sets its own, so check its page.", "https://rijs.fas.harvard.edu/undergraduate/internship"],
 ["Edwin O. Reischauer Institute of Japanese Studies", "Undergraduate research and language grants", "G", "U", "2027-02-08", "", "Summer research on Japan, or Japanese language study.", "https://rijs.fas.harvard.edu/undergraduate/research"],
 ["Minda de Gunzburg Center for European Studies", "Dissertation research and completion fellowships", "F", "P", "2027-02-12", "", "For dissertations on Europe since 1750.", "https://ces.fas.harvard.edu/opportunities/graduate-students/fellowships/graduate-research-fellowships"],
 ["Minda de Gunzburg Center for European Studies", "Konrad Adenauer Fellowship", "F", "UGP", "2027-03-01", "", "Study or research at a German university, for graduating seniors and graduate students.", "https://ces.fas.harvard.edu/opportunities/graduate-students/fellowships/konrad-adenauer-fellowships"],
@@ -601,7 +601,7 @@ const O=[
 ["Harvard College", "Priscilla Chan Summer Service Stipend", "G", "U", "2027-03-12", "", "Support for summer public service.", "https://publicservice.fas.harvard.edu/priscilla-chan-summer-service-stipend"],
 ["Harvard College", "Harvard Clubs Summer Community Service Fellowship", "F", "U", "2027-03-12", "", "Summer community service supported by Harvard clubs.", "https://publicservice.fas.harvard.edu/harvard-clubs-scsf"],
 ["Harvard College", "Liman Public Interest Law Fellowship", "F", "U", "2027-01-28", "", "Summer work in public interest law.", "https://publicservice.fas.harvard.edu/liman-public-interest-law-fellowship"],
-["Harvard College", "Harvard College Research Program, spring", "G", "U", "2027-01-12", "", "Term-time research with Harvard faculty. The summer round closes March 12.", "https://uraf.harvard.edu/hcrp"],
+["Harvard College", "Harvard College Research Program, spring", "G", "U", "2027-01-12", "", "Closes at noon ET. Term-time research with Harvard faculty. The summer round closes March 12.", "https://uraf.harvard.edu/hcrp"],
 ["Harvard College", "Harvard College Research Program, summer", "G", "U", "2027-03-12", "", "Summer research with Harvard faculty.", "https://uraf.harvard.edu/hcrp"],
 ["Harvard College", "PRISE and SHARP summer research programs", "R", "U", "2027-02-01", "", "Residential summers of research: PRISE for science and engineering, SHARP for humanities and arts.", "https://uraf.harvard.edu/prise"],
 ["Harvard College", "Herchel Smith Undergraduate Science Research Program", "F", "U", "2027-02-01", "", "Summer research in science, math or engineering. Clinical research doesn't qualify.", "https://uraf.harvard.edu/herchel-smith-summer-program"],
@@ -689,8 +689,16 @@ const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>"&#"+
 const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const all=(q,r=document)=>[...r.querySelectorAll(q)];
 const SK=Object.keys(S),TK=Object.keys(T).sort((a,b)=>T[a].localeCompare(T[b]));
+// Search: words match from their start ("econ" finds economics), one and two-letter words match whole, and nicknames are spelled out.
+const wd=s=>" "+norm(String(s)).replace(/[\u2019']/g,"").replace(/[^a-z0-9]+/g," ").trim()+" ",VOC=new Set();
+const NICK={hsph:["chan school"],hks:["kennedy school"],hls:["law school"],hms:["medical school"],hbs:["business school"],gse:["graduate school of education"],hgse:["graduate school of education"],gsd:["graduate school of design"],hds:["divinity school"],hsdm:["school of dental"],seas:["school of engineering"],fas:["arts and sciences"],gsas:["griffin"],ai:["ai ","artificial intelligence"],ml:["machine learning","artificial intelligence"],cs:["computer science","computation","computing"],startup:["startup","entrepreneur","venture"],entrepreneurship:["entrepreneur","startup","venture"],pakistan:["pakistan","south asia"],india:["india ","south asia"],bangladesh:["bangladesh","south asia"],china:["china","chinese"],brazil:["brazil","latin america"],mexico:["mexico","latin america"],immigration:["immigra","migration","refugee"],ngo:["nonprofit","ngo"]};
+const terms=q=>wd(q).trim().split(" ").filter(x=>x&&!/^(a|an|and|at|for|in|of|on|or|the|to)$/.test(x)).map(x=>{const y=x.length>4?x.replace(/s$/,""):x,n=NICK[x]||NICK[y];return n?[" "+x,...n.map(a=>" "+a)]:[x.length<3&&VOC.has(x)?" "+x+" ":" "+y]});
+const hits=(x,W)=>W.every(a=>a.some(p=>x.includes(p)));
 D.forEach((r,i)=>{r.i=i;r.t=r[4].split(" ");r.o=O.filter(o=>o[0]==r[0]);if(r.o.length&&/check the site$/.test(r[6]))r[6]="";
- r.x=norm([r[0],r[3],r[5],r[6],r[7],...S[r[1]],...r.t.map(t=>T[t]),...r.o.map(o=>o[1])].join(" "))});
+ r.x=wd([r[0],r[3],r[5],r[6],r[7],...S[r[1]],...r.t.map(t=>T[t]),...r.o.map(o=>o[1])].join(" "))});
+
+O.forEach(o=>{const c=D.find(r=>r[0]==o[0]);o.x=wd([o[1],o[0],o[6],OT[o[2]],...[...o[3]].map(a=>OA[a]),...(c?[...c.t.map(t=>T[t]),/UNI|FAS/.test(c[1])?"":S[c[1]][1]]:[])].join(" "))});
+[...D,...O].forEach(r=>r.x.trim().split(" ").forEach(x=>VOC.add(x)));
 
 /* ---------- shared pieces ---------- */
 function note(f){const a=[];
@@ -747,14 +755,16 @@ function score(r){let p=0;const y=[],hit=r.t.filter(t=>M.t.includes(t));
  if(r[1]==M.h){p+=2;y.push("Based at your school")}else if(r[1]=="UNI"){p+=1.5;y.push("University-wide, not tied to one school")}
  if(/[or]/.test(r[8]))p-=5;if(r[8].includes("k"))p-=.5;return{r,p,y}}
 function match(){
- const el=$("match"),pr=`<div class="top"><div class="prog" aria-label="Step ${Math.min(M.s+1,4)} of 4">${[0,1,2,3].map(i=>`<i class="${i<=M.s?"d":""}"></i>`).join("")}</div><div>${M.s?`<button class="txt" data-m="back">Back</button>`:""}${M.t.length||M.r||M.w||M.h?`<button class="txt" data-m="restart">Clear all</button>`:""}</div></div>`;
+ const el=$("match"),pr=`<div class="top"><div class="prog" role="img" aria-label="Step ${Math.min(M.s+1,4)} of 4">${[0,1,2,3].map(i=>`<i class="${i<=M.s?"d":""}"></i>`).join("")}</div><div>${M.s?`<button class="txt" data-m="back">Back</button>`:""}${M.t.length||M.r||M.w||M.h?`<button class="txt" data-m="restart">Clear all</button>`:""}</div></div>`;
  if(M.s==0)el.innerHTML=pr+`<div id="ask"><h2>What do you care about?</h2><p class="dim">Pick up to three.</p><div class="chips">${chips(Object.fromEntries(TK.map(k=>[k,T[k]])),k=>M.t.includes(k),"data-mt")}</div><div class="row"><button class="go" data-m="next" ${M.t.length?"":"disabled"}>Next</button><span class="dim">${M.t.length?M.t.length+" picked":""}</span></div></div>`;
  else if(M.s==1)el.innerHTML=pr+`<div id="ask"><h2>Who are you?</h2><p class="dim">So we only show what you can apply for.</p><div class="chips">${chips(RO,k=>M.r==k,"data-mr")}</div></div>`;
  else if(M.s==2)el.innerHTML=pr+`<div id="ask"><h2>What are you looking for?</h2><p class="dim">Pick one.</p><div class="chips">${chips(Object.fromEntries(Object.entries(W).filter(x=>!senior()||!/intern|research/.test(x[0])).map(([k,v])=>[k,v[0]])),k=>M.w==k,"data-mw")}</div></div>`;
  else if(M.s==3)el.innerHTML=pr+`<div id="ask"><h2>Which school are you at?</h2><p class="dim">We'll favor your school and centers open across the university.</p><div class="chips">${chips(HN(),k=>hk()==k,"data-mh")}</div></div>`;
  else{const R=D.map(score).filter(Boolean).sort((a,b)=>b.p-a.p||a.r[0].localeCompare(b.r[0])).slice(0,8),A=O.map(pick).filter(Boolean).sort((a,b)=>b.p-a.p||(a.o[4]||"~").localeCompare(b.o[4]||"~")).slice(0,8);
+  // Nothing on the chosen topic: say so, and offer the same kind of help on other topics.
+  const none=!A.length&&M.w!="look",now=new Date().toLocaleDateString("en-CA"),B=none?O.filter(o=>o[2]==W[M.w][1][0]&&fits(o)&&!(/^2/.test(o[4])&&o[4]<now)).sort((a,b)=>(/^2/.test(b[4])-/^2/.test(a[4]))||((a[4]=="~")-(b[4]=="~"))||a[4].localeCompare(b[4])).slice(0,4).map(o=>({o,y:["Not specific to your topic",/^2/.test(o[4])&&!o[5]?"Due "+day(o[4]).toLocaleDateString("en-US",{month:"long",day:"numeric"}):e(o[5])]})):[];
   el.innerHTML=`<div class="top" style="margin:0"><h2>Your matches</h2><div><button class="txt" data-m="restart">Clear all</button></div></div><div id="ans"><button class="chip" data-m="0">${M.t.map(t=>T[t]).join(", ")}</button><button class="chip" data-m="1">${RO[M.r]}</button><button class="chip" data-m="2">${W[M.w][0]}</button><button class="chip" data-m="3">${HN()[hk()]}</button></div><p class="nt" style="margin:0 0 14px">Tap an answer to change it. Check who can apply on each site.</p>`+
-  (A.length?`<h3 class="mh">What you can apply for</h3>`+A.map(({o,y})=>`<article><div><h3><a href="${e(o[7])}" target="_blank" rel="noopener">${e(o[1])}</a></h3><p class="nt">${e(o[0])}</p><p>${e(o[6])}</p></div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}</div></article>`).join(""):"")+`<h3 class="mh">Centers to know</h3>`+
+  (A.length||B.length||none?`<h3 class="mh">What you can apply for</h3>`:"")+(none?`<p style="max-width:66ch">We found no listing for ${M.t.map(low).join(" or ")} that fits \u201c${W[M.w][0].toLowerCase()}\u201d. ${B.length?"These fit it on other topics:":"The centers below are a good place to ask."}</p>`:"")+([...A,...B].length?[...A,...B].map(({o,y})=>`<article><div><h3><a href="${e(o[7])}" target="_blank" rel="noopener">${e(o[1])}</a></h3><p class="nt">${e(o[0])}</p><p>${e(o[6])}</p></div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}</div></article>`).join(""):"")+`<h3 class="mh">Centers to know</h3>`+
   R.map(({r,y})=>`<article><div><h3>${link(r)}</h3><p class="nt">${S[r[1]][0]}</p><p>${e(r[3])}</p>${oppBtn(r)}</div><div class="why"><b>Why it fits</b><br>${y.join("<br>")}${/[or]/.test(r[8])?note(r[8].replace(/[kl]/g,"")):""}</div></article>`).join("")+
   `<div class="row"><button class="go" data-m="restart">Start over</button><button class="txt" data-m="topic">See every center in ${low(M.t[0])}</button></div>`}}
 $("match").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b.dataset;
@@ -763,12 +773,14 @@ $("match").onclick=v=>{const b=v.target.closest("button");if(!b)return;const d=b
  const nx=()=>M.s=!M.r?1:!M.w?2:!M.h?3:4;
  if(d.mr){if(d.mr=="U")M.h="FAS";else if(M.r=="U")M.h="";M.r=d.mr;if(senior()&&/intern|research/.test(M.w))M.w="";nx()}else if(d.mw){M.w=d.mw;nx()}else if(d.mh){const col=d.mh=="COL";M.h=col?"FAS":d.mh;M.c=col&&senior();if(col&&!senior())M.r="U";else if(!col&&M.r=="U")M.r="";nx()}
  else if(d.m=="next")nx();else if(d.m=="back")M.s--;else if(d.m=="restart")M={s:0,t:[],r:"",w:"",h:""};
- else if(d.m=="topic"){foc=M.t[0];hs="";location.hash="topics";return}
+ else if(d.m=="topic"){location.hash="topics/"+slug(M.t[0]);return}
  else if(d.m)M.s=+d.m;else return;
  match();$("v-match").scrollIntoView({block:"start"})};
 
 /* ---------- topics ---------- */
 let foc="",hs="";
+// Each topic has its own address, such as #topics/global-health, so it can be shared and the Back button works.
+const slug=k=>T[k].toLowerCase().replace(/[^a-z]+/g,"-");
 const inT=k=>D.filter(r=>r.t.includes(k)),low=k=>T[k].replace(/^[A-Z](?=[a-z])/,c=>c.toLowerCase());
 function topics(){const el=$("v-topics");
  if(!foc){const R=TK.map(k=>[k,inT(k).length]).sort((a,b)=>b[1]-a[1]);
@@ -782,19 +794,19 @@ function topics(){const el=$("v-topics");
 $("v-topics").onclick=v=>{const b=v.target.closest("button");if(!b||b.dataset.oc)return;const d=b.dataset;
  if("h" in d){const x=$("tpl").scrollLeft;hs=d.h;topics();$("tpl").scrollLeft=x;$("tpl").querySelector(`[data-h="${hs}"]`).focus({preventScroll:true});return}
  if(d.k&&!lit(b))return;
- foc=d.k||"";hs="";topics();$("v-topics").scrollIntoView();const f=$("v-topics").querySelector("h2[tabindex]");f&&f.focus({preventScroll:true})};
+ location.hash="topics"+(d.k?"/"+slug(d.k):"")};
 
 $("tot").textContent=D.length;
 all(".upd").forEach(x=>{const[y,m,d]=CHECKED.split("-").map(Number);x.textContent=new Date(y,m-1,d).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})});
 
 /* ---------- opportunities ---------- */
 const RB={O:"Provost and deans",C:"Centers",S:"Schools and programs"},rb=o=>/Provost|^Office of the President|^Dean's Office/.test(o[0])?"O":D.some(r=>r[0]==o[0])?"C":"S";
-const F0=()=>({y:[],a:[],b:[],c:null});let F=F0();const oq=()=>norm($("oq").value).split(/\s+/).filter(Boolean);
+const F0=()=>({y:[],a:[],b:[],c:null});let F=F0();const oq=()=>terms($("oq").value);
 const day=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const allChip=k=>`<button class="chip" data-all="${k}" aria-pressed="${!F[k].length}">All</button>`;
 function opps(){const sx=all("#of>div").map(n=>n.scrollLeft),W=oq(),t0=new Date();t0.setHours(0,0,0,0);
  $("of").innerHTML=(F.c!=null?`<div><button class="chip" aria-pressed="true" data-oc0>${e(D[F.c][0])} &times;</button></div>`:"")+`<div><span>Type</span>${allChip("y")+chips(OT,k=>F.y.includes(k),"data-y")}</div><div><span>Open to</span>${allChip("a")+chips(Object.fromEntries(Object.entries(OA).filter(x=>x[0]!="A")),k=>F.a.includes(k),"data-a")}</div><div><span>Run by</span>${allChip("b")+chips(RB,k=>F.b.includes(k),"data-b")}</div>`;all("#of>div").forEach((n,i)=>n.scrollLeft=sx[i]||0);
- const R=O.filter(o=>(!F.y.length||F.y.includes(o[2]))&&(!F.a.length||o[3]=="A"||F.a.some(k=>o[3].includes(k)))&&(!F.b.length||F.b.includes(rb(o)))&&(F.c==null||o[0]==D[F.c][0])&&W.every(x=>norm(o[1]+" "+o[0]+" "+o[6]).includes(x)));
+ const R=O.filter(o=>(!F.y.length||F.y.includes(o[2]))&&(!F.a.length||o[3]=="A"||F.a.some(k=>o[3].includes(k)))&&(!F.b.length||F.b.includes(rb(o)))&&(F.c==null||o[0]==D[F.c][0])&&hits(o.x,W));
  $("on").textContent=R.length?`${R.length} of ${O.length} listings`:"Nothing matches. Try fewer words or press Clear all.";$("oclr").hidden=!(W.length||F.y.length||F.a.length||F.b.length||F.c!=null);
  const up=R.filter(o=>/^\d/.test(o[4])&&day(o[4])>=t0).sort((a,b)=>a[4].localeCompare(b[4])),past=R.filter(o=>/^\d/.test(o[4])&&day(o[4])<t0),last=[...past,...R.filter(o=>o[4]=="~")],any=R.filter(o=>!o[4]);
  const card=(o,k)=>{const r=D.find(r=>r[0]==o[0]);let dt;
@@ -816,8 +828,8 @@ let sch="";
 $("top").innerHTML='<option value="">All topics</option>'+TK.map(k=>`<option value="${k}">${T[k]}</option>`).join("");
 const cnt=k=>D.filter(r=>r[1]==k).length,mx=Math.max(...SK.map(cnt));
 $("bars").innerHTML=SK.map(k=>`<button data-s="${k}" aria-pressed="false"><span>${S[k][0]}</span><i style="width:${cnt(k)/mx*100}%"></i><b>${cnt(k)}</b></button>`).join("");
-function draw(){const w=norm($("q").value).split(/\s+/).filter(Boolean),t=$("top").value;
- const R=D.filter(r=>(!sch||r[1]==sch)&&(!t||r.t.includes(t))&&w.every(x=>r.x.includes(x)));
+function draw(){const w=terms($("q").value),t=$("top").value;
+ const R=D.filter(r=>(!sch||r[1]==sch)&&(!t||r.t.includes(t))&&hits(r.x,w));
  all("#bars button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==sch));
  $("n").textContent=R.length?`Showing ${R.length} of ${D.length}`:"Nothing matches. Try fewer words or press Clear all.";
  $("list").innerHTML=SK.map(k=>{const g=R.filter(r=>r[1]==k);return g.length?`<section><h2>${S[k][0]}</h2><p>${S[k][1]}</p>`+g.map(r=>`<article><div><h3>${link(r)}</h3>${r[7]?`<p class="nt">Part of: ${e(r[7])}</p>`:""}<p>${e(r[3])}</p></div><div class="m">${r[5]?`<p><b>Lead:</b> ${e(r[5])}</p>`:""}${r[6]?`<p><b>For students:</b> ${e(r[6])}</p>`:""}${oppBtn(r)}<div class="tg">${r.t.map(c=>`<button data-t="${c}">${T[c]}</button>`).join("")}</div>${note(r[8])}</div></article>`).join("")+"</section>":""}).join("")}
@@ -837,7 +849,7 @@ $("clr").onclick=()=>{sch=$("q").value=$("top").value="";draw()};
 
 /* ---------- views ---------- */
 const V=["match","topics","opportunities","centers"];
-function show(jump){const h=location.hash.slice(1).replace("map","topics"),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="topics")topics();if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
+function show(jump){const [h,sub]=location.hash.slice(1).replace(/^map/,"topics").split("/"),v=V.includes(h)?h:"centers";V.forEach(k=>$("v-"+k).hidden=k!=v);all("nav a").forEach(a=>a.getAttribute("href")=="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));if(v=="topics"){const k=TK.find(k=>slug(k)==sub)||"",nw=k!=foc;if(nw){foc=k;hs=""}topics();if(jump&&nw){$("v-topics").scrollIntoView();const f=$("v-topics").querySelector("h2[tabindex]");f&&f.focus({preventScroll:true});return}}if(jump&&scrollY>document.querySelector("header").offsetHeight)document.querySelector("nav").scrollIntoView()}
 addEventListener("hashchange",()=>show(1));
 const hot=window.claude&&window.claude.hot;
 if(hot&&hot.snapshot)hot.snapshot(()=>({M,F,foc,hs,s:sch,q:$("q").value,t:$("top").value,oq:$("oq").value}));
